@@ -1,5 +1,9 @@
 # Quick Links & Directory
 
+<p class="callout info">**[Ask Heidi!](https://toolbox.sandiahomeowners.org/.auth/login/aad?post_login_redirect_uri=%2Fask-the-wiki)**  
+Get step-by-step help from the SHHA Wiki chatbot. Try “How do I find my committee’s SharePoint files?”  
+Microsoft sign-in required. Use your SHHA account or the account SHHA invited.</p>
+
 **Who this is for:** staff and volunteers looking for everyday links. New here? [Choose your starting point](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/overview). For an access problem, contact [IT Help](mailto:ithelp@sandiahomeowners.org).
 
 **Bookmark [wiki.sandiahomeowners.org](https://wiki.sandiahomeowners.org/).** This is the everyday SHHA directory. Direct permalink: [wiki.sandiahomeowners.org/link/3](https://wiki.sandiahomeowners.org/link/3).
@@ -12,7 +16,7 @@ Each committee has its own SharePoint site for storing documents, meeting minute
 
 **Tip:** If you get "Access Denied" when clicking a SharePoint link, you likely need to [accept your Microsoft invitation first](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/volunteer-without-shha-email). See the FAQ for troubleshooting.
 
-Sending files to a volunteer who uses personal email? Follow the [SharePoint screenshot guide](/link/7). Use the committee site address above, folder and file name. **Do not use the file’s Share or Copy link button.**
+Sending files to a volunteer who uses personal email? Follow the [SharePoint screenshot guide](https://wiki.sandiahomeowners.org/link/7). Use the committee site address above, folder and file name. **Do not use the file’s Share or Copy link button.**
 
 ## Login Links
 
@@ -62,10 +66,10 @@ Need to explain how to use a temporary task-group address? Share this page: [Com
 
 ## Resident accounts and membership
 
-- [Update your information and preferences](/link/43) — when to use Member Area sign-in or the Account Request form; GRIT, email and directory choices.
-- [Membership requests and tracking](/link/44) — current office handling and the limits of billing confirmation.
+- [Update your information and preferences](https://wiki.sandiahomeowners.org/link/43) — when to use Member Area sign-in or the Account Request form; GRIT, email and directory choices.
+- [Membership requests and tracking](https://wiki.sandiahomeowners.org/link/44) — current office handling and the limits of billing confirmation.
 
-Office staff: use the [Staff task guide](/link/13) for ownership, manual residents and website volunteers.
+Office staff: use the [Staff task guide](https://wiki.sandiahomeowners.org/link/13) for ownership, manual residents and website volunteers.
 
 Office and welcoming teams: start in [Membership and outreach](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/chapter/membership-and-outreach) for request handling, inherited membership definitions and Welcome Visits.
 

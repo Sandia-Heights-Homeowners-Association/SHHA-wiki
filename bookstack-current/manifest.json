@@ -4,7 +4,7 @@
   "book_name": "SHHA IT Help Guide",
   "book_path": "/books/shha-it-help-guide",
   "visibility": "anonymous-public",
-  "content_sha256": "6f6972c28e16b116bbff3cafd2a217dc1e2680a1c6642cdc531e019cbc76cb49",
+  "content_sha256": "ffe18abe7759ad69de175362731092599b21079a628337c2336c7761eeca394f",
   "chapters": 8,
   "pages": [
     {
@@ -388,5 +388,5 @@
       "html": "bookstack-current/pages-html/38-use-welcome-visits-for-household-outreach.html"
     }
   ],
-  "exported_at": "2026-11-21T03:58:16+00:00"
+  "exported_at": "2026-12-01T19:26:43+00:00"
 }
