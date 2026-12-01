@@ -8,13 +8,13 @@ For anyone looking for a link, committee address or SHHA tool. Open the [directo
 
 # Quick Links & Directory
 
-<p class="callout info">**[Ask Heidi!](https://toolbox.sandiahomeowners.org/.auth/login/aad?post_login_redirect_uri=%2Fask-the-wiki)**  
+<p class="callout info">![Heidi the opossum](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-12/c6At2MmylVP3GHvq-heidi-opossum.png)**[Ask Heidi!](https://toolbox.sandiahomeowners.org/.auth/login/aad?post_login_redirect_uri=%2Fask-the-wiki)**  
 Get step-by-step help from the SHHA Wiki chatbot. Try “How do I find my committee’s SharePoint files?”  
 Microsoft sign-in required. Use your SHHA account or the account SHHA invited.</p>
 
 **Who this is for:** staff and volunteers looking for everyday links. New here? [Choose your starting point](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/overview) or [browse all wiki chapters](/books/shha-it-help-guide). For an access problem, contact [IT Help](mailto:ithelp@sandiahomeowners.org).
 
-**Bookmark [wiki.sandiahomeowners.org](https://wiki.sandiahomeowners.org/).** This is the everyday SHHA directory. Direct permalink: [wiki.sandiahomeowners.org/link/3](https://wiki.sandiahomeowners.org/link/3).
+**Bookmark [wiki.sandiahomeowners.org](https://wiki.sandiahomeowners.org/).** This is the everyday SHHA directory.
 
 ## SharePoint Sites (Committee Document Libraries)
 

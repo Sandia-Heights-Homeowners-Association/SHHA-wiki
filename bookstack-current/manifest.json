@@ -4,7 +4,7 @@
   "book_name": "SHHA IT Help Guide",
   "book_path": "/books/shha-it-help-guide",
   "visibility": "anonymous-public",
-  "content_sha256": "64c72eefb85725eb723a70308da83154c5d78903e5067016872619eda5ea7592",
+  "content_sha256": "8017c95989e0bb8563a6f70c0bbeb0288edfb174e8af3063690008781f624a2f",
   "chapters": 9,
   "pages": [
     {
@@ -388,5 +388,5 @@
       "html": "bookstack-current/pages-html/38-add-a-csc-acc-or-it-website-volunteer.html"
     }
   ],
-  "exported_at": "2026-12-01T20:22:42+00:00"
+  "exported_at": "2026-12-01T20:49:54+00:00"
 }
