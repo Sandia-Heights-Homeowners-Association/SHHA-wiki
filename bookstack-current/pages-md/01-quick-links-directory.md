@@ -71,7 +71,7 @@ Need to explain how to use a temporary task-group address? Share this page: [Com
 
 Office staff can find ownership changes, resident records and other procedures in [Office operations](/books/shha-it-help-guide/chapter/office-operations).
 
-Find [tram pass kiosk instructions](/link/39) or browse [Resident services and membership](/books/shha-it-help-guide/chapter/resident-services-and-membership) for membership coverage and Welcome Visits.
+Find [tram pass kiosk instructions](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/tram-pass-kiosk-reservations-printing-and-refunds) or browse [Resident services and membership](/books/shha-it-help-guide/chapter/resident-services-and-membership) for membership coverage and Welcome Visits.
 
 ## Forms surveys and RSVPs
 

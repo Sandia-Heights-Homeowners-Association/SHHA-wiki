@@ -4,7 +4,7 @@ Help guide for SHHA volunteers, officers, committee members, and staff — cover
 
 # Quick links and online tools
 
-For anyone looking for a link, committee address or SHHA tool. Open the [directory](https://wiki.sandiahomeowners.org/link/3) for committee sites and email addresses, or use the [guide to public utilities and SHHA Toolbox](https://wiki.sandiahomeowners.org/link/34) to choose a tool.
+For anyone looking for a link, committee address or SHHA tool. Open the [directory](https://wiki.sandiahomeowners.org/link/3) for committee sites and email addresses, or use the [guide to public utilities and SHHA Toolbox](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/public-utilities-and-shha-toolbox) to choose a tool.
 
 # Quick Links & Directory
 
@@ -79,7 +79,7 @@ Need to explain how to use a temporary task-group address? Share this page: [Com
 
 Office staff can find ownership changes, resident records and other procedures in [Office operations](/books/shha-it-help-guide/chapter/office-operations).
 
-Find [tram pass kiosk instructions](/link/39) or browse [Resident services and membership](/books/shha-it-help-guide/chapter/resident-services-and-membership) for membership coverage and Welcome Visits.
+Find [tram pass kiosk instructions](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/tram-pass-kiosk-reservations-printing-and-refunds) or browse [Resident services and membership](/books/shha-it-help-guide/chapter/resident-services-and-membership) for membership coverage and Welcome Visits.
 
 ## Forms surveys and RSVPs
 
@@ -550,7 +550,7 @@ A helpful agenda request includes:
 
 # Email, files and forms
 
-For committee members, volunteers and office staff doing everyday work. Learn how to [email your committee](https://wiki.sandiahomeowners.org/link/4), [open and share committee files](https://wiki.sandiahomeowners.org/link/7), or [create a survey or RSVP](https://wiki.sandiahomeowners.org/link/48).
+For committee members, volunteers and office staff doing everyday work. Learn how to [email your committee](https://wiki.sandiahomeowners.org/link/4), [open and share committee files](https://wiki.sandiahomeowners.org/link/7), or [create a survey or RSVP](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/create-forms-surveys-and-rsvps).
 
 # Committee and Group Email Guide
 
