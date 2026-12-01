@@ -17,6 +17,11 @@
 
 *Use your own existing resident email. This is separate from Microsoft sign-in for committee tools.*
 
+### If a sign-in link fails or a page says Not authorized
+
+- **The link says it expired or is invalid.** Go back to the [Member Area](https://sandiahomeowners.org/account), request a fresh link, and open the newest sign-in email. If that link also fails, [contact the office](mailto:office@sandiahomeowners.org) with the email address you used and the error you saw. Keep the sign-in link private.
+- **You can open My Account but a member-only page says Not authorized.** [Contact the office](mailto:office@sandiahomeowners.org) with the name of the page you tried to open. Staff can check that your email is linked to the right address and that the address has the membership status the page requires.
+
 ## 2. Check My Address and My Information
 
 1. Check that **My Address** shows the correct property and unit.

@@ -4,78 +4,28 @@
   "book_name": "SHHA IT Help Guide",
   "book_path": "/books/shha-it-help-guide",
   "visibility": "anonymous-public",
-  "content_sha256": "ffe18abe7759ad69de175362731092599b21079a628337c2336c7761eeca394f",
-  "chapters": 8,
+  "content_sha256": "05b86a0b027e15da0d76b7c03552635e9501b42df438018c4f18f5f6a3f38fcd",
+  "chapters": 9,
   "pages": [
     {
       "id": 3,
       "name": "Quick Links & Directory",
       "slug": "quick-links-directory",
-      "chapter": "Quick Links & Directory",
+      "chapter": "Quick links and online tools",
       "priority": 1,
       "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/quick-links-directory",
       "markdown": "bookstack-current/pages-md/01-quick-links-directory.md",
       "html": "bookstack-current/pages-html/01-quick-links-directory.html"
     },
     {
-      "id": 4,
-      "name": "Committee and Group Email Guide",
-      "slug": "committee-and-group-email-guide",
-      "chapter": "Quick Links & Directory",
-      "priority": 2,
-      "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/committee-and-group-email-guide",
-      "markdown": "bookstack-current/pages-md/02-committee-and-group-email-guide.md",
-      "html": "bookstack-current/pages-html/02-committee-and-group-email-guide.html"
-    },
-    {
-      "id": 5,
-      "name": "SharePoint Folder Organization",
-      "slug": "sharepoint-folder-organization",
-      "chapter": "Quick Links & Directory",
-      "priority": 3,
-      "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/sharepoint-folder-organization",
-      "markdown": "bookstack-current/pages-md/03-sharepoint-folder-organization.md",
-      "html": "bookstack-current/pages-html/03-sharepoint-folder-organization.html"
-    },
-    {
-      "id": 6,
-      "name": "SHHA Reminders",
-      "slug": "shha-reminders",
-      "chapter": "Quick Links & Directory",
-      "priority": 4,
-      "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/shha-reminders",
-      "markdown": "bookstack-current/pages-md/04-shha-reminders.md",
-      "html": "bookstack-current/pages-html/04-shha-reminders.html"
-    },
-    {
-      "id": 7,
-      "name": "Committee SharePoint Guide",
-      "slug": "committee-sharepoint-guide",
-      "chapter": "Quick Links & Directory",
-      "priority": 5,
-      "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/committee-sharepoint-guide",
-      "markdown": "bookstack-current/pages-md/05-committee-sharepoint-guide.md",
-      "html": "bookstack-current/pages-html/05-committee-sharepoint-guide.html"
-    },
-    {
       "id": 34,
       "name": "Public Utilities and SHHA Toolbox",
       "slug": "public-utilities-and-shha-toolbox",
-      "chapter": "Quick Links & Directory",
-      "priority": 6,
+      "chapter": "Quick links and online tools",
+      "priority": 2,
       "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/public-utilities-and-shha-toolbox",
-      "markdown": "bookstack-current/pages-md/06-public-utilities-and-shha-toolbox.md",
-      "html": "bookstack-current/pages-html/06-public-utilities-and-shha-toolbox.html"
-    },
-    {
-      "id": 48,
-      "name": "Create forms surveys and RSVPs",
-      "slug": "create-forms-surveys-and-rsvps",
-      "chapter": "Quick Links & Directory",
-      "priority": 7,
-      "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/create-forms-surveys-and-rsvps",
-      "markdown": "bookstack-current/pages-md/07-create-forms-surveys-and-rsvps.md",
-      "html": "bookstack-current/pages-html/07-create-forms-surveys-and-rsvps.html"
+      "markdown": "bookstack-current/pages-md/02-public-utilities-and-shha-toolbox.md",
+      "html": "bookstack-current/pages-html/02-public-utilities-and-shha-toolbox.html"
     },
     {
       "id": 9,
@@ -84,8 +34,8 @@
       "chapter": "Getting Started",
       "priority": 1,
       "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/overview",
-      "markdown": "bookstack-current/pages-md/08-overview.md",
-      "html": "bookstack-current/pages-html/08-overview.html"
+      "markdown": "bookstack-current/pages-md/03-overview.md",
+      "html": "bookstack-current/pages-html/03-overview.html"
     },
     {
       "id": 10,
@@ -94,299 +44,349 @@
       "chapter": "Getting Started",
       "priority": 2,
       "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/quick-start-for-new-volunteers",
-      "markdown": "bookstack-current/pages-md/09-quick-start-for-new-volunteers.md",
-      "html": "bookstack-current/pages-html/09-quick-start-for-new-volunteers.html"
-    },
-    {
-      "id": 11,
-      "name": "Quick Reference",
-      "slug": "quick-reference",
-      "chapter": "Getting Started",
-      "priority": 3,
-      "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/quick-reference",
-      "markdown": "bookstack-current/pages-md/10-quick-reference.md",
-      "html": "bookstack-current/pages-html/10-quick-reference.html"
-    },
-    {
-      "id": 43,
-      "name": "Update your resident information and preferences",
-      "slug": "update-your-resident-information-and-preferences",
-      "chapter": "Getting Started",
-      "priority": 4,
-      "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/update-your-resident-information-and-preferences",
-      "markdown": "bookstack-current/pages-md/11-update-your-resident-information-and-preferences.md",
-      "html": "bookstack-current/pages-html/11-update-your-resident-information-and-preferences.html"
+      "markdown": "bookstack-current/pages-md/04-quick-start-for-new-volunteers.md",
+      "html": "bookstack-current/pages-html/04-quick-start-for-new-volunteers.html"
     },
     {
       "id": 49,
       "name": "Welcome to SHHA",
       "slug": "welcome-to-shha",
       "chapter": "Getting Started",
-      "priority": 5,
-      "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/welcome-to-shha",
-      "markdown": "bookstack-current/pages-md/12-welcome-to-shha.md",
-      "html": "bookstack-current/pages-html/12-welcome-to-shha.html"
-    },
-    {
-      "id": 13,
-      "name": "Staff",
-      "slug": "staff",
-      "chapter": "Role Guides",
-      "priority": 1,
-      "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/staff",
-      "markdown": "bookstack-current/pages-md/13-staff.md",
-      "html": "bookstack-current/pages-html/13-staff.html"
-    },
-    {
-      "id": 14,
-      "name": "Volunteer with SHHA Email",
-      "slug": "volunteer-with-shha-email",
-      "chapter": "Role Guides",
-      "priority": 2,
-      "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/volunteer-with-shha-email",
-      "markdown": "bookstack-current/pages-md/14-volunteer-with-shha-email.md",
-      "html": "bookstack-current/pages-html/14-volunteer-with-shha-email.html"
-    },
-    {
-      "id": 15,
-      "name": "Office Onboarding Email Templates",
-      "slug": "office-onboarding-email-templates",
-      "chapter": "Role Guides",
       "priority": 3,
-      "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/office-onboarding-email-templates",
-      "markdown": "bookstack-current/pages-md/15-office-onboarding-email-templates.md",
-      "html": "bookstack-current/pages-html/15-office-onboarding-email-templates.html"
+      "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/welcome-to-shha",
+      "markdown": "bookstack-current/pages-md/05-welcome-to-shha.md",
+      "html": "bookstack-current/pages-html/05-welcome-to-shha.html"
     },
     {
       "id": 16,
       "name": "Volunteer without SHHA Email",
       "slug": "volunteer-without-shha-email",
-      "chapter": "Role Guides",
-      "priority": 4,
+      "chapter": "Volunteer and Board guides",
+      "priority": 1,
       "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/volunteer-without-shha-email",
-      "markdown": "bookstack-current/pages-md/16-volunteer-without-shha-email.md",
-      "html": "bookstack-current/pages-html/16-volunteer-without-shha-email.html"
+      "markdown": "bookstack-current/pages-md/06-volunteer-without-shha-email.md",
+      "html": "bookstack-current/pages-html/06-volunteer-without-shha-email.html"
+    },
+    {
+      "id": 14,
+      "name": "Volunteer with SHHA Email",
+      "slug": "volunteer-with-shha-email",
+      "chapter": "Volunteer and Board guides",
+      "priority": 2,
+      "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/volunteer-with-shha-email",
+      "markdown": "bookstack-current/pages-md/07-volunteer-with-shha-email.md",
+      "html": "bookstack-current/pages-html/07-volunteer-with-shha-email.html"
     },
     {
       "id": 17,
       "name": "New Board Member Guide",
       "slug": "new-board-member-guide",
-      "chapter": "Role Guides",
-      "priority": 5,
+      "chapter": "Volunteer and Board guides",
+      "priority": 3,
       "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/new-board-member-guide",
-      "markdown": "bookstack-current/pages-md/17-new-board-member-guide.md",
-      "html": "bookstack-current/pages-html/17-new-board-member-guide.html"
+      "markdown": "bookstack-current/pages-md/08-new-board-member-guide.md",
+      "html": "bookstack-current/pages-html/08-new-board-member-guide.html"
     },
     {
-      "id": 37,
-      "name": "Record a property ownership change — Office guide",
-      "slug": "record-a-property-ownership-change-office-guide",
-      "chapter": "Role Guides",
-      "priority": 6,
-      "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/record-a-property-ownership-change-office-guide",
-      "markdown": "bookstack-current/pages-md/18-record-a-property-ownership-change-office-guide.md",
-      "html": "bookstack-current/pages-html/18-record-a-property-ownership-change-office-guide.html"
+      "id": 4,
+      "name": "Committee and Group Email Guide",
+      "slug": "committee-and-group-email-guide",
+      "chapter": "Email, files and forms",
+      "priority": 1,
+      "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/committee-and-group-email-guide",
+      "markdown": "bookstack-current/pages-md/09-committee-and-group-email-guide.md",
+      "html": "bookstack-current/pages-html/09-committee-and-group-email-guide.html"
+    },
+    {
+      "id": 7,
+      "name": "Committee SharePoint Guide",
+      "slug": "committee-sharepoint-guide",
+      "chapter": "Email, files and forms",
+      "priority": 2,
+      "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/committee-sharepoint-guide",
+      "markdown": "bookstack-current/pages-md/10-committee-sharepoint-guide.md",
+      "html": "bookstack-current/pages-html/10-committee-sharepoint-guide.html"
+    },
+    {
+      "id": 5,
+      "name": "SharePoint Folder Organization",
+      "slug": "sharepoint-folder-organization",
+      "chapter": "Email, files and forms",
+      "priority": 3,
+      "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/sharepoint-folder-organization",
+      "markdown": "bookstack-current/pages-md/11-sharepoint-folder-organization.md",
+      "html": "bookstack-current/pages-html/11-sharepoint-folder-organization.html"
+    },
+    {
+      "id": 48,
+      "name": "Create forms surveys and RSVPs",
+      "slug": "create-forms-surveys-and-rsvps",
+      "chapter": "Email, files and forms",
+      "priority": 4,
+      "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/create-forms-surveys-and-rsvps",
+      "markdown": "bookstack-current/pages-md/12-create-forms-surveys-and-rsvps.md",
+      "html": "bookstack-current/pages-html/12-create-forms-surveys-and-rsvps.html"
+    },
+    {
+      "id": 43,
+      "name": "Update your resident information and preferences",
+      "slug": "update-your-resident-information-and-preferences",
+      "chapter": "Resident services and membership",
+      "priority": 1,
+      "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/update-your-resident-information-and-preferences",
+      "markdown": "bookstack-current/pages-md/13-update-your-resident-information-and-preferences.md",
+      "html": "bookstack-current/pages-html/13-update-your-resident-information-and-preferences.html"
     },
     {
       "id": 39,
       "name": "Tram pass kiosk: reservations, printing, and refunds",
       "slug": "tram-pass-kiosk-reservations-printing-and-refunds",
-      "chapter": "Role Guides",
-      "priority": 7,
+      "chapter": "Resident services and membership",
+      "priority": 2,
       "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/tram-pass-kiosk-reservations-printing-and-refunds",
-      "markdown": "bookstack-current/pages-md/19-tram-pass-kiosk-reservations-printing-and-refunds.md",
-      "html": "bookstack-current/pages-html/19-tram-pass-kiosk-reservations-printing-and-refunds.html"
-    },
-    {
-      "id": 41,
-      "name": "Add a resident or tenant manually",
-      "slug": "add-a-resident-or-tenant-manually",
-      "chapter": "Role Guides",
-      "priority": 8,
-      "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/add-a-resident-or-tenant-manually",
-      "markdown": "bookstack-current/pages-md/20-add-a-resident-or-tenant-manually.md",
-      "html": "bookstack-current/pages-html/20-add-a-resident-or-tenant-manually.html"
-    },
-    {
-      "id": 19,
-      "name": "FAQ",
-      "slug": "faq",
-      "chapter": "Frequently Asked Questions",
-      "priority": 1,
-      "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/faq",
-      "markdown": "bookstack-current/pages-md/21-faq.md",
-      "html": "bookstack-current/pages-html/21-faq.html"
-    },
-    {
-      "id": 21,
-      "name": "GRIT Contributor Guide",
-      "slug": "grit-contributor-guide",
-      "chapter": "Specialty Topics",
-      "priority": 1,
-      "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/grit-contributor-guide",
-      "markdown": "bookstack-current/pages-md/22-grit-contributor-guide.md",
-      "html": "bookstack-current/pages-html/22-grit-contributor-guide.html"
-    },
-    {
-      "id": 22,
-      "name": "GRIT Internal Production Reference",
-      "slug": "grit-internal-production-reference",
-      "chapter": "Specialty Topics",
-      "priority": 2,
-      "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/grit-internal-production-reference",
-      "markdown": "bookstack-current/pages-md/23-grit-internal-production-reference.md",
-      "html": "bookstack-current/pages-html/23-grit-internal-production-reference.html"
-    },
-    {
-      "id": 23,
-      "name": "GRIT Layout Monthly Guide",
-      "slug": "grit-layout-monthly-guide",
-      "chapter": "Specialty Topics",
-      "priority": 3,
-      "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/grit-layout-monthly-guide",
-      "markdown": "bookstack-current/pages-md/24-grit-layout-monthly-guide.md",
-      "html": "bookstack-current/pages-html/24-grit-layout-monthly-guide.html"
-    },
-    {
-      "id": 33,
-      "name": "GRIT content rules and submission guide",
-      "slug": "grit-content-rules-and-submission-guide",
-      "chapter": "Specialty Topics",
-      "priority": 4,
-      "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/grit-content-rules-and-submission-guide",
-      "markdown": "bookstack-current/pages-md/25-grit-content-rules-and-submission-guide.md",
-      "html": "bookstack-current/pages-html/25-grit-content-rules-and-submission-guide.html"
-    },
-    {
-      "id": 36,
-      "name": "GRIT Monthly Editor Procedure",
-      "slug": "grit-monthly-editor-procedure",
-      "chapter": "Specialty Topics",
-      "priority": 5,
-      "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/grit-monthly-editor-procedure",
-      "markdown": "bookstack-current/pages-md/26-grit-monthly-editor-procedure.md",
-      "html": "bookstack-current/pages-html/26-grit-monthly-editor-procedure.html"
-    },
-    {
-      "id": 25,
-      "name": "M365 Email Groups, Role Inboxes & Responsibilities",
-      "slug": "m365-email-groups-role-inboxes-responsibilities",
-      "chapter": "Technical Reference",
-      "priority": 1,
-      "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/m365-email-groups-role-inboxes-responsibilities",
-      "markdown": "bookstack-current/pages-md/27-m365-email-groups-role-inboxes-responsibilities.md",
-      "html": "bookstack-current/pages-html/27-m365-email-groups-role-inboxes-responsibilities.html"
-    },
-    {
-      "id": 26,
-      "name": "M365 Email Building Blocks",
-      "slug": "m365-email-building-blocks",
-      "chapter": "Technical Reference",
-      "priority": 2,
-      "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/m365-email-building-blocks",
-      "markdown": "bookstack-current/pages-md/28-m365-email-building-blocks.md",
-      "html": "bookstack-current/pages-html/28-m365-email-building-blocks.html"
-    },
-    {
-      "id": 27,
-      "name": "SOP: New Users, Mailboxes & Groups",
-      "slug": "sop-new-users-mailboxes-groups",
-      "chapter": "Technical Reference",
-      "priority": 3,
-      "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/sop-new-users-mailboxes-groups",
-      "markdown": "bookstack-current/pages-md/29-sop-new-users-mailboxes-groups.md",
-      "html": "bookstack-current/pages-html/29-sop-new-users-mailboxes-groups.html"
-    },
-    {
-      "id": 28,
-      "name": "SOP: Create a Committee SharePoint Site",
-      "slug": "sop-create-a-committee-sharepoint-site",
-      "chapter": "Technical Reference",
-      "priority": 4,
-      "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/sop-create-a-committee-sharepoint-site",
-      "markdown": "bookstack-current/pages-md/30-sop-create-a-committee-sharepoint-site.md",
-      "html": "bookstack-current/pages-html/30-sop-create-a-committee-sharepoint-site.html"
-    },
-    {
-      "id": 35,
-      "name": "IT Infrastructure and Handover",
-      "slug": "it-infrastructure-and-handover",
-      "chapter": "Technical Reference",
-      "priority": 5,
-      "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/it-infrastructure-and-handover",
-      "markdown": "bookstack-current/pages-md/31-it-infrastructure-and-handover.md",
-      "html": "bookstack-current/pages-html/31-it-infrastructure-and-handover.html"
-    },
-    {
-      "id": 38,
-      "name": "Front Office Calendar (DAKboard)",
-      "slug": "front-office-calendar-dakboard",
-      "chapter": "Technical Reference",
-      "priority": 6,
-      "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/front-office-calendar-dakboard",
-      "markdown": "bookstack-current/pages-md/32-front-office-calendar-dakboard.md",
-      "html": "bookstack-current/pages-html/32-front-office-calendar-dakboard.html"
-    },
-    {
-      "id": 42,
-      "name": "Add a CSC ACC or IT website volunteer",
-      "slug": "add-a-csc-acc-or-it-website-volunteer",
-      "chapter": "Technical Reference",
-      "priority": 7,
-      "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/add-a-csc-acc-or-it-website-volunteer",
-      "markdown": "bookstack-current/pages-md/33-add-a-csc-acc-or-it-website-volunteer.md",
-      "html": "bookstack-current/pages-html/33-add-a-csc-acc-or-it-website-volunteer.html"
-    },
-    {
-      "id": 30,
-      "name": "Systems Inventory",
-      "slug": "systems-inventory",
-      "chapter": "Operations & Administration",
-      "priority": 1,
-      "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/systems-inventory",
-      "markdown": "bookstack-current/pages-md/34-systems-inventory.md",
-      "html": "bookstack-current/pages-html/34-systems-inventory.html"
-    },
-    {
-      "id": 31,
-      "name": "Controls & Security",
-      "slug": "controls-security",
-      "chapter": "Operations & Administration",
-      "priority": 2,
-      "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/controls-security",
-      "markdown": "bookstack-current/pages-md/35-controls-security.md",
-      "html": "bookstack-current/pages-html/35-controls-security.html"
+      "markdown": "bookstack-current/pages-md/14-tram-pass-kiosk-reservations-printing-and-refunds.md",
+      "html": "bookstack-current/pages-html/14-tram-pass-kiosk-reservations-printing-and-refunds.html"
     },
     {
       "id": 44,
       "name": "Membership requests and tracking",
       "slug": "membership-requests-and-tracking",
-      "chapter": "Membership and outreach",
-      "priority": 1,
+      "chapter": "Resident services and membership",
+      "priority": 3,
       "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/membership-requests-and-tracking",
-      "markdown": "bookstack-current/pages-md/36-membership-requests-and-tracking.md",
-      "html": "bookstack-current/pages-html/36-membership-requests-and-tracking.html"
+      "markdown": "bookstack-current/pages-md/15-membership-requests-and-tracking.md",
+      "html": "bookstack-current/pages-html/15-membership-requests-and-tracking.html"
     },
     {
       "id": 46,
       "name": "Understand inherited memberships",
       "slug": "understand-inherited-memberships",
-      "chapter": "Membership and outreach",
-      "priority": 2,
+      "chapter": "Resident services and membership",
+      "priority": 4,
       "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/understand-inherited-memberships",
-      "markdown": "bookstack-current/pages-md/37-understand-inherited-memberships.md",
-      "html": "bookstack-current/pages-html/37-understand-inherited-memberships.html"
+      "markdown": "bookstack-current/pages-md/16-understand-inherited-memberships.md",
+      "html": "bookstack-current/pages-html/16-understand-inherited-memberships.html"
     },
     {
       "id": 47,
       "name": "Use Welcome Visits for household outreach",
       "slug": "use-welcome-visits-for-household-outreach",
-      "chapter": "Membership and outreach",
-      "priority": 3,
+      "chapter": "Resident services and membership",
+      "priority": 5,
       "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/use-welcome-visits-for-household-outreach",
-      "markdown": "bookstack-current/pages-md/38-use-welcome-visits-for-household-outreach.md",
-      "html": "bookstack-current/pages-html/38-use-welcome-visits-for-household-outreach.html"
+      "markdown": "bookstack-current/pages-md/17-use-welcome-visits-for-household-outreach.md",
+      "html": "bookstack-current/pages-html/17-use-welcome-visits-for-household-outreach.html"
+    },
+    {
+      "id": 13,
+      "name": "Staff",
+      "slug": "staff",
+      "chapter": "Office operations",
+      "priority": 1,
+      "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/staff",
+      "markdown": "bookstack-current/pages-md/18-staff.md",
+      "html": "bookstack-current/pages-html/18-staff.html"
+    },
+    {
+      "id": 37,
+      "name": "Record a property ownership change — Office guide",
+      "slug": "record-a-property-ownership-change-office-guide",
+      "chapter": "Office operations",
+      "priority": 2,
+      "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/record-a-property-ownership-change-office-guide",
+      "markdown": "bookstack-current/pages-md/19-record-a-property-ownership-change-office-guide.md",
+      "html": "bookstack-current/pages-html/19-record-a-property-ownership-change-office-guide.html"
+    },
+    {
+      "id": 41,
+      "name": "Add a resident or tenant manually",
+      "slug": "add-a-resident-or-tenant-manually",
+      "chapter": "Office operations",
+      "priority": 3,
+      "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/add-a-resident-or-tenant-manually",
+      "markdown": "bookstack-current/pages-md/20-add-a-resident-or-tenant-manually.md",
+      "html": "bookstack-current/pages-html/20-add-a-resident-or-tenant-manually.html"
+    },
+    {
+      "id": 15,
+      "name": "Office Onboarding Email Templates",
+      "slug": "office-onboarding-email-templates",
+      "chapter": "Office operations",
+      "priority": 4,
+      "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/office-onboarding-email-templates",
+      "markdown": "bookstack-current/pages-md/21-office-onboarding-email-templates.md",
+      "html": "bookstack-current/pages-html/21-office-onboarding-email-templates.html"
+    },
+    {
+      "id": 6,
+      "name": "SHHA Reminders",
+      "slug": "shha-reminders",
+      "chapter": "Office operations",
+      "priority": 5,
+      "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/shha-reminders",
+      "markdown": "bookstack-current/pages-md/22-shha-reminders.md",
+      "html": "bookstack-current/pages-html/22-shha-reminders.html"
+    },
+    {
+      "id": 38,
+      "name": "Front Office Calendar (DAKboard)",
+      "slug": "front-office-calendar-dakboard",
+      "chapter": "Office operations",
+      "priority": 6,
+      "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/front-office-calendar-dakboard",
+      "markdown": "bookstack-current/pages-md/23-front-office-calendar-dakboard.md",
+      "html": "bookstack-current/pages-html/23-front-office-calendar-dakboard.html"
+    },
+    {
+      "id": 33,
+      "name": "GRIT content rules and submission guide",
+      "slug": "grit-content-rules-and-submission-guide",
+      "chapter": "GRIT submissions and production",
+      "priority": 1,
+      "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/grit-content-rules-and-submission-guide",
+      "markdown": "bookstack-current/pages-md/24-grit-content-rules-and-submission-guide.md",
+      "html": "bookstack-current/pages-html/24-grit-content-rules-and-submission-guide.html"
+    },
+    {
+      "id": 21,
+      "name": "GRIT Contributor Guide",
+      "slug": "grit-contributor-guide",
+      "chapter": "GRIT submissions and production",
+      "priority": 2,
+      "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/grit-contributor-guide",
+      "markdown": "bookstack-current/pages-md/25-grit-contributor-guide.md",
+      "html": "bookstack-current/pages-html/25-grit-contributor-guide.html"
+    },
+    {
+      "id": 22,
+      "name": "GRIT Internal Production Reference",
+      "slug": "grit-internal-production-reference",
+      "chapter": "GRIT submissions and production",
+      "priority": 3,
+      "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/grit-internal-production-reference",
+      "markdown": "bookstack-current/pages-md/26-grit-internal-production-reference.md",
+      "html": "bookstack-current/pages-html/26-grit-internal-production-reference.html"
+    },
+    {
+      "id": 36,
+      "name": "GRIT Monthly Editor Procedure",
+      "slug": "grit-monthly-editor-procedure",
+      "chapter": "GRIT submissions and production",
+      "priority": 4,
+      "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/grit-monthly-editor-procedure",
+      "markdown": "bookstack-current/pages-md/27-grit-monthly-editor-procedure.md",
+      "html": "bookstack-current/pages-html/27-grit-monthly-editor-procedure.html"
+    },
+    {
+      "id": 23,
+      "name": "GRIT Layout Monthly Guide",
+      "slug": "grit-layout-monthly-guide",
+      "chapter": "GRIT submissions and production",
+      "priority": 5,
+      "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/grit-layout-monthly-guide",
+      "markdown": "bookstack-current/pages-md/28-grit-layout-monthly-guide.md",
+      "html": "bookstack-current/pages-html/28-grit-layout-monthly-guide.html"
+    },
+    {
+      "id": 11,
+      "name": "Quick Reference",
+      "slug": "quick-reference",
+      "chapter": "Help and quick reference",
+      "priority": 1,
+      "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/quick-reference",
+      "markdown": "bookstack-current/pages-md/29-quick-reference.md",
+      "html": "bookstack-current/pages-html/29-quick-reference.html"
+    },
+    {
+      "id": 19,
+      "name": "FAQ",
+      "slug": "faq",
+      "chapter": "Help and quick reference",
+      "priority": 2,
+      "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/faq",
+      "markdown": "bookstack-current/pages-md/30-faq.md",
+      "html": "bookstack-current/pages-html/30-faq.html"
+    },
+    {
+      "id": 35,
+      "name": "IT Infrastructure and Handover",
+      "slug": "it-infrastructure-and-handover",
+      "chapter": "IT administration",
+      "priority": 1,
+      "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/it-infrastructure-and-handover",
+      "markdown": "bookstack-current/pages-md/31-it-infrastructure-and-handover.md",
+      "html": "bookstack-current/pages-html/31-it-infrastructure-and-handover.html"
+    },
+    {
+      "id": 30,
+      "name": "Systems Inventory",
+      "slug": "systems-inventory",
+      "chapter": "IT administration",
+      "priority": 2,
+      "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/systems-inventory",
+      "markdown": "bookstack-current/pages-md/32-systems-inventory.md",
+      "html": "bookstack-current/pages-html/32-systems-inventory.html"
+    },
+    {
+      "id": 31,
+      "name": "Controls & Security",
+      "slug": "controls-security",
+      "chapter": "IT administration",
+      "priority": 3,
+      "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/controls-security",
+      "markdown": "bookstack-current/pages-md/33-controls-security.md",
+      "html": "bookstack-current/pages-html/33-controls-security.html"
+    },
+    {
+      "id": 26,
+      "name": "M365 Email Building Blocks",
+      "slug": "m365-email-building-blocks",
+      "chapter": "IT administration",
+      "priority": 4,
+      "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/m365-email-building-blocks",
+      "markdown": "bookstack-current/pages-md/34-m365-email-building-blocks.md",
+      "html": "bookstack-current/pages-html/34-m365-email-building-blocks.html"
+    },
+    {
+      "id": 25,
+      "name": "M365 Email Groups, Role Inboxes & Responsibilities",
+      "slug": "m365-email-groups-role-inboxes-responsibilities",
+      "chapter": "IT administration",
+      "priority": 5,
+      "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/m365-email-groups-role-inboxes-responsibilities",
+      "markdown": "bookstack-current/pages-md/35-m365-email-groups-role-inboxes-responsibilities.md",
+      "html": "bookstack-current/pages-html/35-m365-email-groups-role-inboxes-responsibilities.html"
+    },
+    {
+      "id": 27,
+      "name": "SOP: New Users, Mailboxes & Groups",
+      "slug": "sop-new-users-mailboxes-groups",
+      "chapter": "IT administration",
+      "priority": 6,
+      "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/sop-new-users-mailboxes-groups",
+      "markdown": "bookstack-current/pages-md/36-sop-new-users-mailboxes-groups.md",
+      "html": "bookstack-current/pages-html/36-sop-new-users-mailboxes-groups.html"
+    },
+    {
+      "id": 28,
+      "name": "SOP: Create a Committee SharePoint Site",
+      "slug": "sop-create-a-committee-sharepoint-site",
+      "chapter": "IT administration",
+      "priority": 7,
+      "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/sop-create-a-committee-sharepoint-site",
+      "markdown": "bookstack-current/pages-md/37-sop-create-a-committee-sharepoint-site.md",
+      "html": "bookstack-current/pages-html/37-sop-create-a-committee-sharepoint-site.html"
+    },
+    {
+      "id": 42,
+      "name": "Add a CSC ACC or IT website volunteer",
+      "slug": "add-a-csc-acc-or-it-website-volunteer",
+      "chapter": "IT administration",
+      "priority": 8,
+      "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/add-a-csc-acc-or-it-website-volunteer",
+      "markdown": "bookstack-current/pages-md/38-add-a-csc-acc-or-it-website-volunteer.md",
+      "html": "bookstack-current/pages-html/38-add-a-csc-acc-or-it-website-volunteer.html"
     }
   ],
-  "exported_at": "2026-12-01T19:26:43+00:00"
+  "exported_at": "2026-12-01T20:19:51+00:00"
 }

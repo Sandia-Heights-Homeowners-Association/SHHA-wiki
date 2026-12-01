@@ -4,7 +4,7 @@
 Get step-by-step help from the SHHA Wiki chatbot. Try “How do I find my committee’s SharePoint files?”  
 Microsoft sign-in required. Use your SHHA account or the account SHHA invited.</p>
 
-**Who this is for:** staff and volunteers looking for everyday links. New here? [Choose your starting point](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/overview). For an access problem, contact [IT Help](mailto:ithelp@sandiahomeowners.org).
+**Who this is for:** staff and volunteers looking for everyday links. New here? [Choose your starting point](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/overview) or [browse all wiki chapters](/books/shha-it-help-guide). For an access problem, contact [IT Help](mailto:ithelp@sandiahomeowners.org).
 
 **Bookmark [wiki.sandiahomeowners.org](https://wiki.sandiahomeowners.org/).** This is the everyday SHHA directory. Direct permalink: [wiki.sandiahomeowners.org/link/3](https://wiki.sandiahomeowners.org/link/3).
 
@@ -69,9 +69,9 @@ Need to explain how to use a temporary task-group address? Share this page: [Com
 - [Update your information and preferences](https://wiki.sandiahomeowners.org/link/43) — when to use Member Area sign-in or the Account Request form; GRIT, email and directory choices.
 - [Membership requests and tracking](https://wiki.sandiahomeowners.org/link/44) — current office handling and the limits of billing confirmation.
 
-Office staff: use the [Staff task guide](https://wiki.sandiahomeowners.org/link/13) for ownership, manual residents and website volunteers.
+Office staff can find ownership changes, resident records and other procedures in [Office operations](/books/shha-it-help-guide/chapter/office-operations).
 
-Office and welcoming teams: start in [Membership and outreach](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/chapter/membership-and-outreach) for request handling, inherited membership definitions and Welcome Visits.
+Find [tram pass kiosk instructions](/link/39) or browse [Resident services and membership](/books/shha-it-help-guide/chapter/resident-services-and-membership) for membership coverage and Welcome Visits.
 
 ## Forms surveys and RSVPs
 

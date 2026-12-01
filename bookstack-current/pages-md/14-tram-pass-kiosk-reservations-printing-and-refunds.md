@@ -44,3 +44,5 @@ Only an authorized website administrator should reconnect the website to Square:
 4. If Square asks you to log in, sign in and select the blue **Allow** button to authorize the requested permissions.
 
 After reconnecting, return to the kiosk and try again.
+
+If you are reserving passes and need help, ask [the SHHA office](mailto:office@sandiahomeowners.org). Staff can return to the [Staff guide](/link/13) for other office procedures.

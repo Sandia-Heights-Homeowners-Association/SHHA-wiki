@@ -114,6 +114,16 @@ Microsoft separates respondent access, collaboration and results sharing, which 
 
 Google Forms remains the preferred choice for a new SHHA survey or RSVP with the separate live results-sheet handoff described above.
 
+### Hand off an existing Microsoft Form
+
+If SHHA needs to keep an existing Microsoft Form after its owner changes roles, ask the current owner to move it to the approved Microsoft 365 group. Members of that group can manage the form and see its responses, so check who belongs to the group before moving it.
+
+1. In [Microsoft Forms](https://forms.microsoft.com), the current owner opens **All My Forms**, selects **More options** on the form, and chooses **Move**. Select the approved group and confirm. The owner needs to be a member of that group. If you only have a collaboration or results link, ask the owner to make the move. If the owner has left SHHA, ask [IT Help](mailto:ithelp@sandiahomeowners.org) about recovery.
+2. Open the form from **My groups**. From **Responses**, open the new Excel workbook to start the sync. Confirm the existing responses appear. Leave the live workbook in the group's SharePoint library so new responses keep syncing.
+3. Ask another authorized staff member to open the form editor and its results from their own account. Copy the responder link from the group form, test it as an intended respondent, and update the places where the old link was shared. The old link depends on the original owner's account still existing.
+
+[Microsoft's instructions for moving a form to a group](https://support.microsoft.com/en-gb/forms/move-your-form-to-a-group)
+
 ## When a link does not work
 
 - **Respondent is asked for access:** check that the form is published, the copied link is the responder link and responder access includes that person.
@@ -121,7 +131,7 @@ Google Forms remains the preferred choice for a new SHHA survey or RSVP with the
 - **Chair cannot open results:** check the Google Sheet’s own Share setting. Publishing the form does not share its spreadsheet.
 - **Results do not update:** use the linked sheet rather than an old attachment, and check the form’s response destination is still linked.
 
-Need help? Contact [office staff](mailto:office@sandiahomeowners.org) to create or find an SHHA form, or [IT Help](mailto:ithelp@sandiahomeowners.org) for access problems. Return to [Quick Links &amp; Directory](/link/3).
+Need help? Contact [office staff](mailto:office@sandiahomeowners.org) to create or find an SHHA form, or [IT Help](mailto:ithelp@sandiahomeowners.org) for access problems. Return to [Quick Links &amp; Directory](https://wiki.sandiahomeowners.org/link/3).
 
 ## Provider instructions
 

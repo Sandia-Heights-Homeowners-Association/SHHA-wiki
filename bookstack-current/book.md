@@ -2,9 +2,9 @@
 
 Help guide for SHHA volunteers, officers, committee members, and staff — covering Microsoft 365, email, SharePoint, file sharing, role transitions, GRIT submissions, and more.
 
-# Quick Links & Directory
+# Quick links and online tools
 
-Essential links, mailing lists, SharePoint sites, and chair inboxes — start here.
+For anyone looking for a link, committee address or SHHA tool. Open the [directory](https://wiki.sandiahomeowners.org/link/3) for committee sites and email addresses, or use the [guide to public utilities and SHHA Toolbox](https://wiki.sandiahomeowners.org/link/34) to choose a tool.
 
 # Quick Links & Directory
 
@@ -12,7 +12,7 @@ Essential links, mailing lists, SharePoint sites, and chair inboxes — start he
 Get step-by-step help from the SHHA Wiki chatbot. Try “How do I find my committee’s SharePoint files?”  
 Microsoft sign-in required. Use your SHHA account or the account SHHA invited.</p>
 
-**Who this is for:** staff and volunteers looking for everyday links. New here? [Choose your starting point](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/overview). For an access problem, contact [IT Help](mailto:ithelp@sandiahomeowners.org).
+**Who this is for:** staff and volunteers looking for everyday links. New here? [Choose your starting point](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/overview) or [browse all wiki chapters](/books/shha-it-help-guide). For an access problem, contact [IT Help](mailto:ithelp@sandiahomeowners.org).
 
 **Bookmark [wiki.sandiahomeowners.org](https://wiki.sandiahomeowners.org/).** This is the everyday SHHA directory. Direct permalink: [wiki.sandiahomeowners.org/link/3](https://wiki.sandiahomeowners.org/link/3).
 
@@ -77,13 +77,480 @@ Need to explain how to use a temporary task-group address? Share this page: [Com
 - [Update your information and preferences](https://wiki.sandiahomeowners.org/link/43) — when to use Member Area sign-in or the Account Request form; GRIT, email and directory choices.
 - [Membership requests and tracking](https://wiki.sandiahomeowners.org/link/44) — current office handling and the limits of billing confirmation.
 
-Office staff: use the [Staff task guide](https://wiki.sandiahomeowners.org/link/13) for ownership, manual residents and website volunteers.
+Office staff can find ownership changes, resident records and other procedures in [Office operations](/books/shha-it-help-guide/chapter/office-operations).
 
-Office and welcoming teams: start in [Membership and outreach](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/chapter/membership-and-outreach) for request handling, inherited membership definitions and Welcome Visits.
+Find [tram pass kiosk instructions](/link/39) or browse [Resident services and membership](/books/shha-it-help-guide/chapter/resident-services-and-membership) for membership coverage and Welcome Visits.
 
 ## Forms surveys and RSVPs
 
 Use [Create forms surveys and RSVPs](https://wiki.sandiahomeowners.org/link/48) to build a Google form, share its responder link and give a requesting chair a separate read-only results-sheet link. Google Forms is preferred for SHHA’s external sharing workflow.
+
+# Public Utilities and SHHA Toolbox
+
+**Who this is for:** neighbors looking for public tools, and staff or volunteers doing approved SHHA work. Choose a public link below, or sign in to see Your toolbox.
+
+## Public utilities
+
+- [Membership and Communication Statistics](https://dashboard.sandiahomeowners.org/): aggregate totals, communication reach and a one-page report.
+- [Neighborhood map](https://sandia-heights-homeowners-association.github.io/SHHA-map/): published map layers, legends and neighborhood information.
+- [GRIT submissions](https://sandiaheightsgrit.app/): submit contributions and photographs; use [the submission guide](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/grit-content-rules-and-submission-guide) for preparation and deadlines.
+- [IT help wiki](https://wiki.sandiahomeowners.org/): read instructions without signing in.
+
+## Open Your toolbox
+
+1. Open [SHHA Toolbox](https://toolbox.sandiahomeowners.org/) and choose Microsoft sign-in, or use [the Toolbox sign-in link](https://toolbox.sandiahomeowners.org/.auth/login/aad?post_login_redirect_uri=%2Ftools).
+2. Use your approved SHHA Microsoft account or invited personal email. Toolbox access does not require an SHHA mailbox or paid mailbox license.
+3. On **Your toolbox**, open a card marked **Private · Available**. A gray Restricted card means you need that tool’s approved access. Ask IT Help; sign-in alone does not grant access.
+
+Website administration, committee SharePoint and GRIT editorial access are separate from Toolbox access. Use [Quick Links &amp; Directory](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/quick-links-directory) for committee sites.
+
+## Choose the task
+
+<table id="bkmrk-tooluse-it-forfirst-"><thead><tr><th>Tool</th><th>Use it for</th><th>First action and expected result</th></tr></thead><tbody><tr><td>Reminders</td><td>Review and activate scheduled messages tied to calendar events.</td><td>Follow [the Reminders procedure](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/shha-reminders). Save a draft, review the exact emails and dates, then activate future delivery.</td></tr><tr><td>Invite volunteers</td><td>Invite a new external Microsoft guest using personal email.</td><td>Confirm the requested address and approved memberships. Review the invitation before sending; it is a real email. This guest workflow does not create a paid SHHA mailbox. Use [the account SOP](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/sop-new-users-mailboxes-groups) for a requested mailbox.</td></tr><tr><td>Automatic emailer</td><td>Send Microsoft group membership updates and optional one-time rosters.</td><td>Check service status and Recent emails. Change membership in Microsoft 365, not here. Instant, Daily digest and Off control group notices; a first baseline sends no introduction.</td></tr><tr><td>Welcome Visits</td><td>Coordinate incoming-household welcomes and committee work. Follow the [Welcome Visits guide](https://wiki.sandiahomeowners.org/link/47).</td><td>Review the household and whether the date is recorded or estimated, then record assignment, Packet created, Delivered and notes as appropriate. These are separate actions. See [the ownership-change and manual-resident guide](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/record-a-property-ownership-change-office-guide) for the source record.</td></tr><tr><td>Addresses &amp; people</td><td>Look up website records and review address, contact and GRIT questions.</td><td>Start with Simple search. Advanced and Quick checks require their own permissions. Inspect evidence before acting; a membership flag is not proof of payment, and a missing GRIT association is not proof of opting out. Corrections belong on the website. For the multi-property comparison, see [inherited membership definitions](https://wiki.sandiahomeowners.org/link/46).</td></tr><tr><td>Printed Directory</td><td>Generate consent-aware directory sections and covers.</td><td>Load records, check layout with a one-page PDF preview, then generate the required sections. Refresh and regenerate after website corrections. Keep resident downloads private.</td></tr><tr><td>Membership reconciliation</td><td>Compare SHS billing information with website records.</td><td>A comparison tool is available, but SHHA does not currently have a routine audit procedure against SHS records. Suggestions are review leads, not proof of billing; the tool does not correct website records. See [current membership handling](/link/44).</td></tr><tr><td>Bulk emailer</td><td>Prepare personalized messages and paced campaigns.</td><td>Import recipients, write, and review the actual messages and recipients. Confirm sender readiness and the intended schedule before approving delivery. Preparing a draft does not establish that sending is configured.</td></tr></tbody></table>
+
+## Understand automatic group notices
+
+1. Make membership changes in Microsoft 365. The Automatic emailer observes groups automatically; staff do not add groups to a monitoring list.
+2. Check Mailing-list timing: Instant, Daily digest or Off. Daily notices summarize net changes. Off stops automatic group notices but keeps monitoring; separate removal notices and explicit one-time updates have their own controls.
+3. Use Recent emails for submission status. If a send is unconfirmed, ask IT Help to check delivery evidence before sending again.
+4. For an optional one-time roster, open Send a one-time update and review the preview and recipients before sending. That action sends real email.
+
+## Help and next steps
+
+Administrators have separate Permissions and Operational status links. A status display is not proof that a recipient received an email. Keep resident information, reports and submissions in their approved protected systems.
+
+For an email-address request, contact [office staff](mailto:office@sandiahomeowners.org). For setup or access problems, contact [IT Help](mailto:ithelp@sandiahomeowners.org).
+
+IT maintainers: start with [IT Infrastructure and Handover](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/it-infrastructure-and-handover).
+
+# Getting Started
+
+New to the wiki or joining SHHA as a volunteer? [Choose your starting point](https://wiki.sandiahomeowners.org/link/9). If you already have a Microsoft invitation, open [Welcome to SHHA](https://wiki.sandiahomeowners.org/link/49) and follow the sign-in screens.
+
+# Overview
+
+**Who this is for:** anyone using SHHA IT services, from first-time volunteers to the next IT administrator. Choose your route below. You can read this wiki without signing in; editing uses your approved Microsoft identity.
+
+**Any SHHA volunteer who wants their own SHHA email address may have one.** A personal address such as `first.last@sandiahomeowners.org` is available to volunteers as well as staff. Volunteers may also keep using personal email for committee messages and approved SharePoint guest access. Ask office staff for your preferred option; see [account setup and current license costs](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/sop-new-users-mailboxes-groups).
+
+For an email-address request, contact [office staff](mailto:office@sandiahomeowners.org). For setup or access problems, contact [IT Help](mailto:ithelp@sandiahomeowners.org).
+
+## Start Here — Find Your Path
+
+Different people need different things from this guide. Find your role below and follow the links.
+
+<table id="bkmrk-who-you-arestart-wit"><thead><tr><th>Who you are</th><th>Start here</th><th>First action and next step</th></tr></thead><tbody><tr><td>Resident updating information or preferences</td><td>[Resident account and preferences guide](/link/43)</td><td>Choose existing-account sign-in or an account request, then review contact details, GRIT and directory choices. For tram passes or membership, see [Resident services and membership](/books/shha-it-help-guide/chapter/resident-services-and-membership).</td></tr><tr><td>Resident or visitor</td><td>[Public utilities](/books/shha-it-help-guide/page/public-utilities-and-shha-toolbox)</td><td>Open the dashboard, map or GRIT submission form; no account is needed.</td></tr><tr><td>Volunteer using personal email</td><td>[Accept your invitation](/books/shha-it-help-guide/page/welcome-to-shha)</td><td>Use the email address that received the invitation, then open your committee SharePoint site.</td></tr><tr><td>Volunteer with an SHHA account</td><td>[Use your SHHA account](/books/shha-it-help-guide/page/volunteer-with-shha-email)</td><td>Sign in with your own account for email and committee documents.</td></tr><tr><td>Officer with a shared role mailbox</td><td>[Open your role mailbox](/books/shha-it-help-guide/page/volunteer-with-shha-email)</td><td>Use your own licensed SHHA account. The six shared role addresses are not separate sign-ins.</td></tr><tr><td>Committee chair or task-force lead</td><td>[Use the committee mailing list](/books/shha-it-help-guide/page/committee-and-group-email-guide)</td><td>Your own email address and approved committee membership are enough for ordinary committee work; see [committee documents](/books/shha-it-help-guide/page/committee-sharepoint-guide).</td></tr><tr><td>Board member</td><td>[Open Board materials](/books/shha-it-help-guide/page/new-board-member-guide)</td><td>Start with Board SharePoint. If you use personal email, first follow the [invitation instructions](/books/shha-it-help-guide/page/welcome-to-shha).</td></tr><tr><td>Office staff</td><td>[Staff guide](/books/shha-it-help-guide/page/staff)</td><td>Use [Office operations](/books/shha-it-help-guide/chapter/office-operations) for ownership changes, resident records, onboarding and reminders.</td></tr><tr><td>GRIT contributor</td><td>[Submit to the GRIT](/books/shha-it-help-guide/page/grit-content-rules-and-submission-guide)</td><td>Choose the right contribution type, prepare your files and use the submission portal.</td></tr><tr><td>GRIT editor or layout volunteer</td><td>[Production handoffs](/books/shha-it-help-guide/page/grit-internal-production-reference)</td><td>Use the [monthly editor procedure](/link/36) to prepare an issue and the [monthly layout guide](/link/23) for InDesign work.</td></tr><tr><td>Incoming IT administrator</td><td>[IT infrastructure and handover](/books/shha-it-help-guide/page/it-infrastructure-and-handover)</td><td>Arrange individual access through the office, then use [Microsoft 365 email building blocks](/books/shha-it-help-guide/page/m365-email-building-blocks) and the setup procedures.</td></tr></tbody></table>
+
+---
+
+*This is the main orientation page for SHHA volunteers. You do not need to be technical to use this guide.*
+
+---
+
+<a id="bkmrk--2"></a>## What System Does SHHA Use?
+
+SHHA primarily uses **Microsoft 365** for:
+
+- Committee mailing lists
+- Shared inboxes (officer roles)
+- File storage (SharePoint)
+- Internal collaboration
+ 
+Microsoft 365 owns Board meeting dates; the staff-selected Google calendar owns GRIT deadlines. Toolbox imports dates. Staff save, review and activate reminder setups in Toolbox; importing an event does not authorize sending.
+
+---
+
+<a id="bkmrk--4"></a>## Do I Need a New Microsoft Account?
+
+**If you choose personal-email guest access:** use the same email address that received your SHHA invitation. If you request your own SHHA mailbox, office staff arrange a separate licensed SHHA account.
+
+When first added, you receive a Microsoft invitation email and must accept it once. After acceptance you can:
+
+- Access committee SharePoint files
+- Receive group emails
+- Open shared documents
+ 
+If access fails, the most common cause is that the original invitation was never accepted.
+
+---
+
+<a id="bkmrk--6"></a>## Committee Mailing Lists (Microsoft Groups)
+
+Each SHHA committee has a mailing list so one address reaches the whole committee.
+
+### Typical flow
+
+1. Committee chair informs office staff.
+2. Office invites volunteer as an external Microsoft user.
+3. Volunteer accepts Microsoft invitation.
+4. Volunteer is added to committee mailing list.
+ 
+<div id="bkmrk-invitation-emails-ma">Invitation emails may mention Teams or other services. You can ignore those references.</div>---
+
+<a id="bkmrk--8"></a>## Committee SharePoint Sites (Where Files Live)
+
+Each committee has a SharePoint site that acts as its long-term file cabinet and working library.
+
+<div id="bkmrk-important%3A-sharepoin">**Important:** SharePoint navigation through Microsoft menus is often confusing. Use the direct SharePoint links provided in committee materials or this help guide.</div>---
+
+<a id="bkmrk--10"></a>## File Sharing Rule (Most Important)
+
+**Do not** try to share files directly with committee groups when members are external users. Instead:
+
+1. Upload the file to SharePoint.
+2. Note the folder and file name in the committee Documents library.
+3. Email the committee site address from [Quick Links](/link/3), folder and file name to the committee mailing list.
+ 
+Follow the [SharePoint screenshot guide](/link/7). Do not use Share or Copy link as the handoff for external members; keep the working document in the group library.
+
+---
+
+<a id="bkmrk--12"></a>## Shared Role Inboxes (Officers)
+
+Officer mailboxes stay with the role, not the person. Examples:
+
+- `president@sandiahomeowners.org`
+- `vicepresident@sandiahomeowners.org`
+- `secretary@sandiahomeowners.org`
+- `treasurer@sandiahomeowners.org`
+ 
+**Best practice:** Reply from the shared role inbox, or CC it, so records are preserved for SHHA business.
+
+---
+
+<a id="bkmrk--14"></a>## Board Materials and Calendar
+
+- Board materials should be uploaded directly to Board SharePoint.
+- Board reminder setups are reviewed and activated in SHHA Toolbox → Reminders. Edit Board meetings in Outlook or Teams and invite admin@sandiahomeowners.org. GRIT deadlines use the staff-selected Google calendar. Contact office staff or IT Help about missing reminders.
+ 
+If reminders are missing, contact office staff or **ITHelp@sandiahomeowners.org**.
+
+---
+
+<a id="bkmrk--16"></a>## Record-Keeping and Archive
+
+All committee mailing lists include an archival account (`admin@sandiahomeowners.org`) for retention.
+
+The archive inbox is not monitored and does not reply.
+
+---
+
+<a id="bkmrk--18"></a>## Where to go next
+
+- [Quick Links &amp; Directory](/books/shha-it-help-guide/page/quick-links-directory) for everyday destinations.
+- [FAQ](/books/shha-it-help-guide/page/faq) for access and email problems.
+- [Committee SharePoint Guide](/books/shha-it-help-guide/page/committee-sharepoint-guide) for opening and uploading documents.
+
+Need help? Email [IT Help](mailto:ithelp@sandiahomeowners.org) with the address you signed in with, the link you opened and the error message. For membership changes, contact [office staff](mailto:office@sandiahomeowners.org).
+
+## Public utilities and staff tools
+
+Use the [public utilities guide](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/public-utilities-and-shha-toolbox) for statistics, the neighborhood map and GRIT submissions. [Quick Links &amp; Directory](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/quick-links-directory) has the everyday destinations. Staff toolbox functions require Microsoft sign-in and separate access; public tools do not require a toolbox account.
+
+# Quick Start for New Volunteers
+
+**Who this is for:** new SHHA volunteers. First choose which email address you want to use; office staff can help with either option.
+
+Already received an invitation? Start at [Welcome to SHHA](https://wiki.sandiahomeowners.org/link/49) for pictures of the email and first sign-in.
+
+## Choose your email address
+
+**Any SHHA volunteer who wants their own SHHA email address may have one.** A personal address such as `first.last@sandiahomeowners.org` is available to volunteers as well as staff. Volunteers may also keep using personal email for committee messages and approved SharePoint guest access. Ask office staff for your preferred option; see [account setup and current license costs](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/sop-new-users-mailboxes-groups).
+
+1. **Keep personal email:** ask office staff to invite that address and add your approved committee memberships. Follow [the invitation guide](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/volunteer-without-shha-email) and accept the invitation using that address.
+2. **Request SHHA email:** ask office staff for a personal SHHA mailbox. After setup, follow [the SHHA account guide](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/volunteer-with-shha-email) and sign in with your own address.
+
+## Check email and committee documents
+
+1. Open your committee site from [Quick Links &amp; Directory](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/quick-links-directory). Select Documents; you should see the committee files.
+2. Follow the [Committee SharePoint Guide](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/committee-sharepoint-guide) to open or upload a file.
+3. Confirm a committee test message arrives at the address you chose. Send committee-wide messages from your own account to the committee mailing list.
+
+## If you also hold an officer role
+
+President, Vice President, Secretary, Treasurer, ACC Chair and CSC Chair have shared role mailboxes. These belong to the position and are separate from a person's own mailbox. Open the role mailbox through your own licensed SHHA account after the office arranges Full Access and Send As. Follow [the shared-mailbox instructions](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/volunteer-with-shha-email) and test opening, receiving and sending from the role address.
+
+For an email-address request, contact [office staff](mailto:office@sandiahomeowners.org). For setup or access problems, contact [IT Help](mailto:ithelp@sandiahomeowners.org).
+
+# Welcome to SHHA
+
+Welcome to the Sandia Heights Homeowners Association. If you’re joining a committee or task group, start with the invitation sent to the email address you gave the office.
+
+**Using your personal email?** Follow the three steps below. **Received a new SHHA email account?** Start with the [SHHA email setup guide](/link/14).
+
+## 1. Accept your SHHA invitation
+
+1. Open the personal inbox you gave the office. Look for an email from **Microsoft Invitations** about collaborating with **SHHA**. If you don’t see it, check Spam or Junk.
+2. Check that you were expecting the invitation and that it identifies SHHA. In that email, select **Accept invitation**. A separate Teams or group welcome email may arrive. You can start as soon as the SHHA invitation arrives.
+
+[![Microsoft example invitation email with an Accept Invitation button](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-11/tAF05TzHrCWtOg0S-microsoft-invitation.jpg)](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-11/tAF05TzHrCWtOg0S-microsoft-invitation.jpg)
+
+*Look for Accept invitation in the email. Microsoft’s sample uses Contoso. Your invitation should identify SHHA.* [Microsoft Learn example](https://learn.microsoft.com/en-us/entra/external-id/invitation-email-elements).
+
+## 2. Sign in with that same email
+
+1. Enter **the exact personal email address that received the invitation** and select **Next**. If the browser shows another account, choose **Use another account** if offered. You can also open the invitation in a private browser window to start with a fresh sign-in.
+2. Follow the prompt Microsoft gives you. If it recognizes an account for that email address, sign in as prompted. If you see **Send code**, select it, check that same inbox, and enter the new code in the Microsoft window. Leave that window open while you check your email.
+3. If Microsoft asks you to **Review permissions**, read the prompt and check that it names SHHA. Select **Accept** if it matches the invitation you expected. Microsoft may then open an app page. Continue to your committee site in step 3.
+
+[![Microsoft sign-in screen with a blank email field and Next button](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-11/NITDO3xUvMLSYeRe-personal-email-sign-in.jpg)](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-11/NITDO3xUvMLSYeRe-personal-email-sign-in.jpg)
+
+*Enter the personal email address the office invited, then select Next.*
+
+[![Microsoft example sign-in with a Send code button](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-11/wndWdAT4aL56NZH0-microsoft-send-code.jpg)](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-11/wndWdAT4aL56NZH0-microsoft-send-code.jpg)
+
+*If you see Send code, select it and check your invited inbox. This is a Microsoft sample.* [Microsoft Learn example](https://learn.microsoft.com/en-us/entra/external-id/one-time-passcode#user-experience-for-one-time-passcode-guest-users).
+
+[![Microsoft example Enter code screen with a Sign in button](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-11/Xu5URzhZruJhEPwM-microsoft-enter-code.jpg)](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-11/Xu5URzhZruJhEPwM-microsoft-enter-code.jpg)
+
+*Use the new code from your own inbox, then select Sign in. The digits in this Microsoft example are sample digits.* [Microsoft Learn example](https://learn.microsoft.com/en-us/entra/external-id/one-time-passcode#user-experience-for-one-time-passcode-guest-users).
+
+## 3. Open your committee’s files
+
+1. Once the office confirms your group access, find your committee’s site in [Quick Links &amp; Directory](/link/3). Open it in your browser and use the same invited email if asked to sign in.
+2. Choose **Documents**. If the home page already shows Documents, open the folder there or select **See full library**. Bookmark the committee site for next time.
+3. When the office sends a test message to the committee list, check that it arrives at your personal address and confirm with the office.
+
+For pictures of Documents and how to find or share a file, follow the [Committee SharePoint Guide](/link/7). To use your committee mailing list, see the [Committee and Group Email Guide](/link/4).
+
+## If you get stuck
+
+**No invitation?** Ask [the office](mailto:office@sandiahomeowners.org) to confirm your email address and check the invitation. **Access denied after accepting?** Check which email you used. Ask the office to verify that the same address is in the correct committee group.
+
+For sign-in help, email [IT Help](mailto:ithelp@sandiahomeowners.org) with your invited email address, committee name and what you see on screen. Keep passwords, one-time codes and your invitation link private.
+
+# Volunteer and Board guides
+
+For volunteers and Board members. Choose the guide for the account you use: [personal email](https://wiki.sandiahomeowners.org/link/16) or [an SHHA mailbox](https://wiki.sandiahomeowners.org/link/14). New Board members can go straight to the [Board guide](https://wiki.sandiahomeowners.org/link/17).
+
+# Volunteer without SHHA Email
+
+This page is for volunteers who participate using a personal email address. You usually do **not** need a paid Microsoft license.
+
+**Any SHHA volunteer who wants their own SHHA email address may have one.** A personal address such as `first.last@sandiahomeowners.org` is available to volunteers as well as staff. Volunteers may also keep using personal email for committee messages and approved SharePoint guest access. Ask office staff for your preferred option; see [account setup and current license costs](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/sop-new-users-mailboxes-groups).
+
+For an email-address request, contact [office staff](mailto:office@sandiahomeowners.org). For setup or access problems, contact [IT Help](mailto:ithelp@sandiahomeowners.org).
+
+**Just received an invitation?** [Welcome to SHHA](https://wiki.sandiahomeowners.org/link/49) shows the invitation, sign-in and email code screens step by step.
+
+## First-Time Setup
+
+1. Look for the SHHA organization invitation. A separate group/Teams message may also arrive; you do not need to wait for two emails.
+2. Open the organization invitation email and click **Accept invitation**.
+3. Use that same email address when prompted to sign in.
+4. Open your committee SharePoint link from the [Quick Links &amp; Directory](/books/shha-it-help-guide/page/quick-links-directory) page.
+5. Confirm you receive committee mailing list messages.
+
+## Invitation messages you may receive
+
+### 1) Organization invitation email (expected but confusing)
+
+The subject is usually similar to **"Anna, SHHA invited you to collaborate with SHHA"**.
+
+The email usually includes:
+
+- A warning message telling you to proceed only if you trust the sender and organization
+- **From:** Microsoft Invitations on behalf of the inviting organization. Look for SHHA and the name of the person who invited you in the message.
+- **Organization:** SHHA
+- **Domain:** sandiahomeowners.org
+
+This is the important one. Click **Accept invitation** to activate your access.
+
+After you select **Accept invitation**, sign in and complete any permissions prompt for SHHA. Microsoft may then open an app page. Use the direct links on the [Quick Links &amp; Directory](/books/shha-it-help-guide/page/quick-links-directory) page for useful pages and mailing lists.
+
+### 2) Optional group or Teams message
+
+You may also get an email with a subject like **"You have been added to a team in Microsoft Teams"**.
+
+This is a default Microsoft message and cannot be customized by SHHA.
+
+For external volunteers, we do **not** recommend using Teams for SHHA work. Instead, follow the SharePoint links on the [Quick Links &amp; Directory](/books/shha-it-help-guide/page/quick-links-directory) page for the groups you are part of.
+
+## What You Can Expect
+
+- You can receive committee group email at your personal address.
+- You can open SharePoint documents you were granted access to.
+- You may see references to Microsoft tools SHHA does not use (safe to ignore).
+- You may receive Teams-related emails even though your normal workflow is email and SharePoint.
+
+## Most Common Mistakes
+
+- **Not accepting the invitation** — until you do, access will fail.
+- **Trying to use Teams** instead of opening the committee SharePoint site in your browser.
+- **Using the file’s Share or Copy link controls** instead of sending the committee site address, folder and file name.
+- **Sending attachments** when the file belongs in SharePoint.
+
+## Correct File Sharing Pattern
+
+1. Upload the file to the **correct committee SharePoint Documents library**.
+2. Use the committee’s **site address from [Quick Links](/link/3)**, then give the folder and exact file name.
+3. Email those details to the committee list or intended volunteer. They open the site using the email address already approved for committee access.
+
+**Do not use the file’s Share or Copy link button for external volunteers.** Those file-sharing links do not work for SHHA’s external-volunteer handoff. Follow the [SharePoint screenshot guide](/link/7).
+
+See the [illustrated SharePoint guide](/link/7) for opening, uploading and finding committee files.
+
+## Need Help?
+
+Contact <ITHelp@sandiahomeowners.org> if you cannot access files or receive committee messages.
+
+### Related Pages
+
+- [Overview](/books/shha-it-help-guide/page/overview)
+- [FAQ](/books/shha-it-help-guide/page/faq)
+- [Quick Links &amp; Directory](/books/shha-it-help-guide/page/quick-links-directory)
+
+# Volunteer with SHHA Email
+
+*This page is for volunteers who already have an SHHA mailbox and may also have role-based inbox access.*
+
+**Any SHHA volunteer who wants their own SHHA email address may have one.** A personal address such as `first.last@sandiahomeowners.org` is available to volunteers as well as staff. Volunteers may also keep using personal email for committee messages and approved SharePoint guest access. Ask office staff for your preferred option; see [account setup and current license costs](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/sop-new-users-mailboxes-groups).
+
+For an email-address request, contact [office staff](mailto:office@sandiahomeowners.org). For setup or access problems, contact [IT Help](mailto:ithelp@sandiahomeowners.org).
+
+---
+
+<a id="bkmrk--1"></a>## What You Should Use
+
+- Your **SHHA email account** for routine communication.
+- **Committee mailing lists** for group communication.
+- **SharePoint links** for committee files.
+ 
+---
+
+<a id="bkmrk--3"></a>## Shared Role Inbox Basics
+
+Only the six officer roles have shared mailboxes: President, Vice President, Secretary, Treasurer, ACC Chair, and CSC Chair. Other committee chairs and task-force leads do not get shared mailboxes.
+
+An officer may also be included in a committee group using another email address, but shared-mailbox access always uses the officer's SHHA account.
+
+- Sign in to Outlook with your own licensed `@sandiahomeowners.org` account.
+- The office grants your account **Full Access** and **Send As**.
+- Add the shared mailbox manually in Outlook; it may not appear automatically.
+- Use the role mailbox for official role business, or copy it so the message is archived with the role.
+
+You cannot log in directly to a shared mailbox. It is not a separate person or password; it is a role inbox opened through your own account.
+
+See [Microsoft's current instructions for opening and using a shared mailbox in Outlook](https://support.microsoft.com/en-us/outlook/sharing/open-and-use-a-shared-mailbox-in-outlook), and see the [FAQ for replying from a role mailbox](/books/shha-it-help-guide/page/faq#bkmrk--11) or [adding one that does not appear](/books/shha-it-help-guide/page/faq#bkmrk--13).
+
+---
+
+## Why The President Has Two Email Addresses
+
+Short version: `robin.otten@sandiahomeowners.org` is Robin's personal SHHA account. `president@sandiahomeowners.org` is the President mailbox. One belongs to the person; one belongs to the office.
+
+<table id="bkmrk-addresswhat-it-isuse"> <thead> <tr><th>Address</th><th>What it is</th><th>Use it for</th></tr> </thead> <tbody> <tr> <td>`robin.otten@sandiahomeowners.org`</td> <td>Robin's own SHHA sign-in and personal work account</td> <td>Signing in to Microsoft, opening Outlook/SharePoint, and messages meant specifically for Robin as a person</td> </tr> <tr> <td>`president@sandiahomeowners.org`</td> <td>The shared President inbox</td> <td>Official President business that future Presidents may need to see later</td> </tr> </tbody></table>
+
+Yes, two inboxes is annoying. Think of it as a key and a filing cabinet: Robin's account is the key that lets her into Microsoft; the President inbox is the filing cabinet that stays with the office when the next President takes over.
+
+This is why SHHA keeps both addresses:
+
+- **Continuity:** President email history stays with the President role.
+- **Less confusion later:** The public address does not change every time the role changes.
+- **Record keeping:** Important President conversations are not stranded in one person's personal mailbox.
+- **Cleaner handoff:** IT can give the next President access to the same role inbox.
+
+**Simple rule:** if it is official President business, use `president@sandiahomeowners.org`. If it is about Robin personally, use `robin.otten@sandiahomeowners.org`. If you are not sure, the President inbox is usually the safer mailbox for SHHA business.
+
+---
+
+<a id="bkmrk--6"></a>## File Sharing Rule
+
+For committee documents:
+
+1. Upload the file to the **correct committee SharePoint Documents library**.
+2. Use the committee’s **site address from [Quick Links](/link/3)**, then give the folder and exact file name.
+3. Email those details to the committee list or intended volunteer. They open the site using the email address already approved for committee access.
+
+**Do not use the file’s Share or Copy link button for external volunteers.** Those file-sharing links do not work for SHHA’s external-volunteer handoff. Follow the [SharePoint screenshot guide](/link/7).
+
+Avoid one-off attachments for files that should remain in committee records.
+
+---
+
+<a id="bkmrk--8"></a>## If You Are Not Seeing Something
+
+- Confirm you are signed in with your SHHA account.
+- Confirm your committee membership is current.
+- Contact **ITHelp@sandiahomeowners.org** if access is still missing.
+ 
+### Related Pages
+
+- [Overview](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/overview)
+- [FAQ](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/faq)
+- [Quick Reference](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/quick-reference)
+
+# New Board Member Guide
+
+*Welcome to the Board. The good news: there is no secret handshake. The mildly annoying news: Microsoft may still ask you to sign in like there is one.*
+
+**First action:** confirm which email address the office has added to the Board group. You can use personal email with an accepted guest invitation, or request your own SHHA mailbox. Start with [the volunteer quick start](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/quick-start-for-new-volunteers), then open Board documents.
+
+## Short Version
+
+1. Use the [Board SharePoint site](https://shha.sharepoint.com/sites/BOARD/) for meeting packets, pre-reads, and Board working files.
+2. Read the meeting pre-reads before Board meetings.
+3. You can upload files to the Board SharePoint when you need to share material with the Board.
+4. When Trish asks for agenda items, email her anything you want added about a week before the meeting.
+5. If you cannot open something, contact **ITHelp@sandiahomeowners.org** and include the link that failed.
+
+## Board SharePoint: Where The Board Files Live
+
+The Board SharePoint site is the Board's file cabinet. It is where meeting pre-reads, packets, drafts, and reference files should live.
+
+**Direct link:** [https://shha.sharepoint.com/sites/BOARD/](https://shha.sharepoint.com/sites/BOARD/)
+
+If Microsoft drops you into a confusing page, do not take it personally. Use the direct link above. It is the front door.
+
+## Meeting Pre-Reads
+
+Before a Board meeting, check the Board SharePoint for the meeting materials. These are the pre-reads: the things everyone is expected to look at before the meeting so the meeting can be a meeting, not a dramatic public reading of PDFs.
+
+If a document seems missing, ask Trish or office staff. If the link opens for others but not for you, contact ITHelp.
+
+## Uploading Files For The Board
+
+Board members can upload files to the Board SharePoint.
+
+1. Open the [Board SharePoint site](https://shha.sharepoint.com/sites/BOARD/).
+2. Open the document library or the folder Trish or the Board is using for that meeting/topic.
+3. Click **Upload**, then choose your file.
+4. After uploading, send the Board or Trish the **Board site address, folder and exact file name**. **Do not use the file’s Share or Copy link button for external members.** Follow the [SharePoint screenshot guide](/link/7).
+
+When in doubt, use a clear file name with the topic and date. Future-you and future-neighbors will appreciate it.
+
+## Agenda Items
+
+Trish will usually prompt Board members for agenda items before a meeting. When she does, send her any agenda item you want considered about a week in advance.
+
+A helpful agenda request includes:
+
+- A short title.
+- Whether the item is for information, discussion, or a decision.
+- The Board site address, folder and exact file name for any background document.
+- Any timing concern, such as "needs a vote this month."
+
+## Board Email Basics
+
+- Use **board@sandiahomeowners.org** when the whole Board should receive a message.
+- Use your own account for ordinary email and Microsoft sign-in.
+- If you also hold an officer role, use that role inbox for official role business so the history stays with the office.
+
+## Quick Help
+
+- **Access denied?** Make sure you accepted the Microsoft invitation, then contact ITHelp if it still fails.
+- **Cannot find pre-reads?** Ask Trish or office staff where that meeting's packet is stored.
+- **Unsure where to upload?** Ask before creating a new folder. Tidier folders make calmer neighbors.
+
+## Related Pages
+
+- [Quick Links &amp; Directory](/books/shha-it-help-guide/page/quick-links-directory)
+- [Volunteer with SHHA Email](/books/shha-it-help-guide/page/volunteer-with-shha-email)
+- [FAQ](/books/shha-it-help-guide/page/faq)
+
+# Email, files and forms
+
+For committee members, volunteers and office staff doing everyday work. Learn how to [email your committee](https://wiki.sandiahomeowners.org/link/4), [open and share committee files](https://wiki.sandiahomeowners.org/link/7), or [create a survey or RSVP](https://wiki.sandiahomeowners.org/link/48).
 
 # Committee and Group Email Guide
 
@@ -153,6 +620,150 @@ If Microsoft emails mention Teams, that is default wording and can be ignored fo
 - [Quick Reference](/books/shha-it-help-guide/page/quick-reference)
 - [Volunteer without SHHA Email](/books/shha-it-help-guide/page/volunteer-without-shha-email)
 - [FAQ](/books/shha-it-help-guide/page/faq)
+
+# Committee SharePoint Guide
+
+**For committee members, Board members and anyone sending them a file, including volunteers who use a personal email address.** Office staff arrange access; volunteers use the committee’s shared files in their web browser.
+
+**Start here:** open your committee site from [Quick Links &amp; Directory](/link/3). Its **Documents** library is the committee’s shared file cabinet. The pictures below show the buttons to use.
+
+## Send people to the site, folder and file
+
+**Do not use the file’s Share or Copy link button for external volunteers.** Those file-sharing links do not work for SHHA’s external-volunteer handoff. Put the file in the committee’s Documents library, then email the **committee site address, folder and file name**.
+
+**A committee site address is different from a file-sharing link.** Use the committee address listed in [Quick Links](/link/3), such as [https://shha.sharepoint.com/sites/BOARD/](https://shha.sharepoint.com/sites/BOARD/). Do not generate a link from the file’s Share or Copy link controls. The volunteer’s approved committee membership gives them access.
+
+[![Share and Copy link controls to avoid for the SHHA external-volunteer file handoff](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-11/qveNRgsT8jp1vyuI-sharepoint-avoid-sharing-links.jpg)](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-11/qveNRgsT8jp1vyuI-sharepoint-avoid-sharing-links.jpg)
+
+*Do not use the Share or Copy link buttons shown here. Send the committee site address from Quick Links, followed by the folder and file name. Select the picture to enlarge it.*
+
+## Before a new volunteer opens files
+
+1. Ask [office staff](mailto:office@sandiahomeowners.org) to confirm the volunteer’s **personal email address** is added to the correct committee group. They can use Gmail, Yahoo, iCloud or another personal address.
+2. The volunteer opens SHHA’s Microsoft invitation in that inbox and selects **Accept invitation**. Follow the [invitation and sign-in guide](/link/16) if this is their first visit.
+3. Use that **same email address** to sign in to SharePoint. An SHHA mailbox is not required for this access.
+
+If the person has not been added or invited, contact office staff. Sending a different file-sharing link will not fix missing committee access.
+
+## Open the file using your personal email
+
+1. Open [Quick Links &amp; Directory](/link/3) and select your committee’s SharePoint address.
+2. Sign in with the **personal email address that received the SHHA invitation**. If another account is already selected, use the option to sign in with the invited account.
+3. Follow Microsoft’s sign-in prompts. If Microsoft emails a one-time passcode, get it from that same inbox and enter it.
+4. Select **Documents**. Some sites already show Documents on their home page.
+5. Open the folder named in the sender’s message, then select the file name. Bookmark the committee site for your next visit.
+
+[![Quick Links committee directory with Board, ACC and CPC site addresses](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-11/VIcCzoToSTVZw7fE-sharepoint-directory.jpg)](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-11/VIcCzoToSTVZw7fE-sharepoint-directory.jpg)
+
+*1. Open Quick Links and choose your committee’s site address. These are site addresses, not links generated by a file’s Share button. Select the picture to enlarge it.*
+
+[![Microsoft sign-in screen with an empty email field and Next button](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-11/l5udCIlkUm1p9dSe-sharepoint-personal-email-sign-in.jpg)](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-11/l5udCIlkUm1p9dSe-sharepoint-personal-email-sign-in.jpg)
+
+*2. Enter the same personal email address that received your SHHA invitation, then choose Next. The picture is deliberately blank; use your own invited address. Select the picture to enlarge it.*
+
+[![SharePoint site navigation showing Documents and the document-library toolbar](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-11/n8r3iCrA7WGPsLcP-sharepoint-documents-navigation.jpg)](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-11/n8r3iCrA7WGPsLcP-sharepoint-documents-navigation.jpg)
+
+*Choose Documents to open the committee’s shared file cabinet. The screenshot shows navigation and controls; private files are outside the picture. Select the screenshot to enlarge it.*
+
+## Add a file for the committee
+
+1. Open **Documents** and the correct folder.
+2. Select **Create or upload** → **Files upload**. Some library layouts instead show **Upload** → **Files**.
+3. Choose the file from your computer.
+4. Wait for the upload to finish and confirm the file appears.
+
+To create a file directly in SharePoint, select **Create or upload** and choose Word document, Excel workbook, PowerPoint presentation, or Folder. Some layouts label this menu **New**.
+
+[![Create or upload menu showing Files upload, Folder upload and document choices](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-11/HYlHECT4wEVTpMcg-sharepoint-upload-menu.jpg)](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-11/HYlHECT4wEVTpMcg-sharepoint-upload-menu.jpg)
+
+*Choose Files upload for a file already on your computer. Wait until its name appears in the folder. Folder upload adds a whole folder. Select the screenshot to enlarge it.*
+
+## Send the file location by email
+
+**Once the file is in Documents, tell people exactly where to find it:**
+
+1. Copy the **committee site address from Quick Links**.
+2. Write down the **folder and exact file name**. This saves the recipient from a treasure hunt.
+3. Email those details to the committee mailing list or the intended volunteer’s personal email. Ask them to open the site, choose Documents and follow the folder names.
+
+> The meeting notes are ready.
+> 
+> Open the Board site: https://shha.sharepoint.com/sites/BOARD/
+> 
+> Choose **Documents → Minutes → Draft meeting notes.docx**.
+> 
+> Sign in with the personal email address that received your SHHA invitation.
+
+*The folder and file name above are examples. Replace them with your file’s actual location.*
+
+**Do not use Share or Copy link for this handoff.** Do not grant access file by file or move the committee’s file into a personal OneDrive. Office staff handle membership and access problems.
+
+## Use SharePoint in your browser
+
+If you use Gmail, Yahoo, iCloud, or another personal email address, access committee documents only through the committee SharePoint site in your browser.
+
+- Bookmark the committee SharePoint site.
+- Sign in with the same personal email address that received the SHHA Microsoft invitation.
+- Do not try to add the committee folder to OneDrive.
+- Do not move committee files into a personal OneDrive.
+
+This is the standard SHHA workflow for external committee members. It keeps everyone working from the same group-owned document library.
+
+## Email and documents do different jobs
+
+<table id="bkmrk-tooluse-it-for-your-"><thead><tr><th>Tool</th><th>Use it for</th></tr></thead><tbody><tr><td>Your committee mailing list</td><td>Emailing everyone in the committee</td></tr><tr><td>Your committee SharePoint site</td><td>Storing and working on committee documents</td></tr></tbody></table>
+
+Use the direct site and mailing-list links supplied by office staff or listed in [Quick Links &amp; Directory](/books/shha-it-help-guide/page/quick-links-directory).
+
+## What committee members can do
+
+Committee members have read/write access to the **Documents** library. You may:
+
+- Open and download documents
+- Create folders
+- Upload files
+- Create Word, Excel, or PowerPoint files
+- Edit and rename files
+- Move files within the Documents library
+- Delete files that should no longer be kept
+
+Deleting or moving a file affects everyone, so ask before reorganizing material that may be part of the committee record.
+
+## What office staff handle
+
+Contact office staff for:
+
+- Adding or removing committee members
+- Changes to the SharePoint home page or navigation
+- Permissions changes
+- Help recovering or reorganizing files
+
+The committee chair does not need an `@sandiahomeowners.org` account or site-owner access to work with documents.
+
+## Edit or organize a file
+
+1. Select the file using the circle beside its name, or right-click it.
+2. Choose **Open**, **Rename**, **Move to**, or **Delete**.
+3. Use **Move to** when reorganizing files. Do not download and re-upload a file just to move it.
+
+## Documents Shared with Board
+
+Use **Documents Shared with Board** for enduring reference material Board members may need later, such as procedures, legal analyses, project background, charters, or other non-public reference documents.
+
+If future Board members may need it, do not let it disappear into an old email thread.
+
+**Office users:** choose the committee’s **- Sharepoint** folder for a file the committee needs. A file left in **- Office** is in the separate office workspace. See the [folder pictures and organization guide](/link/5).
+
+## If something does not work
+
+If you see **Access denied** or **Request access**, first check that you used your invited email address and accepted the invitation. If you still cannot get in, contact [office staff](mailto:office@sandiahomeowners.org) or [IT Help](mailto:ITHelp@sandiahomeowners.org). Include:
+
+- The email address used to sign in
+- The SharePoint site or folder being opened
+- The exact error message
+- A screenshot, if possible
+
+**Finished?** Confirm the file appears in the intended Documents folder, then tell the committee its location. For folder placement, continue to [SharePoint Folder Organization](/link/5). If you see Access denied or cannot find a file, contact [office staff](mailto:office@sandiahomeowners.org) or [IT Help](mailto:ithelp@sandiahomeowners.org); do not change sharing permissions to work around it.
 
 # SharePoint Folder Organization
 
@@ -384,222 +995,6 @@ Contact <ITHelp@sandiahomeowners.org> if:
 
 Include the folder name, the account you are signed in with, and a screenshot if possible.
 
-# SHHA Reminders
-
-**Who this is for:** staff and volunteers with approved Reminders access. Start by checking the event in its calendar, then open [SHHA Toolbox](https://toolbox.sandiahomeowners.org/.auth/login/aad?post_login_redirect_uri=%2Ftools) and choose Reminders.
-
-Sign in with your approved SHHA Microsoft account or invited personal-email identity. An SHHA email suffix is not required. Tool access is separate from sign-in; contact IT Help if the card is Restricted.
-
-## Check the event in the right calendar
-
-1. **Board meetings:** the Office organizer creates or edits the Teams/Outlook meeting and invites `admin@sandiahomeowners.org`, including updates and cancellations. That address receives invitations; staff do not maintain duplicate meeting dates there.
-2. **GRIT deadlines:** staff maintain the selected deadline in SHHA’s public Google calendar and mark it Free so it does not reserve the room. The submission guide maintains the publication deadline policy.
-3. Refresh the calendars in Reminders when needed. The tool imports dates; calendar invitation text does not create or authorize a reminder.
-
-## Create and activate a reminder
-
-1. Open **Upcoming emails**. List and Mini calendar show email send dates in Mountain time, not just meeting dates. Select an email to inspect its message, recipients, From/reply address and event.
-2. Choose **New reminder → Choose event**. Select the exact Board meeting, GRIT deadline or other imported event.
-3. Select **This occurrence only** or **Every future occurrence**. Set up a recurring series once.
-4. Write the emails and check exact recipients, From/reply address and timing. All-day deadlines need a send time. Check the actual dates across daylight-saving changes.
-5. Select **Save draft &amp; review**. Read the rendered messages and next actual send dates. A saved draft does not send.
-6. When the preview is correct, select **Activate reminder**. This authorizes future scheduled sends. Saving later changes returns the setup to draft; review and activate it again.
-7. Use **Manage reminders** to find drafts, active or paused setups and completed one-time reminders. Use **Delivery history** to review earlier attempts.
-
-Saved messages and recipient groups are shortcuts copied into a setup. Editing the library later does not silently update existing setups. Review the actual setup before activating it.
-
-## If something is wrong
-
-<table id="bkmrk-what-you-seewhat-to-"><thead><tr><th>What you see</th><th>What to check</th></tr></thead><tbody><tr><td>The event is missing or wrong</td><td>Check the source calendar, meeting invitation and latest refresh. Correct dates and cancellations in the calendar that owns them.</td></tr><tr><td>No upcoming email</td><td>Open Manage reminders. Confirm a setup exists, is active, has future dates and uses the intended event or series. Importing an event alone creates no email.</td></tr><tr><td>Needs attention</td><td>Read the status. Failed calendar imports, missing required Teams links or unconfirmed sends can hold delivery. Contact IT Help with the event and status.</td></tr><tr><td>A send is unconfirmed</td><td>Ask IT Help to check Microsoft delivery evidence before arranging another send, so recipients do not receive duplicates.</td></tr><tr><td>Access denied</td><td>Check the signed-in identity and approved Reminders access. Receiving reminder emails does not require tool access.</td></tr></tbody></table>
-
-Canceled occurrences do not send. A successful send is not repeated just because the event or wording changes. New approvals cover future sends, not missed historical dates.
-
-For an email-address request, contact [office staff](mailto:office@sandiahomeowners.org). For setup or access problems, contact [IT Help](mailto:ithelp@sandiahomeowners.org).
-
-Return to [the Toolbox guide](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/public-utilities-and-shha-toolbox). IT maintainers should use [IT Infrastructure and Handover](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/it-infrastructure-and-handover) and the private operating guide.
-
-# Committee SharePoint Guide
-
-**For committee members, Board members and anyone sending them a file, including volunteers who use a personal email address.** Office staff arrange access; volunteers use the committee’s shared files in their web browser.
-
-**Start here:** open your committee site from [Quick Links &amp; Directory](/link/3). Its **Documents** library is the committee’s shared file cabinet. The pictures below show the buttons to use.
-
-## Send people to the site, folder and file
-
-**Do not use the file’s Share or Copy link button for external volunteers.** Those file-sharing links do not work for SHHA’s external-volunteer handoff. Put the file in the committee’s Documents library, then email the **committee site address, folder and file name**.
-
-**A committee site address is different from a file-sharing link.** Use the committee address listed in [Quick Links](/link/3), such as [https://shha.sharepoint.com/sites/BOARD/](https://shha.sharepoint.com/sites/BOARD/). Do not generate a link from the file’s Share or Copy link controls. The volunteer’s approved committee membership gives them access.
-
-[![Share and Copy link controls to avoid for the SHHA external-volunteer file handoff](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-11/qveNRgsT8jp1vyuI-sharepoint-avoid-sharing-links.jpg)](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-11/qveNRgsT8jp1vyuI-sharepoint-avoid-sharing-links.jpg)
-
-*Do not use the Share or Copy link buttons shown here. Send the committee site address from Quick Links, followed by the folder and file name. Select the picture to enlarge it.*
-
-## Before a new volunteer opens files
-
-1. Ask [office staff](mailto:office@sandiahomeowners.org) to confirm the volunteer’s **personal email address** is added to the correct committee group. They can use Gmail, Yahoo, iCloud or another personal address.
-2. The volunteer opens SHHA’s Microsoft invitation in that inbox and selects **Accept invitation**. Follow the [invitation and sign-in guide](/link/16) if this is their first visit.
-3. Use that **same email address** to sign in to SharePoint. An SHHA mailbox is not required for this access.
-
-If the person has not been added or invited, contact office staff. Sending a different file-sharing link will not fix missing committee access.
-
-## Open the file using your personal email
-
-1. Open [Quick Links &amp; Directory](/link/3) and select your committee’s SharePoint address.
-2. Sign in with the **personal email address that received the SHHA invitation**. If another account is already selected, use the option to sign in with the invited account.
-3. Follow Microsoft’s sign-in prompts. If Microsoft emails a one-time passcode, get it from that same inbox and enter it.
-4. Select **Documents**. Some sites already show Documents on their home page.
-5. Open the folder named in the sender’s message, then select the file name. Bookmark the committee site for your next visit.
-
-[![Quick Links committee directory with Board, ACC and CPC site addresses](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-11/VIcCzoToSTVZw7fE-sharepoint-directory.jpg)](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-11/VIcCzoToSTVZw7fE-sharepoint-directory.jpg)
-
-*1. Open Quick Links and choose your committee’s site address. These are site addresses, not links generated by a file’s Share button. Select the picture to enlarge it.*
-
-[![Microsoft sign-in screen with an empty email field and Next button](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-11/l5udCIlkUm1p9dSe-sharepoint-personal-email-sign-in.jpg)](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-11/l5udCIlkUm1p9dSe-sharepoint-personal-email-sign-in.jpg)
-
-*2. Enter the same personal email address that received your SHHA invitation, then choose Next. The picture is deliberately blank; use your own invited address. Select the picture to enlarge it.*
-
-[![SharePoint site navigation showing Documents and the document-library toolbar](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-11/n8r3iCrA7WGPsLcP-sharepoint-documents-navigation.jpg)](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-11/n8r3iCrA7WGPsLcP-sharepoint-documents-navigation.jpg)
-
-*Choose Documents to open the committee’s shared file cabinet. The screenshot shows navigation and controls; private files are outside the picture. Select the screenshot to enlarge it.*
-
-## Add a file for the committee
-
-1. Open **Documents** and the correct folder.
-2. Select **Create or upload** → **Files upload**. Some library layouts instead show **Upload** → **Files**.
-3. Choose the file from your computer.
-4. Wait for the upload to finish and confirm the file appears.
-
-To create a file directly in SharePoint, select **Create or upload** and choose Word document, Excel workbook, PowerPoint presentation, or Folder. Some layouts label this menu **New**.
-
-[![Create or upload menu showing Files upload, Folder upload and document choices](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-11/HYlHECT4wEVTpMcg-sharepoint-upload-menu.jpg)](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-11/HYlHECT4wEVTpMcg-sharepoint-upload-menu.jpg)
-
-*Choose Files upload for a file already on your computer. Wait until its name appears in the folder. Folder upload adds a whole folder. Select the screenshot to enlarge it.*
-
-## Send the file location by email
-
-**Once the file is in Documents, tell people exactly where to find it:**
-
-1. Copy the **committee site address from Quick Links**.
-2. Write down the **folder and exact file name**. This saves the recipient from a treasure hunt.
-3. Email those details to the committee mailing list or the intended volunteer’s personal email. Ask them to open the site, choose Documents and follow the folder names.
-
-> The meeting notes are ready.
-> 
-> Open the Board site: https://shha.sharepoint.com/sites/BOARD/
-> 
-> Choose **Documents → Minutes → Draft meeting notes.docx**.
-> 
-> Sign in with the personal email address that received your SHHA invitation.
-
-*The folder and file name above are examples. Replace them with your file’s actual location.*
-
-**Do not use Share or Copy link for this handoff.** Do not grant access file by file or move the committee’s file into a personal OneDrive. Office staff handle membership and access problems.
-
-## Use SharePoint in your browser
-
-If you use Gmail, Yahoo, iCloud, or another personal email address, access committee documents only through the committee SharePoint site in your browser.
-
-- Bookmark the committee SharePoint site.
-- Sign in with the same personal email address that received the SHHA Microsoft invitation.
-- Do not try to add the committee folder to OneDrive.
-- Do not move committee files into a personal OneDrive.
-
-This is the standard SHHA workflow for external committee members. It keeps everyone working from the same group-owned document library.
-
-## Email and documents do different jobs
-
-<table id="bkmrk-tooluse-it-for-your-"><thead><tr><th>Tool</th><th>Use it for</th></tr></thead><tbody><tr><td>Your committee mailing list</td><td>Emailing everyone in the committee</td></tr><tr><td>Your committee SharePoint site</td><td>Storing and working on committee documents</td></tr></tbody></table>
-
-Use the direct site and mailing-list links supplied by office staff or listed in [Quick Links &amp; Directory](/books/shha-it-help-guide/page/quick-links-directory).
-
-## What committee members can do
-
-Committee members have read/write access to the **Documents** library. You may:
-
-- Open and download documents
-- Create folders
-- Upload files
-- Create Word, Excel, or PowerPoint files
-- Edit and rename files
-- Move files within the Documents library
-- Delete files that should no longer be kept
-
-Deleting or moving a file affects everyone, so ask before reorganizing material that may be part of the committee record.
-
-## What office staff handle
-
-Contact office staff for:
-
-- Adding or removing committee members
-- Changes to the SharePoint home page or navigation
-- Permissions changes
-- Help recovering or reorganizing files
-
-The committee chair does not need an `@sandiahomeowners.org` account or site-owner access to work with documents.
-
-## Edit or organize a file
-
-1. Select the file using the circle beside its name, or right-click it.
-2. Choose **Open**, **Rename**, **Move to**, or **Delete**.
-3. Use **Move to** when reorganizing files. Do not download and re-upload a file just to move it.
-
-## Documents Shared with Board
-
-Use **Documents Shared with Board** for enduring reference material Board members may need later, such as procedures, legal analyses, project background, charters, or other non-public reference documents.
-
-If future Board members may need it, do not let it disappear into an old email thread.
-
-**Office users:** choose the committee’s **- Sharepoint** folder for a file the committee needs. A file left in **- Office** is in the separate office workspace. See the [folder pictures and organization guide](/link/5).
-
-## If something does not work
-
-If you see **Access denied** or **Request access**, first check that you used your invited email address and accepted the invitation. If you still cannot get in, contact [office staff](mailto:office@sandiahomeowners.org) or [IT Help](mailto:ITHelp@sandiahomeowners.org). Include:
-
-- The email address used to sign in
-- The SharePoint site or folder being opened
-- The exact error message
-- A screenshot, if possible
-
-**Finished?** Confirm the file appears in the intended Documents folder, then tell the committee its location. For folder placement, continue to [SharePoint Folder Organization](/link/5). If you see Access denied or cannot find a file, contact [office staff](mailto:office@sandiahomeowners.org) or [IT Help](mailto:ithelp@sandiahomeowners.org); do not change sharing permissions to work around it.
-
-# Public Utilities and SHHA Toolbox
-
-**Who this is for:** neighbors looking for public tools, and staff or volunteers doing approved SHHA work. Choose a public link below, or sign in to see Your toolbox.
-
-## Public utilities
-
-- [Membership and Communication Statistics](https://dashboard.sandiahomeowners.org/): aggregate totals, communication reach and a one-page report.
-- [Neighborhood map](https://sandia-heights-homeowners-association.github.io/SHHA-map/): published map layers, legends and neighborhood information.
-- [GRIT submissions](https://sandiaheightsgrit.app/): submit contributions and photographs; use [the submission guide](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/grit-content-rules-and-submission-guide) for preparation and deadlines.
-- [IT help wiki](https://wiki.sandiahomeowners.org/): read instructions without signing in.
-
-## Open Your toolbox
-
-1. Open [SHHA Toolbox](https://toolbox.sandiahomeowners.org/) and choose Microsoft sign-in, or use [the Toolbox sign-in link](https://toolbox.sandiahomeowners.org/.auth/login/aad?post_login_redirect_uri=%2Ftools).
-2. Use your approved SHHA Microsoft account or invited personal email. Toolbox access does not require an SHHA mailbox or paid mailbox license.
-3. On **Your toolbox**, open a card marked **Private · Available**. A gray Restricted card means you need that tool’s approved access. Ask IT Help; sign-in alone does not grant access.
-
-Website administration, committee SharePoint and GRIT editorial access are separate from Toolbox access. Use [Quick Links &amp; Directory](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/quick-links-directory) for committee sites.
-
-## Choose the task
-
-<table id="bkmrk-tooluse-it-forfirst-"><thead><tr><th>Tool</th><th>Use it for</th><th>First action and expected result</th></tr></thead><tbody><tr><td>Reminders</td><td>Review and activate scheduled messages tied to calendar events.</td><td>Follow [the Reminders procedure](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/shha-reminders). Save a draft, review the exact emails and dates, then activate future delivery.</td></tr><tr><td>Invite volunteers</td><td>Invite a new external Microsoft guest using personal email.</td><td>Confirm the requested address and approved memberships. Review the invitation before sending; it is a real email. This guest workflow does not create a paid SHHA mailbox. Use [the account SOP](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/sop-new-users-mailboxes-groups) for a requested mailbox.</td></tr><tr><td>Automatic emailer</td><td>Send Microsoft group membership updates and optional one-time rosters.</td><td>Check service status and Recent emails. Change membership in Microsoft 365, not here. Instant, Daily digest and Off control group notices; a first baseline sends no introduction.</td></tr><tr><td>Welcome Visits</td><td>Coordinate incoming-household welcomes and committee work. Follow the [Welcome Visits guide](https://wiki.sandiahomeowners.org/link/47).</td><td>Review the household and whether the date is recorded or estimated, then record assignment, Packet created, Delivered and notes as appropriate. These are separate actions. See [the ownership-change and manual-resident guide](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/record-a-property-ownership-change-office-guide) for the source record.</td></tr><tr><td>Addresses &amp; people</td><td>Look up website records and review address, contact and GRIT questions.</td><td>Start with Simple search. Advanced and Quick checks require their own permissions. Inspect evidence before acting; a membership flag is not proof of payment, and a missing GRIT association is not proof of opting out. Corrections belong on the website. For the multi-property comparison, see [inherited membership definitions](https://wiki.sandiahomeowners.org/link/46).</td></tr><tr><td>Printed Directory</td><td>Generate consent-aware directory sections and covers.</td><td>Load records, check layout with a one-page PDF preview, then generate the required sections. Refresh and regenerate after website corrections. Keep resident downloads private.</td></tr><tr><td>Membership reconciliation</td><td>Compare SHS billing information with website records.</td><td>A comparison tool is available, but SHHA does not currently have a routine audit procedure against SHS records. Suggestions are review leads, not proof of billing; the tool does not correct website records. See [current membership handling](/link/44).</td></tr><tr><td>Bulk emailer</td><td>Prepare personalized messages and paced campaigns.</td><td>Import recipients, write, and review the actual messages and recipients. Confirm sender readiness and the intended schedule before approving delivery. Preparing a draft does not establish that sending is configured.</td></tr></tbody></table>
-
-## Understand automatic group notices
-
-1. Make membership changes in Microsoft 365. The Automatic emailer observes groups automatically; staff do not add groups to a monitoring list.
-2. Check Mailing-list timing: Instant, Daily digest or Off. Daily notices summarize net changes. Off stops automatic group notices but keeps monitoring; separate removal notices and explicit one-time updates have their own controls.
-3. Use Recent emails for submission status. If a send is unconfirmed, ask IT Help to check delivery evidence before sending again.
-4. For an optional one-time roster, open Send a one-time update and review the preview and recipients before sending. That action sends real email.
-
-## Help and next steps
-
-Administrators have separate Permissions and Operational status links. A status display is not proof that a recipient received an email. Keep resident information, reports and submissions in their approved protected systems.
-
-For an email-address request, contact [office staff](mailto:office@sandiahomeowners.org). For setup or access problems, contact [IT Help](mailto:ithelp@sandiahomeowners.org).
-
-IT maintainers: start with [IT Infrastructure and Handover](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/it-infrastructure-and-handover).
-
 # Create forms surveys and RSVPs
 
 **For office staff, committee chairs and volunteers collecting a survey, RSVP, headcount or short poll.** Start at [forms.google.com](https://forms.google.com). **Google Forms is SHHA’s preferred option**: Microsoft’s sharing choices can be awkward for people outside the organization. [forms.microsoft.com](https://forms.microsoft.com) is available when a Microsoft form is needed.
@@ -716,6 +1111,16 @@ Microsoft separates respondent access, collaboration and results sharing, which 
 
 Google Forms remains the preferred choice for a new SHHA survey or RSVP with the separate live results-sheet handoff described above.
 
+### Hand off an existing Microsoft Form
+
+If SHHA needs to keep an existing Microsoft Form after its owner changes roles, ask the current owner to move it to the approved Microsoft 365 group. Members of that group can manage the form and see its responses, so check who belongs to the group before moving it.
+
+1. In [Microsoft Forms](https://forms.microsoft.com), the current owner opens **All My Forms**, selects **More options** on the form, and chooses **Move**. Select the approved group and confirm. The owner needs to be a member of that group. If you only have a collaboration or results link, ask the owner to make the move. If the owner has left SHHA, ask [IT Help](mailto:ithelp@sandiahomeowners.org) about recovery.
+2. Open the form from **My groups**. From **Responses**, open the new Excel workbook to start the sync. Confirm the existing responses appear. Leave the live workbook in the group's SharePoint library so new responses keep syncing.
+3. Ask another authorized staff member to open the form editor and its results from their own account. Copy the responder link from the group form, test it as an intended respondent, and update the places where the old link was shared. The old link depends on the original owner's account still existing.
+
+[Microsoft's instructions for moving a form to a group](https://support.microsoft.com/en-gb/forms/move-your-form-to-a-group)
+
 ## When a link does not work
 
 - **Respondent is asked for access:** check that the form is published, the copied link is the responder link and responder access includes that person.
@@ -723,7 +1128,7 @@ Google Forms remains the preferred choice for a new SHHA survey or RSVP with the
 - **Chair cannot open results:** check the Google Sheet’s own Share setting. Publishing the form does not share its spreadsheet.
 - **Results do not update:** use the linked sheet rather than an old attachment, and check the form’s response destination is still linked.
 
-Need help? Contact [office staff](mailto:office@sandiahomeowners.org) to create or find an SHHA form, or [IT Help](mailto:ithelp@sandiahomeowners.org) for access problems. Return to [Quick Links &amp; Directory](/link/3).
+Need help? Contact [office staff](mailto:office@sandiahomeowners.org) to create or find an SHHA form, or [IT Help](mailto:ithelp@sandiahomeowners.org) for access problems. Return to [Quick Links &amp; Directory](https://wiki.sandiahomeowners.org/link/3).
 
 ## Provider instructions
 
@@ -734,168 +1139,11 @@ Need help? Contact [office staff](mailto:office@sandiahomeowners.org) to create 
 - [Share a Microsoft form](https://support.microsoft.com/en-us/forms/share-a-form)
 - [Share Microsoft form results](https://support.microsoft.com/en-us/forms/check-and-share-your-form-results)
 
-# Getting Started
+# Resident services and membership
 
-# Overview
+Residents can [update their information and preferences](https://wiki.sandiahomeowners.org/link/43), [reserve tram passes at the office kiosk](https://wiki.sandiahomeowners.org/link/39), or [request membership](https://wiki.sandiahomeowners.org/link/44).
 
-**Who this is for:** anyone using SHHA IT services, from first-time volunteers to the next IT administrator. Choose your route below. You can read this wiki without signing in; editing uses your approved Microsoft identity.
-
-**Any SHHA volunteer who wants their own SHHA email address may have one.** A personal address such as `first.last@sandiahomeowners.org` is available to volunteers as well as staff. Volunteers may also keep using personal email for committee messages and approved SharePoint guest access. Ask office staff for your preferred option; see [account setup and current license costs](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/sop-new-users-mailboxes-groups).
-
-For an email-address request, contact [office staff](mailto:office@sandiahomeowners.org). For setup or access problems, contact [IT Help](mailto:ithelp@sandiahomeowners.org).
-
-## Start Here — Find Your Path
-
-Different people need different things from this guide. Find your role below and follow the links.
-
-<table id="bkmrk-who-you-arestart-wit"><thead><tr><th>Who you are</th><th>Start here</th><th>First action and next step</th></tr></thead><tbody><tr><td>Resident updating information or preferences</td><td>[Resident account and preferences guide](/link/43)</td><td>Choose existing-account sign-in or an account request, then review contact details, GRIT and directory choices.</td></tr><tr><td>Resident or visitor</td><td>[Public utilities](/books/shha-it-help-guide/page/public-utilities-and-shha-toolbox)</td><td>Open the dashboard, map or GRIT submission form; no account is needed.</td></tr><tr><td>Volunteer using personal email</td><td>[Accept your invitation](/books/shha-it-help-guide/page/volunteer-without-shha-email)</td><td>Use the email address that received the invitation, then open your committee SharePoint site.</td></tr><tr><td>Volunteer with an SHHA account</td><td>[Use your SHHA account](/books/shha-it-help-guide/page/volunteer-with-shha-email)</td><td>Sign in with your own account for email and committee documents.</td></tr><tr><td>Officer with a shared role mailbox</td><td>[Open your role mailbox](/books/shha-it-help-guide/page/volunteer-with-shha-email)</td><td>Use your own licensed SHHA account. The six shared role addresses are not separate sign-ins.</td></tr><tr><td>Committee chair or task-force lead</td><td>[Use the committee mailing list](/books/shha-it-help-guide/page/committee-and-group-email-guide)</td><td>Your own email address and approved committee membership are enough for ordinary committee work; see [committee documents](/books/shha-it-help-guide/page/committee-sharepoint-guide).</td></tr><tr><td>Board member</td><td>[Open Board materials](/books/shha-it-help-guide/page/new-board-member-guide)</td><td>Start with Board SharePoint. If you use personal email, first follow the [invitation instructions](/books/shha-it-help-guide/page/volunteer-without-shha-email).</td></tr><tr><td>Office staff</td><td>[Staff guide](/books/shha-it-help-guide/page/staff)</td><td>For setup, use [account and group procedures](/books/shha-it-help-guide/page/sop-new-users-mailboxes-groups), then [welcome email templates](/books/shha-it-help-guide/page/office-onboarding-email-templates).</td></tr><tr><td>GRIT contributor</td><td>[Submit to the GRIT](/books/shha-it-help-guide/page/grit-content-rules-and-submission-guide)</td><td>Choose the right contribution type, prepare your files and use the submission portal.</td></tr><tr><td>GRIT editor or layout volunteer</td><td>[Production handoffs](/books/shha-it-help-guide/page/grit-internal-production-reference)</td><td>Then use the [monthly layout guide](/books/shha-it-help-guide/page/grit-layout-monthly-guide) for InDesign work.</td></tr><tr><td>Incoming IT administrator</td><td>[IT infrastructure and handover](/books/shha-it-help-guide/page/it-infrastructure-and-handover)</td><td>Arrange individual access through the office, then use [Microsoft 365 email building blocks](/books/shha-it-help-guide/page/m365-email-building-blocks) and the setup procedures.</td></tr></tbody></table>
-
----
-
-*This is the main orientation page for SHHA volunteers. You do not need to be technical to use this guide.*
-
----
-
-<a id="bkmrk--2"></a>## What System Does SHHA Use?
-
-SHHA primarily uses **Microsoft 365** for:
-
-- Committee mailing lists
-- Shared inboxes (officer roles)
-- File storage (SharePoint)
-- Internal collaboration
- 
-Microsoft 365 owns Board meeting dates; the staff-selected Google calendar owns GRIT deadlines. Toolbox imports dates. Staff save, review and activate reminder setups in Toolbox; importing an event does not authorize sending.
-
----
-
-<a id="bkmrk--4"></a>## Do I Need a New Microsoft Account?
-
-**If you choose personal-email guest access:** use the same email address that received your SHHA invitation. If you request your own SHHA mailbox, office staff arrange a separate licensed SHHA account.
-
-When first added, you receive a Microsoft invitation email and must accept it once. After acceptance you can:
-
-- Access committee SharePoint files
-- Receive group emails
-- Open shared documents
- 
-If access fails, the most common cause is that the original invitation was never accepted.
-
----
-
-<a id="bkmrk--6"></a>## Committee Mailing Lists (Microsoft Groups)
-
-Each SHHA committee has a mailing list so one address reaches the whole committee.
-
-### Typical flow
-
-1. Committee chair informs office staff.
-2. Office invites volunteer as an external Microsoft user.
-3. Volunteer accepts Microsoft invitation.
-4. Volunteer is added to committee mailing list.
- 
-<div id="bkmrk-invitation-emails-ma">Invitation emails may mention Teams or other services. You can ignore those references.</div>---
-
-<a id="bkmrk--8"></a>## Committee SharePoint Sites (Where Files Live)
-
-Each committee has a SharePoint site that acts as its long-term file cabinet and working library.
-
-<div id="bkmrk-important%3A-sharepoin">**Important:** SharePoint navigation through Microsoft menus is often confusing. Use the direct SharePoint links provided in committee materials or this help guide.</div>---
-
-<a id="bkmrk--10"></a>## File Sharing Rule (Most Important)
-
-**Do not** try to share files directly with committee groups when members are external users. Instead:
-
-1. Upload the file to SharePoint.
-2. Note the folder and file name in the committee Documents library.
-3. Email the committee site address from [Quick Links](/link/3), folder and file name to the committee mailing list.
- 
-Follow the [SharePoint screenshot guide](/link/7). Do not use Share or Copy link as the handoff for external members; keep the working document in the group library.
-
----
-
-<a id="bkmrk--12"></a>## Shared Role Inboxes (Officers)
-
-Officer mailboxes stay with the role, not the person. Examples:
-
-- `president@sandiahomeowners.org`
-- `vicepresident@sandiahomeowners.org`
-- `secretary@sandiahomeowners.org`
-- `treasurer@sandiahomeowners.org`
- 
-**Best practice:** Reply from the shared role inbox, or CC it, so records are preserved for SHHA business.
-
----
-
-<a id="bkmrk--14"></a>## Board Materials and Calendar
-
-- Board materials should be uploaded directly to Board SharePoint.
-- Board reminder setups are reviewed and activated in SHHA Toolbox → Reminders. Edit Board meetings in Outlook or Teams and invite admin@sandiahomeowners.org. GRIT deadlines use the staff-selected Google calendar. Contact office staff or IT Help about missing reminders.
- 
-If reminders are missing, contact office staff or **ITHelp@sandiahomeowners.org**.
-
----
-
-<a id="bkmrk--16"></a>## Record-Keeping and Archive
-
-All committee mailing lists include an archival account (`admin@sandiahomeowners.org`) for retention.
-
-The archive inbox is not monitored and does not reply.
-
----
-
-<a id="bkmrk--18"></a>## Where to go next
-
-- [Quick Links &amp; Directory](/books/shha-it-help-guide/page/quick-links-directory) for everyday destinations.
-- [FAQ](/books/shha-it-help-guide/page/faq) for access and email problems.
-- [Committee SharePoint Guide](/books/shha-it-help-guide/page/committee-sharepoint-guide) for opening and uploading documents.
-
-Need help? Email [IT Help](mailto:ithelp@sandiahomeowners.org) with the address you signed in with, the link you opened and the error message. For membership changes, contact [office staff](mailto:office@sandiahomeowners.org).
-
-## Public utilities and staff tools
-
-Use the [public utilities guide](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/public-utilities-and-shha-toolbox) for statistics, the neighborhood map and GRIT submissions. [Quick Links &amp; Directory](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/quick-links-directory) has the everyday destinations. Staff toolbox functions require Microsoft sign-in and separate access; public tools do not require a toolbox account.
-
-# Quick Start for New Volunteers
-
-**Who this is for:** new SHHA volunteers. First choose which email address you want to use; office staff can help with either option.
-
-Already received an invitation? Start at [Welcome to SHHA](https://wiki.sandiahomeowners.org/link/49) for pictures of the email and first sign-in.
-
-## Choose your email address
-
-**Any SHHA volunteer who wants their own SHHA email address may have one.** A personal address such as `first.last@sandiahomeowners.org` is available to volunteers as well as staff. Volunteers may also keep using personal email for committee messages and approved SharePoint guest access. Ask office staff for your preferred option; see [account setup and current license costs](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/sop-new-users-mailboxes-groups).
-
-1. **Keep personal email:** ask office staff to invite that address and add your approved committee memberships. Follow [the invitation guide](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/volunteer-without-shha-email) and accept the invitation using that address.
-2. **Request SHHA email:** ask office staff for a personal SHHA mailbox. After setup, follow [the SHHA account guide](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/volunteer-with-shha-email) and sign in with your own address.
-
-## Check email and committee documents
-
-1. Open your committee site from [Quick Links &amp; Directory](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/quick-links-directory). Select Documents; you should see the committee files.
-2. Follow the [Committee SharePoint Guide](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/committee-sharepoint-guide) to open or upload a file.
-3. Confirm a committee test message arrives at the address you chose. Send committee-wide messages from your own account to the committee mailing list.
-
-## If you also hold an officer role
-
-President, Vice President, Secretary, Treasurer, ACC Chair and CSC Chair have shared role mailboxes. These belong to the position and are separate from a person's own mailbox. Open the role mailbox through your own licensed SHHA account after the office arranges Full Access and Send As. Follow [the shared-mailbox instructions](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/volunteer-with-shha-email) and test opening, receiving and sending from the role address.
-
-For an email-address request, contact [office staff](mailto:office@sandiahomeowners.org). For setup or access problems, contact [IT Help](mailto:ithelp@sandiahomeowners.org).
-
-# Quick Reference
-
-**Who this is for:** staff and volunteers finding an everyday task. Start with [Quick Links &amp; Directory](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/quick-links-directory) for current committee sites, mailing lists and officer addresses.
-
-## Common tasks
-
-- [Choose personal email or request an SHHA mailbox](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/quick-start-for-new-volunteers).
-- [Accept a personal-email invitation](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/volunteer-without-shha-email).
-- [Open your own SHHA mailbox or an approved role mailbox](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/volunteer-with-shha-email).
-- [Email the whole committee](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/committee-and-group-email-guide).
-- [Find, upload or edit committee documents](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/committee-sharepoint-guide).
-- [Find a public utility or an authorized Toolbox task](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/public-utilities-and-shha-toolbox).
-- [Follow office setup and handover procedures](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/staff).
-
-For an email-address request, contact [office staff](mailto:office@sandiahomeowners.org). For setup or access problems, contact [IT Help](mailto:ithelp@sandiahomeowners.org).
+Office staff and volunteers can [review membership requests](https://wiki.sandiahomeowners.org/link/44), [check coverage through shared ownership](https://wiki.sandiahomeowners.org/link/46), or [plan and record Welcome Visits](https://wiki.sandiahomeowners.org/link/47). Contact [the SHHA office](mailto:office@sandiahomeowners.org) for help.
 
 # Update your resident information and preferences
 
@@ -915,6 +1163,11 @@ For an email-address request, contact [office staff](mailto:office@sandiahomeown
 [![Member Area magic-link sign-in page](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-11/W9jpmGd5WTvZ7upX-resident-login-2026-11.png)](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-11/W9jpmGd5WTvZ7upX-resident-login-2026-11.png)
 
 *Use your own existing resident email. This is separate from Microsoft sign-in for committee tools.*
+
+### If a sign-in link fails or a page says Not authorized
+
+- **The link says it expired or is invalid.** Go back to the [Member Area](https://sandiahomeowners.org/account), request a fresh link, and open the newest sign-in email. If that link also fails, [contact the office](mailto:office@sandiahomeowners.org) with the email address you used and the error you saw. Keep the sign-in link private.
+- **You can open My Account but a member-only page says Not authorized.** [Contact the office](mailto:office@sandiahomeowners.org) with the name of the page you tried to open. Staff can check that your email is linked to the right address and that the address has the membership status the page requires.
 
 ## 2. Check My Address and My Information
 
@@ -961,79 +1214,238 @@ If the address is not marked Member, a membership toggle appears in the Member A
 
 Need help? Contact <office@sandiahomeowners.org> for resident records and membership, or [IT Help](mailto:ithelp@sandiahomeowners.org) for technical access. Return to [the Staff guide](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/staff).
 
-# Welcome to SHHA
+# Tram pass kiosk: reservations, printing, and refunds
 
-Welcome to the Sandia Heights Homeowners Association. If you’re joining a committee or task group, start with the invitation sent to the email address you gave the office.
+## Who this is for
 
-**Using your personal email?** Follow the three steps below. **Received a new SHHA email account?** Start with the [SHHA email setup guide](/link/14).
+This guide is for homeowners making a tram pass reservation at the office kiosk and office staff who may need to reprint passes or process a refund.
 
-## 1. Accept your SHHA invitation
+## Start the kiosk
 
-1. Open the personal inbox you gave the office. Look for an email from **Microsoft Invitations** about collaborating with **SHHA**. If you don’t see it, check Spam or Junk.
-2. Check that you were expecting the invitation and that it identifies SHHA. In that email, select **Accept invitation**. A separate Teams or group welcome email may arrive. You can start as soon as the SHHA invitation arrives.
+Click the link in the kiosk's bookmark bar. It automatically signs in the kiosk's authorized user.
 
-[![Microsoft example invitation email with an Accept Invitation button](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-11/tAF05TzHrCWtOg0S-microsoft-invitation.jpg)](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-11/tAF05TzHrCWtOg0S-microsoft-invitation.jpg)
+The link is https://www.sandiahomeowners.org/tram-pass-reservations/USERHASH\_TOKEN
 
-*Look for Accept invitation in the email. Microsoft’s sample uses Contoso. Your invitation should identify SHHA.* [Microsoft Learn example](https://learn.microsoft.com/en-us/entra/external-id/invitation-email-elements).
+The USERHASH\_TOKEN is set in the .env file. Please refer to the password document for its current value.
 
-## 2. Sign in with that same email
+## Make a tram pass reservation
 
-1. Enter **the exact personal email address that received the invitation** and select **Next**. If the browser shows another account, choose **Use another account** if offered. You can also open the invitation in a private browser window to start with a fresh sign-in.
-2. Follow the prompt Microsoft gives you. If it recognizes an account for that email address, sign in as prompted. If you see **Send code**, select it, check that same inbox, and enter the new code in the Microsoft window. Leave that window open while you check your email.
-3. If Microsoft asks you to **Review permissions**, read the prompt and check that it names SHHA. Select **Accept** if it matches the invitation you expected. Microsoft may then open an app page. Continue to your committee site in step 3.
+1. Enter your address and last name in the kiosk web form.
+2. Select the date you want to reserve and the number of tram pass tickets, up to eight.
+3. Select **Submit the pass reservations**.
+4. Follow the prompt to pay at the kiosk terminal.
+5. After payment is complete, the kiosk sends the tram passes to the office printer.
 
-[![Microsoft sign-in screen with a blank email field and Next button](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-11/NITDO3xUvMLSYeRe-personal-email-sign-in.jpg)](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-11/NITDO3xUvMLSYeRe-personal-email-sign-in.jpg)
+## Reprint a tram pass reservation
 
-*Enter the personal email address the office invited, then select Next.*
+If a successful reservation did not print, or needs to be reprinted:
 
-[![Microsoft example sign-in with a Send code button](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-11/wndWdAT4aL56NZH0-microsoft-send-code.jpg)](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-11/wndWdAT4aL56NZH0-microsoft-send-code.jpg)
+1. Open **Reservations** in the website's administrative area.
+2. Select the reservation and press **Print**.
 
-*If you see Send code, select it and check your invited inbox. This is a Microsoft sample.* [Microsoft Learn example](https://learn.microsoft.com/en-us/entra/external-id/one-time-passcode#user-experience-for-one-time-passcode-guest-users).
+## Refund a tram pass reservation
 
-[![Microsoft example Enter code screen with a Sign in button](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-11/Xu5URzhZruJhEPwM-microsoft-enter-code.jpg)](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-11/Xu5URzhZruJhEPwM-microsoft-enter-code.jpg)
+1. Process the refund in the Square website interface. Refunds cannot be processed on the kiosk or in the website's administrative area.
+2. After issuing the refund, open the reservation in the website's administrative area. Remove the refunded number of tram passes. If all passes are being refunded, delete the reservation instead.
 
-*Use the new code from your own inbox, then select Sign in. The digits in this Microsoft example are sample digits.* [Microsoft Learn example](https://learn.microsoft.com/en-us/entra/external-id/one-time-passcode#user-experience-for-one-time-passcode-guest-users).
+Removing the refunded passes from the website makes them available for other homeowners to reserve.
 
-## 3. Open your committee’s files
+## If the kiosk says it is not connected to Square
 
-1. Once the office confirms your group access, find your committee’s site in [Quick Links &amp; Directory](/link/3). Open it in your browser and use the same invited email if asked to sign in.
-2. Choose **Documents**. If the home page already shows Documents, open the folder there or select **See full library**. Bookmark the committee site for next time.
-3. When the office sends a test message to the committee list, check that it arrives at your personal address and confirm with the office.
+Only an authorized website administrator should reconnect the website to Square:
 
-For pictures of Documents and how to find or share a file, follow the [Committee SharePoint Guide](/link/7). To use your committee mailing list, see the [Committee and Group Email Guide](/link/4).
+1. Log in to the website's administrative area.
+2. Open **Settings**, then select **Square settings**.
+3. In the access token section, select **Authorize** or **Refresh**.
+4. If Square asks you to log in, sign in and select the blue **Allow** button to authorize the requested permissions.
 
-## If you get stuck
+After reconnecting, return to the kiosk and try again.
 
-**No invitation?** Ask [the office](mailto:office@sandiahomeowners.org) to confirm your email address and check the invitation. **Access denied after accepting?** Check which email you used. Ask the office to verify that the same address is in the correct committee group.
+If you are reserving passes and need help, ask [the SHHA office](mailto:office@sandiahomeowners.org). Staff can return to the [Staff guide](/link/13) for other office procedures.
 
-For sign-in help, email [IT Help](mailto:ithelp@sandiahomeowners.org) with your invited email address, committee name and what you see on screen. Keep passwords, one-time codes and your invitation link private.
+# Membership requests and tracking
 
-# Role Guides
+**For residents asking to join and office staff handling membership requests.** Residents: use one of the request routes below or contact the office. Staff: check the person's request and correct property/unit. Website account access, a membership request, the website's Is Member flag and SHS billing are distinct.
+
+**Check existing shared-ownership coverage before treating a household as needing a new membership.** Membership from an actual dues-paying property extends to other properties owned or co-owned by people on that property. It does not pass onward through a person connected only to an inherited property. The website’s Is Member flags do not currently capture this extension. See [inherited membership and the members-only export limitation](/link/46).
+
+## How membership requests reach the office
+
+- A resident submits the [Account Request form](https://sandiahomeowners.org/account/request).
+- A resident signs in with a magic link and uses the membership toggle when their address is not marked Member. The form shows **Pending**, and the request appears under **Users → User Queue**.
+- A resident contacts the office by phone, email or an in-person visit.
+
+**Important exception:** a new person may move to an address while its old membership is still marked active. The new person will not get the usual join prompt. Ask them to contact the office explicitly about joining; do not treat the old flag as their consent or billing enrollment.
+
+[![Pending request enters User Queue; staff open MEMBERSHIP REQUESTED, coordinate with SHS and review Approved or Denied; direct Is Member editing is a separate interface; billing confirmation and routine reconciliation are absent](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-11/OGV4iVZay4bEJ6Ig-membership-queue-review-flow-2026-11.png)](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-11/OGV4iVZay4bEJ6Ig-membership-queue-review-flow-2026-11.png)
+
+*Queued membership review includes an explicit decision and instructions to coordinate with SHS. A direct property checkbox edit is a separate interface. Neither is confirmation of SHS billing; routine reconciliation is not in place.*
+
+## Check the membership request queue
+
+When a resident requests membership through the Member Area toggle, the form shows **Pending** and the request appears under **Users → User Queue** in the website backend.
+
+1. Sign in to the [website backend](https://sandiahomeowners.org/private) with your approved staff account.
+2. Open **Users → User Queue** and review pending requests.
+3. Check the resident and property/unit, then follow the current office handling below.
+
+**Check this queue manually from time to time.** Email notification has not been confirmed, so do not rely on an email to alert you. Pending means the request is waiting for review; it does not confirm SHS billing.
+
+## Review and decide a queued request
+
+1. Click the request in **Users → User Queue**. Check the request type, resident and exact property/unit.
+2. Look for the red **MEMBERSHIP REQUESTED** notice. It identifies the resident’s request to join.
+3. Coordinate with **Sandia Heights Services (SHS)** to initiate billing and update the address to reflect the new membership status, as the form instructs.
+4. Under **Your Decision**, choose the appropriate **Approved** or **Denied** option. In the signed-in resident example below, the form says no account decision is required; do not create a duplicate account for that request.
+5. When the intended decision is ready to save, choose **Save &amp; Close**. Check the saved request decision and the address’s membership status separately. Do not assume that choosing Approved proves SHS billing started or that the address was updated automatically.
+
+[![Office example with red MEMBERSHIP REQUESTED notice instructing staff to coordinate utility billing and update the address](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-11/RpmihIILzfekiCME-queue-membership-warning-2026-11.png)](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-11/RpmihIILzfekiCME-queue-membership-warning-2026-11.png)
+
+*Test User at the SHHA office, Unit 3: a demonstration request, not a residential household. The warning tells staff to coordinate billing and update the address. No request decision was changed for this screenshot.*
+
+[![Your Decision with unselected Approved and Denied radio buttons, signed-in-user explanation and Save and Close button](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-11/ou7sOhggpvwzDjje-queue-membership-decision-2026-11.png)](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-11/ou7sOhggpvwzDjje-queue-membership-decision-2026-11.png)
+
+*The example’s Approved and Denied controls were left untouched. The logged-in user already has an account. Save &amp; Close was not clicked.*
+
+### How this differs from changing Is Member directly
+
+The property record also allows a direct **Is Member** checkbox edit. That is a different interface from the queued request’s explicit Approved/Denied review. A property flag alone does not show that staff reviewed the queued request or coordinated with SHS.
+
+## What is not currently tracked
+
+The queue provides a website decision, but there is no separate recorded follow-up confirming that SHS billing started, and no routine audit or reconciliation against SHS records. The website’s Is Member flag and a saved Approved decision do not establish that SHS received a billing request or started billing.
+
+## Finding information about a new member
+
+Evidence of requests and communications with SHS is in the office inbox. Search the relevant correspondence for the person and property/unit. Review the website’s Users → User Queue request/decision and property record separately from correspondence with SHS. There is no separate recorded follow-up establishing that billing began. A sent request or the Is Member flag alone is not confirmation of SHS billing.
+
+Resident names, request details, billing evidence and follow-up notes belong in approved private systems, not in this public wiki.
+
+For instructions residents can follow, use [Update your resident information and preferences](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/update-your-resident-information-and-preferences).
+
+Need help? Contact <office@sandiahomeowners.org> for resident records and membership, or [IT Help](mailto:ithelp@sandiahomeowners.org) for technical access. Return to [the Staff guide](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/staff).
+
+## Continue with membership and outreach
+
+- [Understand inherited memberships](https://wiki.sandiahomeowners.org/link/46) before interpreting multi-property groups or choosing an outreach audience.
+- [Use Welcome Visits for household outreach](https://wiki.sandiahomeowners.org/link/47) to assign volunteers and record packet preparation and delivery.
+
+# Understand inherited memberships
+
+**For office staff, membership volunteers and administrators reviewing owners with more than one property.** Start in [Addresses &amp; people](https://toolbox.sandiahomeowners.org/addresses) → **Advanced** → **Quick checks** → **Owners &amp; accounts** → **Ownership &amp; membership**.
+
+## SHHA’s shared ownership membership rule
+
+**SHHA uses shared ownership for membership coverage.** Anyone on a dues-paying property extends membership to other properties they own or co-own. Those additional properties have **inherited membership**; their complete co-owner lists do not have to be identical. Coverage must come from an actual dues-paying property; it does not pass onward through a co-owner whose connection is only to an inherited property.
+
+### Which property pays dues matters
+
+Alice owns A. Alice and Bob co-own B. Bob owns C.
+
+<table id="bkmrk-actual-dues-paying-p"><thead><tr><th>Actual dues-paying property</th><th>Coverage</th><th>Reason</th></tr></thead><tbody><tr><td>A, owned by Alice</td><td>A pays; B inherits; C is not covered by A’s payment.</td><td>Alice’s payment extends to B. Bob’s connection to inherited B does not extend that coverage to C.</td></tr><tr><td>B, co-owned by Alice and Bob</td><td>B pays; A and C both inherit.</td><td>Both Alice and Bob are on the dues-paying property, so coverage extends to the other properties each owns or co-owns.</td></tr></tbody></table>
+
+## Why a website members-only export is incomplete
+
+The website does not currently apply shared-ownership coverage. It records each property’s **Is Member** flag; the ownership comparison views are in Toolbox. A property absent from a members-only export may still be covered through shared ownership.
+
+**As of November 18, 2026, SHHA estimates that exporting only website members misses roughly 100 properties under this membership definition.** This is an approximate coverage estimate, not an audited count of dues payments. Check shared ownership before classifying an address as uncovered or choosing an outreach audience.
+
+## Toolbox comparison definitions
+
+Use **Shared ownership** as the starting comparison, then check the actual dues-paying source within each group. The tool can group a chain more broadly than SHHA’s coverage rule. It retains Individual properties and Identical ownership as alternative comparisons; no comparison result updates website records or verifies SHS billing.
+
+<table id="bkmrk-definitionwhat-it-gr"><thead><tr><th>Definition</th><th>What it groups</th><th>Separate comparison example</th></tr></thead><tbody><tr><td>Individual properties</td><td>Each property is a separate membership unit.</td><td>Counts X, Y and Z as three separate units.</td></tr><tr><td>Identical ownership</td><td>Properties group only when their complete lists of linked owners match.</td><td>Alice owns X and Y. Alice and Bob own Z. X and Y group together; Z stays separate: two units.</td></tr><tr><td>Shared ownership</td><td>Properties group through a common linked owner, including connected chains of co-owners.</td><td>The same X, Y and Z group together through Alice: one unit.</td></tr></tbody></table>
+
+The practical difference is often an extra co-owner: “Alice” and “Alice + Bob” are different complete owner lists for Identical ownership, but share Alice for Shared ownership.
+
+The tool’s Shared ownership comparison can join the whole A–B–C chain above. Apply SHHA’s actual coverage rule within that group: C does not inherit when only A pays dues; C does inherit when jointly owned B is the dues-paying property. A connected group alone is not a coverage or billing decision.
+
+## Read the two inherited counts carefully
+
+- **Inherited memberships** is the selected scenario’s count of properties beyond one per group. It can include groups with no property currently marked Member. It is not a count of newly enrolled or paying members. Apply the dues-paying-source check before treating a grouped property as covered.
+- **Possible inherited properties / count** identifies properties not marked Member in a group that also contains a property marked Member. These are review candidates; a current Member flag is not billing evidence.
+
+## Review a group before outreach or changes
+
+1. Select **Shared ownership** to review the chosen membership rule. Read **Details** for the definition and example; the other definitions remain available for comparison.
+2. Review **Owners**, **All properties &amp; membership**, **Already marked Member**, **Possible inherited properties** and **Possible inherited count**.
+3. With **Identical ownership** or **Shared ownership** selected, use **Only possible inherited memberships** to narrow to groups with a recorded Member property and another property not marked Member. Leave it unchecked to see all multi-property groups, including groups whose properties are all marked Member or none are. This checkbox is hidden for Individual properties, which has no inheritance grouping.
+4. Check the actual linked owner accounts and address/unit. Matching names do not establish that two accounts are the same person.
+5. Identify the actual dues-paying property and the person’s connection to it, then check their ownership or co-ownership of each additional property. Do not extend coverage through someone whose only connection is to an inherited property. Resolve uncertain ownership or billing with the office. Use the [membership request and review process](/link/44) for a real enrollment request.
+
+Choosing a definition changes the comparison, not dues, property flags, resident links or GRIT delivery. A property whose previous household’s Member flag remains on is a separate record-review issue; it can hide the new resident’s join prompt. See [membership requests and tracking](/link/44).
+
+For welcoming a household, continue to [Welcome Visits](https://wiki.sandiahomeowners.org/link/47). For a confusing ownership or billing case, contact [office staff](mailto:office@sandiahomeowners.org). For tool access, contact [IT Help](mailto:ithelp@sandiahomeowners.org).
+
+# Use Welcome Visits for household outreach
+
+**For office staff and welcoming volunteers with approved Welcome Visits access.** Open [Welcome Visits](https://toolbox.sandiahomeowners.org/welcome-visits) from SHHA Toolbox. If access is restricted, ask [office staff](mailto:office@sandiahomeowners.org) or [IT Help](mailto:ithelp@sandiahomeowners.org). The tool tracks household welcome work separately from membership enrollment and SHS billing.
+
+## Find the right household
+
+1. Wait for the list to load. Use **Refresh list** when you need current website information.
+2. Choose **Show**. **All visits &amp; history** includes delivered entries; **To visit** hides delivered entries. Use **Needs a volunteer** or **Assigned visits** for assignment work.
+3. Search by address, name or volunteer. Check the unit and incoming household, not just the street number.
+4. Choose the **Arrival period** and date order. The default period is the past 12 months; use **Choose dates…** for a specific range.
+5. Use **Display &amp; more options** for resident type, date details and fields. New tenants can appear in the main visit list even while the owner remains linked. Unconfirmed owner additions are under **Person added / co-owners**.
+
+## Understand the arrival date and membership label
+
+- **Recorded occupancy** comes from the website’s recorded ownership/occupancy start.
+- **Estimated arrival** uses resident/address association dates. Account creation is a fallback when a link date is missing. Neither proves a move-in date.
+- **Person added / move-in unconfirmed** calls for review; a new account or added co-owner does not by itself establish a new household.
+- A committee-entered move-in date takes priority. Review **Move-in dates** when saved and website dates differ.
+
+Membership colors and **Other properties** show website records. They do not confirm payment or automatically determine visit eligibility. Before treating a household as uncovered, check whether membership extends from an actual dues-paying property through shared ownership. A connection only to an inherited property does not extend coverage onward to another co-owner’s properties. The website’s property flag does not currently capture that extension. Use [SHHA’s inherited membership rule](https://wiki.sandiahomeowners.org/link/46) for multi-property questions and [membership requests and tracking](/link/44) for enrollment.
+
+## Record the welcome work
+
+1. Set the **Volunteer** and add useful **Notes**. Use **Save edit** when the tool shows an unsaved edit; confirm it saved for the committee.
+2. Mark **Packet created** only when the welcome packet is prepared.
+3. Mark **Delivered** only after delivery. Packet creation and delivery are independent; one does not establish the other.
+4. If a visit is not needed, use the rightmost **No visit needed** checkbox. The entry moves to **Show → No visit needed**; assignments, checks and notes are retained.
+5. To restore that entry, use **Undo** in the notice or uncheck it under **No visit needed**. This decision applies to the entry, not every later household at the address.
+
+Checkbox changes save shared committee work. Read the save confirmation or error; do not assume a failed save reached other volunteers. Ask the committee lead or office if the household, visit need or packet type is uncertain.
+
+## Use the meeting and packet views
+
+**Meeting view** collapses resident details and history for discussion. Confirm the household’s homeowner/tenant bag label. Use **Bag PDF** or **Cover PDF** for one household and check the address and HOA Unit before preparing the packet.
+
+**Copy view**, **Print list** and CSV can include contact details and notes even when those fields are collapsed on screen. Keep these outputs in approved private committee storage and communication channels.
+
+**Finished?** Check the volunteer, preparation/delivery state and notes for the correct household. A delivered welcome packet does not complete membership enrollment. Send membership intent to the office through the [membership request process](/link/44).
+
+For source record corrections, use [property ownership changes](/link/37) or [manual resident and tenant additions](/link/41). Do not create another ownership change just to give a tenant an arrival date. For help, contact [office staff](mailto:office@sandiahomeowners.org) or [IT Help](mailto:ithelp@sandiahomeowners.org).
+
+# Office operations
+
+For office staff and operations support volunteers. Start with the [Staff guide](https://wiki.sandiahomeowners.org/link/13) to find the right procedure. Use the website guides below to record an ownership change or add a resident. This chapter also covers onboarding, reminders and the front office display.
 
 # Staff
 
 *This page is for office staff and operations support volunteers.*
 
-When ownership is unchanged, add tenants and other residents manually. Follow [Add a resident or tenant manually](/link/41); do not use New Occupancy for those additions.
+When ownership is unchanged, add tenants and other residents manually. Follow [Add a resident or tenant manually](https://wiki.sandiahomeowners.org/link/41); do not use New Occupancy for those additions.
 
 **Any SHHA volunteer who wants their own SHHA email address may have one.** A personal address such as `first.last@sandiahomeowners.org` is available to volunteers as well as staff. Volunteers may also keep using personal email for committee messages and approved SharePoint guest access. Ask office staff for your preferred option; see [account setup and current license costs](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/sop-new-users-mailboxes-groups).
 
 For an email-address request, contact [office staff](mailto:office@sandiahomeowners.org). For setup or access problems, contact [IT Help](mailto:ithelp@sandiahomeowners.org).
 
-For the lobby display, see [Front Office Calendar (DAKboard)](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/front-office-calendar-dakboard) for sign-in, photos and SD-card recovery.
+For the lobby display, use the [front office calendar guide](/link/38). For tram pass printing or refunds, use the [kiosk guide](/link/39).
 
 ## Website records and welcome visits
 
 For a property ownership change, follow [Record a property ownership change — Office guide](https://wiki.sandiahomeowners.org/link/37). It shows the website form, printed GRIT and mailing-list setup, directory consent, and the connection to Welcome Visits.
 
-- [Add a resident or tenant manually](/link/41) — add every resident without recording another ownership change.
-- [Add a CSC, ACC or IT website volunteer](/link/42) — Settings → Administrators; IT volunteers use the legacy ITC Lead role.
-- [Resident account and preferences guide](/link/43) — explain /account versus /account/request and independent consent settings.
-- [Membership requests and tracking](/link/44) — intake routes, SHS billing and the flowchart.
+- [Add a resident or tenant manually](https://wiki.sandiahomeowners.org/link/41) — add every resident without recording another ownership change.
+- [Add a CSC, ACC or IT website volunteer](https://wiki.sandiahomeowners.org/link/42) — Settings → Administrators; IT volunteers use the legacy ITC Lead role.
+- [Resident account and preferences guide](https://wiki.sandiahomeowners.org/link/43) — explain /account versus /account/request and independent consent settings.
+- [Membership requests and tracking](https://wiki.sandiahomeowners.org/link/44) — intake routes, SHS billing and the flowchart.
 
-**Membership request queue:** check **Users → User Queue** in the website backend manually from time to time. Member Area membership requests appear as **Pending**. Open the request to see **MEMBERSHIP REQUESTED** and the **Approved / Denied** decision. Staff are instructed to coordinate with SHS and update the address; changing Is Member directly does not show that this review occurred. Email notification has not been confirmed; do not rely on an email alert. See [membership requests and tracking](/link/44) for the current handling and billing limitations.
+**Membership request queue:** check **Users → User Queue** in the website backend manually from time to time. Member Area membership requests appear as **Pending**. Open the request to see **MEMBERSHIP REQUESTED** and the **Approved / Denied** decision. Staff are instructed to coordinate with SHS and update the address; changing Is Member directly does not show that this review occurred. Email notification has not been confirmed; do not rely on an email alert. See [membership requests and tracking](https://wiki.sandiahomeowners.org/link/44) for the current handling and billing limitations.
 
-For multi-property membership questions and welcoming work, use the [Membership and outreach chapter](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/chapter/membership-and-outreach): [inherited membership definitions](https://wiki.sandiahomeowners.org/link/46) and [Welcome Visits](https://wiki.sandiahomeowners.org/link/47).
+For membership coverage and welcoming work, open [Resident services and membership](/books/shha-it-help-guide/chapter/resident-services-and-membership) for [shared-ownership coverage](/link/46) and [Welcome Visits](/link/47).
 
 ---
 
@@ -1081,12 +1493,24 @@ For multi-property membership questions and welcoming work, use the [Membership 
 
 <div id="bkmrk-see-also%3A-sop%3A-leade">**See also:** [SOP: Leadership transition for role inbox](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/m365-email-groups-role-inboxes-responsibilities)</div>---
 
-<a id="bkmrk--14"></a>
+## Open a colleague's mailbox in Outlook
+
+Use this procedure when IT has already granted your SHHA account access to a colleague's mailbox for office coverage.
+
+1. Open [Outlook on the web](https://outlook.office.com/mail/) and sign in with **your own SHHA account**.
+2. Select your profile picture or initials in the top right and choose **Open another mailbox**.
+3. Enter your colleague's SHHA email address and choose **Open**. Outlook opens a separate window or tab. Check the mailbox name before working in it.
+
+If only a folder was shared with you, use **Add shared folder or mailbox** in Outlook's folder list and expand **Shared with me**. The [Outlook FAQ](https://wiki.sandiahomeowners.org/link/19#bkmrk--14) shows where to find that menu. If Outlook denies access, ask [IT Help](mailto:ithelp@sandiahomeowners.org) to verify which mailbox or folder your account can open. Sending from the colleague's address requires separate permission.
+
+---
+
+<a id="bkmrk--15"></a>
 
 ## Staff Reminders
 
 - Most volunteers do not need paid licenses.
-- For committee files, send the committee site address, folder and file name. Follow the [SharePoint guide](/link/7) rather than Share or Copy link.
+- For committee files, send the committee site address, folder and file name. Follow the [SharePoint guide](https://wiki.sandiahomeowners.org/link/7) rather than Share or Copy link.
 - Committee files belong in the committee SharePoint Documents library. A copied link does not replace approved access permissions.
 
 ### Related Pages
@@ -1095,91 +1519,107 @@ For multi-property membership questions and welcoming work, use the [Membership 
 - [FAQ](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/faq)
 - [Quick Reference](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/quick-reference)
 - [M365 Email Groups &amp; Roles](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/m365-email-groups-role-inboxes-responsibilities)
-- [Specialty Topics](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/systems-inventory)
+- [Systems inventory](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/systems-inventory)
 
 ## Create a survey or RSVP
 
 Use the [forms and results-sharing guide](https://wiki.sandiahomeowners.org/link/48). Create SHHA Google forms using the designated service account, then share the responder link with participants and a separate Viewer results-sheet link with the requesting chair. Give form-editor access only to people administering it.
 
-# Volunteer with SHHA Email
+# Record a property ownership change — Office guide
 
-*This page is for volunteers who already have an SHHA mailbox and may also have role-based inbox access.*
+**For office staff recording a property ownership change.** Sign in to [website administration](https://sandiahomeowners.org/private) with your own approved account, then open **Association → Addresses → New Ownership**.
 
-**Any SHHA volunteer who wants their own SHHA email address may have one.** A personal address such as `first.last@sandiahomeowners.org` is available to volunteers as well as staff. Volunteers may also keep using personal email for committee messages and approved SharePoint guest access. Ask office staff for your preferred option; see [account setup and current license costs](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/sop-new-users-mailboxes-groups).
+**Use New Ownership only when ownership changes.** Add tenants and other residents manually when ownership is unchanged. The website route still contains `newoccupancy`, but the current button and form are named New Ownership.
 
-For an email-address request, contact [office staff](mailto:office@sandiahomeowners.org). For setup or access problems, contact [IT Help](mailto:ithelp@sandiahomeowners.org).
+## 1. Choose the property and date
 
----
+1. Open New Ownership from the Addresses page. New Address is a different task.
+2. Select the correct existing address. Check the street number, street and unit.
+3. Enter the actual known **Occupancy Starts At** date. The form initially displays a date; do not assume it is the household's actual start date.
+4. Set **Is Member** to reflect the resident’s expressed membership intent, as handled by the office. Do not copy a previous household’s flag. For a queued membership request, use the [User Queue review and Approved/Denied decision](/link/44), including SHS coordination and the address update requested by the form. A direct checkbox edit does not show that this review occurred or confirm SHS billing.
+5. Enable **Has Secondary Mailing Address** only when a separate mailing address applies, then check its details.
 
-<a id="bkmrk--1"></a>## What You Should Use
+[![Blank New Ownership form showing the address, start date and resident fields](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-11/3onnT459264TTOH5-new-ownership-2026-11.png)](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-11/3onnT459264TTOH5-new-ownership-2026-11.png)
 
-- Your **SHHA email account** for routine communication.
-- **Committee mailing lists** for group communication.
-- **SharePoint links** for committee files.
- 
----
+*Current blank form. The displayed date and switches are examples, not a completed household record.*
 
-<a id="bkmrk--3"></a>## Shared Role Inbox Basics
+## 2. Enter the incoming residents
 
-Only the six officer roles have shared mailboxes: President, Vice President, Secretary, Treasurer, ACC Chair, and CSC Chair. Other committee chairs and task-force leads do not get shared mailboxes.
+1. Enter each person's first name, last name, email and phone when available. Use **Add Resident** for additional people.
+2. Select the correct role. Existing accounts are matched by **email address**, as stated on the current form. Check uncertain matches before saving to avoid linking the wrong person.
+3. Keep **Directory List Name** and **Directory List Phone** unchecked unless the resident has given permission for the corresponding field.
 
-An officer may also be included in a committee group using another email address, but shared-mailbox access always uses the officer's SHHA account.
+### If usable resident information is not available
 
-- Sign in to Outlook with your own licensed `@sandiahomeowners.org` account.
-- The office grants your account **Full Access** and **Send As**.
-- Add the shared mailbox manually in Outlook; it may not appear automatically.
-- Use the role mailbox for official role business, or copy it so the message is archived with the role.
+Use the placeholder name **Resident Resident** and an address-based placeholder email such as `123address@fake.fake`. Use a distinct placeholder for the property so email matching does not connect unrelated households. This is not a working email address.
 
-You cannot log in directly to a shared mailbox. It is not a separate person or password; it is a role inbox opened through your own account.
+**Follow up:** replace the placeholder name and email with the correct resident information when it arrives. Check the existing property/account association before creating another account. Do not treat a placeholder as a reachable contact, directory consent or evidence of membership.
 
-See [Microsoft's current instructions for opening and using a shared mailbox in Outlook](https://support.microsoft.com/en-us/outlook/sharing/open-and-use-a-shared-mailbox-in-outlook), and see the [FAQ for replying from a role mailbox](/books/shha-it-help-guide/page/faq#bkmrk--11) or [adding one that does not appear](/books/shha-it-help-guide/page/faq#bkmrk--13).
+## 3. Review delivery and directory choices
 
----
+1. For the standard new-ownership setup, enable printed GRIT and select all three lists shown: GRIT e-Delivery, Frequent Updates and Essential Updates Only.
+2. Check name and phone listing consent separately for each person. Email subscription and printed delivery do not imply directory permission.
+3. Check any secondary mailing address and the household’s expressed membership intent.
 
-## Why The President Has Two Email Addresses
+[![New Ownership resident roles, directory consent, mailing lists and Create Ownership button](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-11/vyr7yFSdbkrsUcs0-new-ownership-lower-2026-11.png)](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-11/vyr7yFSdbkrsUcs0-new-ownership-lower-2026-11.png)
 
-Short version: `robin.otten@sandiahomeowners.org` is Robin's personal SHHA account. `president@sandiahomeowners.org` is the President mailbox. One belongs to the person; one belongs to the office.
+*Blank form showing all three mailing lists selected and directory name/phone unchecked. No ownership record was submitted for this capture.*
 
-<table id="bkmrk-addresswhat-it-isuse"> <thead> <tr><th>Address</th><th>What it is</th><th>Use it for</th></tr> </thead> <tbody> <tr> <td>`robin.otten@sandiahomeowners.org`</td> <td>Robin's own SHHA sign-in and personal work account</td> <td>Signing in to Microsoft, opening Outlook/SharePoint, and messages meant specifically for Robin as a person</td> </tr> <tr> <td>`president@sandiahomeowners.org`</td> <td>The shared President inbox</td> <td>Official President business that future Presidents may need to see later</td> </tr> </tbody></table>
+## 4. Create and check the ownership record
 
-Yes, two inboxes is annoying. Think of it as a key and a filing cabinet: Robin's account is the key that lets her into Microsoft; the President inbox is the filing cabinet that stays with the office when the next President takes over.
+1. Review the address, unit, actual date, people, roles, email matches and preferences.
+2. When completing a real approved ownership change, choose **Create Ownership** and confirm the website accepted it.
+3. Check the resulting property and resident associations. Record follow-up for any Resident Resident placeholder.
+4. Tell residents they can use [the Member Area and request form](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/update-your-resident-information-and-preferences) to review their information.
 
-This is why SHHA keeps both addresses:
+## Tenants and residents without an ownership change
 
-- **Continuity:** President email history stays with the President role.
-- **Less confusion later:** The public address does not change every time the role changes.
-- **Record keeping:** Important President conversations are not stranded in one person's personal mailbox.
-- **Cleaner handoff:** IT can give the next President access to the same role inbox.
+Do not use New Ownership. Follow [Add a resident or tenant manually](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/add-a-resident-or-tenant-manually). Add every tenant individually and associate each with the right property and role.
 
-**Simple rule:** if it is official President business, use `president@sandiahomeowners.org`. If it is about Robin personally, use `robin.otten@sandiahomeowners.org`. If you are not sure, the President inbox is usually the safer mailbox for SHHA business.
+## Check Welcome Visits
 
----
+The recorded occupancy start feeds [Welcome Visits](https://toolbox.sandiahomeowners.org/welcome-visits). Authorized staff or volunteers can refresh its website data and review the incoming household. When a household has no recorded occupancy, link/account dates may supply an estimate; those dates do not prove a move-in date. Do not use New Ownership for a tenant simply to produce a date.
 
-<a id="bkmrk--6"></a>## File Sharing Rule
+Need help? Contact <office@sandiahomeowners.org> for resident records and membership, or [IT Help](mailto:ithelp@sandiahomeowners.org) for technical access. Return to [the Staff guide](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/staff).
 
-For committee documents:
+# Add a resident or tenant manually
 
-1. Upload the file to the **correct committee SharePoint Documents library**.
-2. Use the committee’s **site address from [Quick Links](/link/3)**, then give the folder and exact file name.
-3. Email those details to the committee list or intended volunteer. They open the site using the email address already approved for committee access.
+**For authorized office staff adding a resident or tenant without changing property ownership.** Start at [website administration](https://sandiahomeowners.org/private) → **Users → Users**. Search for the person's email first so you do not create a duplicate.
 
-**Do not use the file’s Share or Copy link button for external volunteers.** Those file-sharing links do not work for SHHA’s external-volunteer handoff. Follow the [SharePoint screenshot guide](/link/7).
+Resident accounts are different from backend Administrators and from Microsoft 365 accounts. Use New Ownership only for a change of property ownership.
 
-Avoid one-off attachments for files that should remain in committee records.
+## 1. Create the resident account
 
----
+1. If the person has an existing account, open it and check the details instead of creating another.
+2. For a new person, choose **+ New User**. Enter first name, last name, email and phone when available.
+3. Review **Send invitation by email**: the screen says it sends a welcome with login/password information. Use it only for the intended reachable address; a fake.fake placeholder cannot receive email.
+4. Complete the password fields through the approved office setup process. Select only the appropriate account groups; do not assume a Member group establishes billing.
+5. Choose **Create** and confirm the saved account opens. Do not stop at a filled form.
 
-<a id="bkmrk--8"></a>## If You Are Not Seeing Something
+[![Blank New User account form with email, invitation and password fields](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-11/yqViqV97UwtgXl1F-new-user-account-2026-11.png)](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-11/yqViqV97UwtgXl1F-new-user-account-2026-11.png)
 
-- Confirm you are signed in with your SHHA account.
-- Confirm your committee membership is current.
-- Contact **ITHelp@sandiahomeowners.org** if access is still missing.
- 
-### Related Pages
+*Resident-account form. No real resident data is shown.*
 
-- [Overview](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/overview)
-- [FAQ](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/faq)
-- [Quick Reference](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/quick-reference)
+## 2. Associate the saved account with the property
+
+1. Open the saved user's **Address** tab and select **Add Addresses**.
+2. Search for the property. Check the street and unit as well as the number; several streets can have the same number.
+3. Select the correct address. In **Related Addresses Data**, choose the person's actual **User Role**: Owner, Tenant or Other. Use Tenant for tenants.
+4. Leave **List Name in Directory** and **List Phone in Directory** off unless the person has consented separately to each.
+5. Choose **Add**. Confirm the address appears in the saved user's list with the correct unit and role. Reload or reopen the saved account to verify the association.
+
+[![Address tab with Add Addresses and an empty association table](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-11/zfeUMxWhqfpjDdmk-new-user-address-2026-11.png)](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-11/zfeUMxWhqfpjDdmk-new-user-address-2026-11.png)
+
+*Use Add Addresses on the saved account, then verify the populated list. An account group and its address role are separate settings.*
+
+## 3. Add all tenants and check the result
+
+1. Repeat the account check and address association for **each** tenant or other resident.
+2. Preserve existing owners when ownership has not changed. Do not remove people merely because a tenant is added.
+3. Review the household in Welcome Visits if a welcome is needed; date estimates do not establish a move-in date.
+4. Give the resident [the preferences guide](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/update-your-resident-information-and-preferences) and ask them to verify their address and choices.
+
+Need help? Contact <office@sandiahomeowners.org> for resident records and membership, or [IT Help](mailto:ithelp@sandiahomeowners.org) for technical access. Return to [the Staff guide](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/staff).
 
 # Office Onboarding Email Templates
 
@@ -1368,295 +1808,660 @@ Thank you,
 - [Committee SharePoint Guide](/books/shha-it-help-guide/page/committee-sharepoint-guide)
 - [Quick Links &amp; Directory](/books/shha-it-help-guide/page/quick-links-directory)
 
-# Volunteer without SHHA Email
+# SHHA Reminders
 
-This page is for volunteers who participate using a personal email address. You usually do **not** need a paid Microsoft license.
+**Who this is for:** staff and volunteers with approved Reminders access. Start by checking the event in its calendar, then open [SHHA Toolbox](https://toolbox.sandiahomeowners.org/.auth/login/aad?post_login_redirect_uri=%2Ftools) and choose Reminders.
 
-**Any SHHA volunteer who wants their own SHHA email address may have one.** A personal address such as `first.last@sandiahomeowners.org` is available to volunteers as well as staff. Volunteers may also keep using personal email for committee messages and approved SharePoint guest access. Ask office staff for your preferred option; see [account setup and current license costs](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/sop-new-users-mailboxes-groups).
+Sign in with your approved SHHA Microsoft account or invited personal-email identity. An SHHA email suffix is not required. Tool access is separate from sign-in; contact IT Help if the card is Restricted.
+
+## Check the event in the right calendar
+
+1. **Board meetings:** the Office organizer creates or edits the Teams/Outlook meeting and invites `admin@sandiahomeowners.org`, including updates and cancellations. That address receives invitations; staff do not maintain duplicate meeting dates there.
+2. **GRIT deadlines:** staff maintain the selected deadline in SHHA’s public Google calendar and mark it Free so it does not reserve the room. The submission guide maintains the publication deadline policy.
+3. Refresh the calendars in Reminders when needed. The tool imports dates; calendar invitation text does not create or authorize a reminder.
+
+## Create and activate a reminder
+
+1. Open **Upcoming emails**. List and Mini calendar show email send dates in Mountain time, not just meeting dates. Select an email to inspect its message, recipients, From/reply address and event.
+2. Choose **New reminder → Choose event**. Select the exact Board meeting, GRIT deadline or other imported event.
+3. Select **This occurrence only** or **Every future occurrence**. Set up a recurring series once.
+4. Write the emails and check exact recipients, From/reply address and timing. All-day deadlines need a send time. Check the actual dates across daylight-saving changes.
+5. Select **Save draft &amp; review**. Read the rendered messages and next actual send dates. A saved draft does not send.
+6. When the preview is correct, select **Activate reminder**. This authorizes future scheduled sends. Saving later changes returns the setup to draft; review and activate it again.
+7. Use **Manage reminders** to find drafts, active or paused setups and completed one-time reminders. Use **Delivery history** to review earlier attempts.
+
+Saved messages and recipient groups are shortcuts copied into a setup. Editing the library later does not silently update existing setups. Review the actual setup before activating it.
+
+## If something is wrong
+
+<table id="bkmrk-what-you-seewhat-to-"><thead><tr><th>What you see</th><th>What to check</th></tr></thead><tbody><tr><td>The event is missing or wrong</td><td>Check the source calendar, meeting invitation and latest refresh. Correct dates and cancellations in the calendar that owns them.</td></tr><tr><td>No upcoming email</td><td>Open Manage reminders. Confirm a setup exists, is active, has future dates and uses the intended event or series. Importing an event alone creates no email.</td></tr><tr><td>Needs attention</td><td>Read the status. Failed calendar imports, missing required Teams links or unconfirmed sends can hold delivery. Contact IT Help with the event and status.</td></tr><tr><td>A send is unconfirmed</td><td>Ask IT Help to check Microsoft delivery evidence before arranging another send, so recipients do not receive duplicates.</td></tr><tr><td>Access denied</td><td>Check the signed-in identity and approved Reminders access. Receiving reminder emails does not require tool access.</td></tr></tbody></table>
+
+Canceled occurrences do not send. A successful send is not repeated just because the event or wording changes. New approvals cover future sends, not missed historical dates.
 
 For an email-address request, contact [office staff](mailto:office@sandiahomeowners.org). For setup or access problems, contact [IT Help](mailto:ithelp@sandiahomeowners.org).
 
-**Just received an invitation?** [Welcome to SHHA](https://wiki.sandiahomeowners.org/link/49) shows the invitation, sign-in and email code screens step by step.
+Return to [the Toolbox guide](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/public-utilities-and-shha-toolbox). IT maintainers should use [IT Infrastructure and Handover](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/it-infrastructure-and-handover) and the private operating guide.
 
-## First-Time Setup
+# Front Office Calendar (DAKboard)
 
-1. Look for the SHHA organization invitation. A separate group/Teams message may also arrive; you do not need to wait for two emails.
-2. Open the organization invitation email and click **Accept invitation**.
-3. Use that same email address when prompted to sign in.
-4. Open your committee SharePoint link from the [Quick Links &amp; Directory](/books/shha-it-help-guide/page/quick-links-directory) page.
-5. Confirm you receive committee mailing list messages.
+**For office staff and IT support.** The front office calendar is a DAKboard display running on a **Raspberry Pi 3**. Its microSD card was replaced in **September 2026**.
 
-## Invitation messages you may receive
+## Manage the display
 
-### 1) Organization invitation email (expected but confusing)
+- [DAKboard control panel](https://dakboard.com/app) — sign in using **sandiahomeowners@gmail.com** to manage the screen and its content.
+- [SHHA Flickr photos](https://www.flickr.com/photos/204683280@N03/) — the display pulls its images from this account.
 
-The subject is usually similar to **"Anna, SHHA invited you to collaborate with SHHA"**.
+## If it stops working
 
-The email usually includes:
+<table id="bkmrk-problem-what-to-do-s"><thead><tr><th>Problem</th><th>What to do</th></tr></thead><tbody><tr><td>Screen is blank</td><td>Check the monitor's power and HDMI input, the HDMI cable, and the Raspberry Pi's power. Restart the Pi.</td></tr><tr><td>Pi will not start, freezes, or repeatedly stops displaying</td><td>Reflash the microSD card with DAKOS using the steps below. If the card fails again, replace it.</td></tr><tr><td>Display runs, but photos or content are missing</td><td>Check the internet connection and the screen's sources in the DAKboard control panel. For images, check the SHHA Flickr source.</td></tr></tbody></table>
 
-- A warning message telling you to proceed only if you trust the sender and organization
-- **From:** Microsoft Invitations on behalf of the inviting organization. Look for SHHA and the name of the person who invited you in the message.
-- **Organization:** SHHA
-- **Domain:** sandiahomeowners.org
+## Reflash the SD card
 
-This is the important one. Click **Accept invitation** to activate your access.
+1. Power off the Raspberry Pi and remove its microSD card. Put the card in a reader connected to another computer.
+2. Use [Raspberry Pi Imager](https://www.raspberrypi.com/software/) and follow the official [Download and Install DAKOS instructions](https://dakboard.freshdesk.com/support/solutions/articles/35000125880-raspberry-pi-download-and-install-dakos). Write **DAKboard OS (DAKOS)** to the card; writing erases the selected card.
+3. Reinsert the card, power on, and follow the on-screen setup to reconnect to the office network and the existing SHHA DAKboard account. Select the existing front office screen.
 
-After you select **Accept invitation**, sign in and complete any permissions prompt for SHHA. Microsoft may then open an app page. Use the direct links on the [Quick Links &amp; Directory](/books/shha-it-help-guide/page/quick-links-directory) page for useful pages and mailing lists.
+Still stuck? Contact [IT Help](mailto:ithelp@sandiahomeowners.org). Return to the [Staff guide](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/staff) for other office procedures.
 
-### 2) Optional group or Teams message
+# GRIT submissions and production
 
-You may also get an email with a subject like **"You have been added to a team in Microsoft Teams"**.
+Contributors can start with [the submission rules](https://wiki.sandiahomeowners.org/link/33) for what to send and where to submit it. Editors and layout volunteers can use the [production reference](https://wiki.sandiahomeowners.org/link/22) to find their step in the monthly workflow.
 
-This is a default Microsoft message and cannot be customized by SHHA.
+# GRIT content rules and submission guide
 
-For external volunteers, we do **not** recommend using Teams for SHHA work. Instead, follow the SharePoint links on the [Quick Links &amp; Directory](/books/shha-it-help-guide/page/quick-links-directory) page for the groups you are part of.
+**For residents, neighbors, Board and committee members, office staff, and anyone contributing to the GRIT.** Start by choosing the section that fits your contribution, then submit it through the [GRIT Submission Portal](https://sandiaheightsgrit.app/).
 
-## What You Can Expect
+<p class="callout info">**Approved rules, in a reader-friendly format.** This page presents the GRIT Content Rules &amp; Submission Guide approved by the Communications &amp; Publications Committee on June 22, 2026. The [original approved PDF](https://www.sandiahomeowners.org/storage/app/media/committees/Communications%20and%20Publications/Communications%20and%20Publications%20Current/grit-content-rules-submission-guide.pdf?download=1) is available for reference.</p>
 
-- You can receive committee group email at your personal address.
-- You can open SharePoint documents you were granted access to.
-- You may see references to Microsoft tools SHHA does not use (safe to ignore).
-- You may receive Teams-related emails even though your normal workflow is email and SharePoint.
+## Start here
 
-## Most Common Mistakes
+1. **Choose your section.** Use the guide below to decide whether your submission is a community contribution, classified, local event, or advertisement.
+2. **Prepare your content.** Check the rules for that section. For photos and graphics, check that details remain clear in black and white.
+3. **Submit through the portal.** Open the [GRIT Submission Portal](https://sandiaheightsgrit.app/) and select the category that best matches your content. If you are unsure, choose the closest match; editors can reassign it.
 
-- **Not accepting the invitation** — until you do, access will fail.
-- **Trying to use Teams** instead of opening the committee SharePoint site in your browser.
-- **Using the file’s Share or Copy link controls** instead of sending the committee site address, folder and file name.
-- **Sending attachments** when the file belongs in SharePoint.
+**Need help or unable to use the portal?** Email your submission or questions to the GRIT editor at <griteditor@sandiahomeowners.org>.
 
-## Correct File Sharing Pattern
+<p class="callout info">**Plan for the next issue.** The GRIT submission deadline is the **1st of the month preceding publication**. For example, submissions for the December issue are due November 1. Submit through the [GRIT Submission Portal](https://sandiaheightsgrit.app/). Publication in a particular issue is not guaranteed.</p>
 
-1. Upload the file to the **correct committee SharePoint Documents library**.
-2. Use the committee’s **site address from [Quick Links](/link/3)**, then give the folder and exact file name.
-3. Email those details to the committee list or intended volunteer. They open the site using the email address already approved for committee access.
+## Keep it informative, constructive, and neighborly
 
-**Do not use the file’s Share or Copy link button for external volunteers.** Those file-sharing links do not work for SHHA’s external-volunteer handoff. Follow the [SharePoint screenshot guide](/link/7).
+The GRIT welcomes content that educates, celebrates community involvement, shares useful information, and helps residents connect with one another.
 
-See the [illustrated SharePoint guide](/link/7) for opening, uploading and finding committee files.
+Articles work best when they explain an issue, provide context, share an experience, or offer a solution. Content focused mainly on criticism, complaints, or repeated reminders is less likely to be effective. Editors may edit it for tone and clarity, or it may fail editorial review.
 
-## Need Help?
+## Choose your section
 
-Contact <ITHelp@sandiahomeowners.org> if you cannot access files or receive committee messages.
+<table id="bkmrk-sectionuse-it-forkey" style="width: 100%; border-collapse: collapse;"><thead><tr><th scope="col" style="width: 25%;">Section</th><th scope="col" style="width: 40%;">Use it for</th><th scope="col" style="width: 35%;">Key point</th></tr></thead><tbody><tr><td>[**Community Contributions**](#bkmrk-community-contributions)</td><td>Stories, opinions, experiences, and useful community information.</td><td>Write in a personal capacity, rather than on behalf of SHHA or a committee.</td></tr><tr><td>[**Classifieds**](#bkmrk-classifieds)</td><td>Brief personal or small-business announcements.</td><td>Maximum 300 characters; plain text only.</td></tr><tr><td>[**Local Events**](#bkmrk-local-events)</td><td>Community activities and public-interest events.</td><td>Include date, time, and location when applicable. No commercial promotion.</td></tr><tr><td>[**Advertising**](#bkmrk-advertising)</td><td>Promotional or marketing content.</td><td>Contact the SHHA office about paid advertising.</td></tr></tbody></table>
+
+## Community Contributions
+
+This is the main section for resident-submitted content. Most submissions received through the portal are considered for this section unless another section is more appropriate.
+
+Residents, Board members, committee members, office staff, and other community contributors may submit here when writing **in a personal capacity**, rather than on behalf of SHHA or an SHHA committee.
+
+Examples include:
+
+- Opinions and commentary.
+- Educational content and personal experiences relevant to the community.
+- Local history, nature, and wildlife observations.
+- Neighbor appreciation and community announcements.
+- Other topics likely to interest Sandia Heights residents.
+
+<p class="callout info">**Whose views are these?** Community Contributions reflect the author's views. They do not necessarily represent SHHA, its Board of Directors, committees, employees, or volunteers.</p>
+
+## Classifieds
+
+Classifieds give residents and local businesses a simple, equitable way to share brief announcements. Examples include services offered, items for sale, lost and found, requests for assistance, lessons or tutoring, pet sitting, babysitting, handyman services, and similar personal or small-business notices.
+
+<table id="bkmrk-requirementwhat-to-d" style="width: 100%; border-collapse: collapse;"><thead><tr><th scope="col" style="width: 24%;">Requirement</th><th scope="col" style="width: 76%;">What to do</th></tr></thead><tbody><tr><td>**Length**</td><td>Keep your listing to a maximum of **300 characters**.</td></tr><tr><td>**Format**</td><td>Use plain text only: no images, logos, flyers, or special formatting.</td></tr><tr><td>**Contact details**</td><td>You may include contact information and website links. Editors may shorten long web addresses or turn them into QR codes (scannable squares that open a link).</td></tr><tr><td>**Eligibility**</td><td>Open to residents and businesses with a physical presence in the Sandia Heights area.</td></tr><tr><td>**Repeat listings**</td><td>Resubmit each month if you want continued publication. Business-related listings are limited to **one publication per calendar quarter** to encourage variety and reduce repetitive content.</td></tr><tr><td>**Publication**</td><td>Subject to available space and editorial discretion.</td></tr></tbody></table>
+
+<p class="callout warning">**A submission is not a standing order.** Classifieds must be resubmitted for each month in which publication is desired. For business-related listings, the once-per-calendar-quarter limit still applies.</p>
+
+## Local Events
+
+Use this section for upcoming community activities and public-interest events, such as gatherings, educational programs, workshops, performances, fundraisers, meetups, and similar public events.
+
+- **Who can submit:** residents and organizations with a physical presence in the Sandia Heights area, or events taking place within Sandia Heights that interest the Sandia Heights community.
+- **Include the essentials:** date, time, and location when applicable.
+- **Submit again for another month:** listings must be resubmitted each month if continued publication is desired.
+
+<p class="callout warning">**Recurring events are not automatically republished.** Commercial advertising, promotional content, and business marketing disguised as event listings are not permitted in Local Events.</p>
+
+## Advertising
+
+Any submission that includes images, logos, extended promotional text, or marketing-style content may be treated as paid advertising.
+
+For advertising inquiries, contact the SHHA office at <office@sandiahomeowners.org>.
+
+## Choose photos and graphics that work in print
+
+Photos and graphics are encouraged and can bring a story to life. The GRIT appears in color online and is mailed in black and white to more than 1,800 Sandia Heights households each month.
+
+1. **Choose high-resolution images.** Use images with enough detail to look clear when printed.
+2. **Check important details in black and white.** Make sure readers can still see the subject, labels, and other information.
+3. **Use enough contrast.** Text and important details should stand out from the background.
+4. **Do not rely on color alone.** A label or highlight that works in color may disappear when printed.
+
+![The same plant graphic in color on the left and black and white on the right. The yellow taproot label and outline become difficult to see in the black-and-white version.](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-10/embedded-image-gjtfc1k4.jpeg)
+
+*Example from the approved guide: the yellow callout works in color but is hard to see in black and white. A different color choice for the callout box and text can make the printed version readable.*
+
+For more practical writing and photo advice, see the [GRIT Contributor Guide](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/grit-contributor-guide).
+
+## Send your submission
+
+1. **Open the [GRIT Submission Portal](https://sandiaheightsgrit.app/).** This is the preferred submission route. It helps editors track content, communicate with contributors, manage revisions, and route submissions to the right section.
+2. **Select the best-fitting category and submit your content.** If you are unsure, choose the closest category; editors may move your submission to a more appropriate section.
+3. **If you cannot use the portal, email the editor.** Send your submission to <griteditor@sandiahomeowners.org>.
+
+## What happens after you submit?
+
+- **Editorial review:** editors may edit for clarity, length, style, formatting, and available space. Their goal is to preserve your voice and intent.
+- **Substantive changes:** if significant changes are proposed, editors will make a good-faith effort to provide the revised version for your review and approval.
+- **Minor changes:** grammar, style, formatting, and changes for space constraints may be made without additional review.
+- **Issue placement:** publication in a particular issue cannot be guaranteed. Depending on space, timing, and editorial needs, content may appear in a future issue, be abbreviated, or occasionally be declined.
+
+For complete details about publication, editing, and contributor rights, read the [GRIT Submission Terms &amp; Conditions (PDF)](https://www.sandiahomeowners.org/storage/app/media/committees/Communications%20and%20Publications/Communications%20and%20Publications%20Current/grit-submission-terms-conditions.pdf).
+
+## Ready to contribute?
+
+**[Submit through the GRIT portal](https://sandiaheightsgrit.app/)**, or ask the [GRIT editor](mailto:griteditor@sandiahomeowners.org) for help. For policy questions, contact the [Communications &amp; Publications Committee](https://www.sandiahomeowners.org/association/committees/communications-publications-committee).
+
+# GRIT Contributor Guide
+
+*Send this page to neighbors, committee chairs, Board members, and volunteers who want to contribute to the GRIT.*
+
+**Note:** This is practical writing and photo guidance, not the official publication policy. Read the [GRIT content rules and submission guide](/books/shha-it-help-guide/page/grit-content-rules-and-submission-guide) for the approved section rules and submission process. Approvals and final editorial decisions remain with the Communications &amp; Publications Committee and the current GRIT editor.
+
+## Welcome
+
+The GRIT is the community newsletter of Sandia Heights. It is not a newspaper, a social media feed, or an HOA enforcement bulletin.
+
+It is a place for neighbors to share information, ideas, stories, photographs, events, accomplishments, local history, and community knowledge.
+
+The best articles help residents feel more connected to the place they live and the people who live here.
+
+## Quick Submission Tips
+
+- Write for a neighbor holding the printed GRIT in their hands.
+- Make the local connection obvious: why does this matter in Sandia Heights?
+- Send original image files separately instead of embedding them in a Word document.
+- Include captions and names for people in photos when possible.
+- Use a clear title and include dates, locations, and contact information when relevant.
+- Expect light editing for clarity, length, style, and available space.
+
+## Know Your Audience
+
+The GRIT is primarily a print publication. Approximately 1,800 printed copies are distributed each month.
+
+A digital version is also emailed and posted online, but only a few hundred readers typically access the issue electronically.
+
+**Write for someone holding a printed copy in their hands.** If a link or QR code is useful, include it, but do not make the article depend on readers clicking around online.
+
+## What Makes Good GRIT Content?
+
+Ask yourself: **Why should a Sandia Heights resident care?**
+
+Good topics often include:
+
+- Local wildlife
+- Gardening in Sandia Heights
+- Hiking and trails
+- Neighborhood history
+- Volunteer efforts
+- Community events
+- Local organizations
+- Wildfire preparedness
+- Astronomy and dark skies
+- Interesting neighbors
+- Practical homeowner knowledge
+- Kids' activities
+- Seasonal topics
+
+The strongest articles are relevant to both place, meaning Sandia Heights, and time, meaning what is happening now.
+
+## Avoid HOA Nag-Grams
+
+Readers generally do not enjoy being scolded. Instead of "Residents should stop doing X," try "Here is why X matters."
+
+Teach. Explain. Entertain. Tell stories. Share useful information.
+
+A reader who learns something interesting is more likely to change behavior than a reader who feels criticized.
+
+## Bring Your Personality
+
+The GRIT does not need to sound like a government report. Humor, storytelling, local anecdotes, and personal experiences are welcome.
+
+Articles can be informative while still being warm, neighborly, and enjoyable to read.
+
+## Photographs Matter
+
+The printed GRIT is black and white. An image that looks beautiful in color may become muddy and difficult to understand when printed.
+
+### Good Photos
+
+Useful photos usually have:
+
+- Strong contrast
+- A clear subject
+- Simple composition
+- A large foreground object
+- Distinct separation between subject and background
+
+### Photos That Are Hard To Print
+
+Photos often print poorly when they have:
+
+- Distant subjects
+- Heavy shadows
+- Low contrast
+- Busy backgrounds
+- Lots of similar colors that become the same shade of gray
+
+## Image Guidelines
+
+Whenever possible:
+
+- Submit original image files.
+- Do not embed images inside Word documents.
+- Provide captions.
+- Identify people in photographs.
+- Submit multiple image options.
+
+The editor may crop, resize, or adjust images for publication.
+
+## Length
+
+Shorter is usually better.
+
+- **Announcement:** 50-150 words
+- **Short article:** 200-500 words
+- **Feature article:** 500-1,000 words
+
+If an article is longer, the editor may shorten it for space.
+
+## Final Thought
+
+The best GRIT articles answer one question: **What would make a neighbor stop flipping pages and read this?**
+
+If the article is local, timely, useful, interesting, or amusing, you are probably on the right track.
+
+# GRIT Internal Production Reference
+
+Internal reference for the Communications &amp; Publications Committee, GRIT editor, layout volunteers, and office staff. This page tracks the working rhythm and handoffs behind each issue.
+
+**Editor contact:** <griteditor@sandiahomeowners.org>. Use this address for editorial correspondence. The `shhagrit@gmail.com` account is only a convenience for Google Drive and file sharing; **do not email that Gmail address**.
+
+**Preparing an issue?** Follow the [GRIT Monthly Editor Procedure](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/grit-monthly-editor-procedure) for issue planning, direct Markdown download, the optional Google Docs template, files, and layout handoff. This page covers the production schedule, responsibilities, and approval sequence.
+
+## Purpose
+
+The Communications &amp; Publications Committee produces the GRIT, the monthly community newsletter of the Sandia Heights Homeowners Association.
+
+This page is an internal operating reference. It is not the public contributor guide and it is not a replacement for official publication policy.
+
+## Audience And Format
+
+- **Primary medium:** printed newsletter, approximately 1,800 copies distributed monthly.
+- **Secondary medium:** digital PDF distributed by email and posted online.
+- **Digital reach:** email distribution reaches approximately 3,000 subscribers, with typical open/click rates of 200-300 readers per issue.
+
+Because most readers receive the printed edition, publication schedules and content selection should prioritize the print audience.
+
+## Monthly Schedule
+
+### Before the submission deadline: Content collection
+
+Committee chairs, Board members, residents, and staff submit articles, announcements, photographs, classifieds, and other content.
+
+Submissions should be entered through [sandiaheightsgrit.app](https://sandiaheightsgrit.app).
+
+### 1st of the preceding month: Submission deadline
+
+Submit content by the **1st of the month preceding publication**. For example, submissions for the December issue are due November 1. Late submissions may be held for a future issue.
+
+### 20th-25th: Editorial Review
+
+The Editor:
+
+- Reviews submissions
+- Performs copy editing
+- Requests revisions if needed
+- Selects photographs and artwork
+- Determines article placement
+- Resolves layout constraints
+
+The Editor may shorten or edit submissions for clarity, space, style, and consistency.
+
+### 25th-29th: Layout And Proofing
+
+The Editor and layout volunteers:
+
+- Assemble the issue in Adobe InDesign
+- Verify links, captions, dates, and contact information
+- Prepare advertisements and classifieds
+- Generate proof PDFs
+
+Committee members review the PDF draft and provide comments. In the current Google Drive monthly issue folder under **shhagrit@gmail.com**, create a **Draft review** folder, put the draft PDF there, then right-click the folder and choose **Share → General access → Anyone with the link → Commenter**. Send reviewers the folder link with a comment deadline.
+
+After the comment period, the editor sends required changes to the layout assistant through Upwork. The layout assistant reads the layout package from Google Drive and uploads the revised layout and PDF back there. Check that the edits have been implemented. The layout assistant creates a **new final PDF with the edits incorporated**; retain the original draft PDF and its comments as a separate file. Follow the [draft review and final-PDF sharing steps](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/grit-monthly-editor-procedure#bkmrk-8.-review-the-pdf-an).
+
+### Final Board / Secretary Review And Printer Access
+
+After comments and edits are complete, place the **new final PDF** in a separate **Final** folder in the monthly Google Drive issue folder, outside the draft-review folder. Share the **PDF itself** as **Anyone with the link → Viewer**. Send the new PDF's view-only link to the **Board for an early preview**, the **printer**, the **Secretary**, and **the Office**, identifying the current issue/version.
+
+This gives the printer direct access to the final PDF in Google Drive and avoids passing large PDF files around as email attachments. It also lets the printer prepare the proof in parallel while content review is finishing.
+
+The Google Drive link should be treated as the authoritative file for the issue. Avoid sending large PDF attachments unless there is a specific reason.
+
+### Proof Approval
+
+The Office reviews and approves the printer proof after the Secretary has approved the issue content.
+
+Normal path:
+
+1. Editor sends the view-only final-PDF link to the Board for an early preview, the printer, the Secretary, and the Office.
+2. Printer uses the Google Drive PDF to prepare the proof in parallel.
+3. Secretary approves the content.
+4. The Office reviews the printer proof.
+5. The Office approves the proof if it matches the approved content.
+
+If the Secretary requests changes, which should be infrequent:
+
+1. The Office does not approve the proof.
+2. The editor makes the requested content change.
+3. A new revised final PDF is uploaded to Google Drive and its current view-only link is sent to the Board, printer, Secretary, and the Office.
+4. The printer prepares a revised proof.
+5. The Office reviews and approves only after the corrected content is approved.
+
+### Printer Handoff
+
+The printer should have access to the final Google Drive PDF link as early as practical once the issue goes to Board / Secretary review.
+
+Office staff and the editor should confirm:
+
+- The printer can access the Google Drive file.
+- The printer knows which PDF is the final/current version.
+- The proof is based on the Secretary-approved content.
+- The expected print completion and delivery timing are clear.
+
+### Distribution
+
+Office staff:
+
+- Coordinate printed newsletter distribution.
+- Send email distribution.
+- Post the digital version online.
+
+### Long-term source archive
+
+After approval, the editor obtains the complete editable source package from the layout assistant and preserves it in the Office's **OneDrive monthly issue folder**. Sign in with **griteditor@sandiahomeowners.org**, the same account used to collect the ads. Keep the InDesign source and linked assets, final edited text, approved PDF, and approved printer proof together for long-term archiving. See the [full archive checklist](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/grit-monthly-editor-procedure#bkmrk-archive-full-package).
+
+## Working Roles
+
+- **Communications &amp; Publications Committee:** owns the GRIT as a committee function and supports editorial direction.
+- **Editor:** reviews submissions, edits copy, selects content, resolves fit/placement, sends the final issue for review, and gives the printer direct Google Drive access.
+- **Secretary:** approves the content before the proof is approved.
+- **Printer:** uses the Google Drive PDF to prepare the proof in parallel with final content review.
+- **Office:** reviews and approves the printer proof after Secretary approval, coordinates print/distribution handoff, and holds approval if content changes are requested.
+- **Layout volunteers:** assemble the issue in InDesign and prepare proof PDFs as needed.
+
+## Internal Checkpoints
+
+- Are events still timely by the time the printed GRIT reaches residents?
+- Are dates, locations, names, contact details, and URLs checked?
+- Are photos likely to work in black-and-white print?
+- Are ads and classifieds in the correct issue folder?
+- Is the final Google Drive PDF link clearly identified as the authoritative version?
+- Has the printer been copied or otherwise given direct access to the Google Drive PDF?
+- Has the Secretary approved the content?
+- Is the Office approving the proof only after content approval?
+- If changes are requested, has proof approval been held until the revised content is ready?
+
+## Goal
+
+The purpose of the schedule is to ensure that:
+
+- Events are announced before they occur.
+- Information remains timely and useful.
+- Print readers receive current content.
+- Workload is distributed among volunteers and staff.
+- Publication is not dependent on any one individual.
+- The printer can work from the current Google Drive file instead of oversized email attachments.
+
+# GRIT Monthly Editor Procedure
+
+**For the GRIT editor and anyone covering the role.** Start by selecting the correct issue in the [submissions app](https://sandiaheightsgrit.app/), then follow the steps below through layout, approval, and archiving.
+
+**Editor contact:** <griteditor@sandiahomeowners.org>. This address also signs in to the office's **OneDrive** for collecting ads and archiving the finished layout package. The Google account `shhagrit@gmail.com` is for Google Drive/file-sharing convenience only; **do not email that Gmail address**.
+
+## The route from content to archive
+
+<p class="callout info">**Google Drive is the working issue folder; OneDrive is the long-term archive.** Ads, text, and images come together in Google Drive. The layout assistant reads that package and uploads the layout and PDF there. After approval, preserve the complete source package in OneDrive.</p>
+
+[![Complete GRIT workflow: collect ads from OneDrive, text from the submissions app, and images from the app and email in the Google Drive issue folder under shhagrit@gmail.com, which is for file sharing only. Contact the editor at griteditor@sandiahomeowners.org. The layout assistant reads the package from Google Drive, communicates through Upwork, and returns the layout and draft PDF there. Reviewers comment on the draft. The assistant incorporates edits and creates a new final PDF, shared as Viewer with the Board, printer, Secretary, and Office. The Secretary approves content, the printer prepares a proof, and the Office approves the final proof. Finally, sign in to OneDrive with griteditor@sandiahomeowners.org and archive the full editable layout package, assets, text, approved PDF, and proof for the long term.](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-10/embedded-image-vgnsaadr.png)](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-10/embedded-image-vgnsaadr.png)
+
+[Open the flowchart at full size](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-10/embedded-image-vgnsaadr.png).
+
+## 1. Open the workspaces and issue folder
+
+1. Confirm access to the submissions app's editor area, **Google Drive under shhagrit@gmail.com**, the office's **OneDrive using griteditor@sandiahomeowners.org**, and the existing layout contract in **Upwork → Messages**. Ask the Office to arrange missing access.
+2. In Google Drive, open **My Drive → Monthly Issues → \[year\] → \[issue folder\]**. Create the issue folder if needed, including **Ads** and **Images** subfolders. Clearly name combined issues.
+3. Keep this issue's text, assets, layout files, and PDF versions together. Google Drive and OneDrive are separate services; copying between them is a manual step.
+
+For sign-in help, use [Quick Links &amp; Directory](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/quick-links-directory). Keep passwords and account-recovery details out of issue documents.
+
+## 2. Plan the issue
+
+1. In the app's **Issue Planning** area, check the selected month, especially when finishing an earlier or combined issue.
+2. Review new submissions and the backlog. Use **Plan** to select items, then **Content Flow** to arrange the reading order.
+3. Check dates, titles, bylines, relevance, and space. Follow up on expected material and resolve placeholders before layout. A contributor's private contact details are not automatically a published byline.
+4. Agree the word/page budget and turnaround with the layout assistant. The final printed booklet must have a page count divisible by four. Follow the [approved content and editing rules](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/grit-content-rules-and-submission-guide) when shortening or revising contributions.
+
+The GRIT submission deadline is the **1st of the month preceding publication**. For example, submissions for the December issue are due November 1. Confirm layout and proofing dates with the Office and layout assistant; see the [production schedule and responsibilities](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/grit-internal-production-reference).
+
+## 3. Collect ads and images
+
+1. Sign in to the office's **OneDrive with griteditor@sandiahomeowners.org**. Office staff supply current ads by the issue deadline. Use **GRIT Editor Workspace → Monthly Issues → \[year\] → \[issue\] → Ads**, or the workspace the Office provides.
+2. Download the current ads, extract the ZIP if necessary, and upload the actual files to the Google Drive issue's **Ads** folder.
+3. Collect photographs and graphics from the **submissions app and email**, then upload them to **Images**. Copy carried-over or reusable artwork into this issue without disturbing earlier archives or master files.
+
+<p class="callout info">**Text references do not contain image files.** Supply the actual images, with filenames and captions that match the text. Check that important details remain readable in black and white.</p>
+
+## 4. Download the issue's Markdown
+
+**Markdown** is plain text with formatting markers, such as `#` before a heading. A `.md` file gives the layout assistant the issue text and image-filename notes.
+
+1. In the submissions app, open **Newsletter Preview** and confirm the issue month and reading order.
+2. Choose **Download Markdown** to download all the planned issue's Markdown in one file. It normally appears in your computer's **Downloads** folder.
+
+<p class="callout info">**The Google Docs/Markdown-sidebar workflow is optional.** You can use the app's direct download without going through Google Docs.</p>
+
+### Optional: edit in the Google Docs template
+
+1. If you prefer editing in Google Docs, copy **Master Template Content Editing** into the issue folder. Paste the issue's Markdown into **GRIT → Open Markdown Sidebar** and choose **Insert at cursor**. Work in the copy.
+2. Keep titles as **Heading 1**, bylines as **Heading 2**, and body text as ordinary paragraphs. Ask the template maintainer about unfamiliar authorization prompts.
+3. Export the edited document to Markdown using the approved template method. Compare the result with the document: the sidebar's download may contain its earlier input rather than later document edits. Resolve any mismatch before layout.
+
+## 5. Review the text and image notes
+
+1. Read the issue from start to finish. Correct spelling, dates, links, titles, and bylines; remove placeholders and replace any “Untitled submission” headings.
+2. Identify each intended image by its exact filename, caption, and any placement note; for example, `[PHOTO: fence-illustration.png]`. Confirm the file is in **Images**. Update the text reference if you rename a file.
+3. Follow the contributor-review requirements for substantive edits. Recheck any illustration for accuracy and print readability.
+
+## 6. Upload the checked text to Google Drive
+
+1. Open the final `.md` file in a plain-text editor. Check the article order, recent corrections, titles, bylines, and image filenames.
+2. In the Google Drive issue folder, choose **New → File upload**. Give the text file a clear issue/version name and identify the current version.
+
+## 7. Hand the package to the layout assistant
+
+The package is ready when the checked text, current ads, and all referenced images are present and open correctly.
+
+1. Use the existing **Upwork → Messages** conversation. Send the Google Drive issue-folder link, exact text filename/version, placement notes, outstanding items, and the agreed first-PDF deadline.
+2. Confirm the layout assistant can open the folder. The assistant reads the package from **Google Drive** and uploads the editable layout files and draft PDF back there.
+3. Coordinate later corrections through the same conversation, identifying exactly what changed.
+
+## 8. Review the PDF and complete approval
+
+### Share the draft for comments
+
+1. Check the returned PDF against the text and assets: article completeness, bylines, dates, links, captions, images, ads, and black-and-white readability.
+2. Create **Draft review** inside the monthly Google Drive folder and put the draft PDF there. Keep working documents and source assets in the other issue folders.
+3. **Right-click Draft review → Share → General access → Anyone with the link → Commenter.** Choose **Copy link**, then **Done**. Send reviewers the folder link, current PDF filename, and a comment deadline with date, time, and time zone.
+4. Review the comments and send agreed corrections to the layout assistant through Upwork. Check that the revised layout incorporates them.
+
+### Share the new final PDF as view only
+
+<p class="callout info">**The final version is a new PDF with the edits incorporated.** Keep the original commented draft as a separate file.</p>
+
+1. Have the layout assistant upload the **new final PDF** to a **Final** folder alongside **Draft review**.
+2. **Right-click the new PDF itself → Share → General access → Anyone with the link → Viewer.** Choose **Copy link**, then **Done**. Check that the link opens in a private browser window.
+3. Send that PDF link to the **Board for an early preview**, the **printer**, the **Secretary**, and the **Office**. Identify the issue/version and response deadline.
+
+### Approve the content and printer proof
+
+1. Obtain the **Secretary's content approval**. The printer can prepare a proof in parallel from the linked PDF.
+2. The **Office approves the final printer proof after Secretary content approval**, checking that it matches the approved PDF.
+3. If changes are required, hold proof approval. Have the layout assistant upload a new revised PDF, send its view-only link to the same recipients, and repeat content approval and printer-proof approval.
+4. Coordinate print distribution, email distribution, and online posting with the Office.
+
+## 9. Archive the full source package in OneDrive
+
+1. Ask the layout assistant for the complete editable layout package, including the **InDesign source files and all linked images, artwork, and ads**. Include any supplied templates and an IDML exchange-format copy if available, so a future layout assistant can reopen the issue.
+2. Add the final edited text/Markdown, any Google Docs editing export used, the **approved PDF**, and the **approved printer proof**. Preserve the folder structure and filenames used by the layout.
+3. Sign in to **OneDrive using griteditor@sandiahomeowners.org**. Open the Office's **GRIT Editor Workspace → Monthly Issues → \[year\] → \[issue\]**, or the archive location confirmed by the Office, and upload the full package.
+4. Open the archived source files, linked assets, and PDFs to confirm the upload is complete. Clearly identify the approved version and any combined issue.
+
+<p class="callout info">**Keep completed issue folders for long-term archiving.** Preserve earlier issues and the complete source package, so future editors can reuse or rebuild an issue. Google Drive's working folder does not automatically synchronize to OneDrive.</p>
+
+## If something is missing or looks wrong
+
+<table id="bkmrk-what-you-seewhat-to-"><thead><tr><th>What you see</th><th>What to check next</th></tr></thead><tbody><tr><td>The planned articles seem to have disappeared.</td><td>Check the selected issue month; the default may have advanced.</td></tr><tr><td>A downloaded Markdown file is missing from Google Drive.</td><td>Look in your computer's Downloads folder, verify the file, then upload it to the issue folder.</td></tr><tr><td>A recent Google Docs correction is missing from the Markdown.</td><td>Compare the export with the document and ask the template maintainer to resolve the export method before layout.</td></tr><tr><td>The assistant cannot find an image.</td><td>Check that the actual file is uploaded and that its filename exactly matches the text reference.</td></tr><tr><td>The GRIT menu does not appear.</td><td>Wait for the copied template to load, then confirm you copied the script-enabled Master Template Content Editing document. Ask the maintainer if it still does not appear.</td></tr><tr><td>Sign-in, authorization, or file sharing fails.</td><td>Confirm the intended GRIT account and ask the office/current editor or IT help to check access. Do not change organization security settings to get around the prompt.</td></tr></tbody></table>
+
+For [Google Drive sharing and inherited access](https://support.google.com/drive/answer/7166529?hl=en), use Google's guide. For hands-on layout work, see the [GRIT Layout Monthly Guide](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/grit-layout-monthly-guide); for schedules and roles, see the [GRIT Internal Production Reference](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/grit-internal-production-reference).
+
+# GRIT Layout Monthly Guide
+
+*Use this page each month when preparing the GRIT issue layout.*
+
+**Start with the editorial package.** The [GRIT Monthly Editor Procedure](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/grit-monthly-editor-procedure) explains how to prepare the text, ads, and images for layout. Use the steps below when you are doing the InDesign layout yourself.
+
+---
+
+<a id="bkmrk--1"></a>## Monthly Steps
+
+- Copy the template into the month folder.
+- Rename the file for the current month.
+ 
+---
+
+<a id="bkmrk--3"></a>## Monthly Settings
+
+### Change monthly accent color
+
+- In InDesign: **Window → Color → Swatches**
+- Select **Issue Accent Color**.
+- Enter RGB value, or use the eyedropper tool.
+ 
+---
+
+<a id="bkmrk--5"></a>## Folder Structure
+
+Your local folder structure should look like this:
+
+ ```
+month_name
+  - Ads
+  - Images
+```
+
+---
+
+<a id="bkmrk--7"></a>## Download Assets
+
+### Ads
+
+Download the prepared ads from the current issue's **Ads folder in Google Drive**. The editor collects the Office's OneDrive ads and copies them into this layout package.
+
+### Images
+
+Download the matching **Images folder from the Google Drive issue package**. The editor gathers the actual files from the submissions app and email; filenames must match the text references.
+
+---
+
+<a id="bkmrk--9"></a>## Skeleton and Layout Setup
+
+### Ensure all guides are visible
+
+- **View → Grids &amp; Guides → Show Guides**
+- **View → Screen Mode → Normal**
+ 
+### Insert pages
+
+Insert enough pages so the issue ends on a multiple of 4.
+
+### Insert ads and images
+
+- Use ads in planned ad frames.
+- Use <kbd>Cmd+Shift+Click</kbd> to turn a master frame into an editable box.
+- Use <kbd>Cmd+D</kbd> to place the image.
+ 
+### Image fitting behavior
+
+The image masters are created with an Object Style that fits the image you place into the largest dimension.
+
+---
+
+<a id="bkmrk--11"></a>## Preserve the editable layout package
+
+Upload the editable InDesign source and all linked assets back to the Google Drive issue folder, along with the PDFs. After final proof approval, supply the editor with the complete source package for [long-term archiving in OneDrive](/books/shha-it-help-guide/page/grit-monthly-editor-procedure#bkmrk-archive-full-package). Preserve the folder structure and filenames; a PDF alone does not contain the editable layout source.
+
+## GRIT Layout FAQ
+
+### Do I need to use exact folder names?
+
+Yes. Keep the month folder with `Ads` and `Images` subfolders so links and placement are predictable.
+
+### Why does Cmd+Shift+Click matter?
+
+It unlocks master-page frames so you can edit a specific issue page without changing the master itself.
+
+### What if page count is not a multiple of 4?
+
+Insert pages until the total is divisible by 4. Print layout and booklet flow depend on this.
 
 ### Related Pages
 
-- [Overview](/books/shha-it-help-guide/page/overview)
-- [FAQ](/books/shha-it-help-guide/page/faq)
-- [Quick Links &amp; Directory](/books/shha-it-help-guide/page/quick-links-directory)
-
-# New Board Member Guide
-
-*Welcome to the Board. The good news: there is no secret handshake. The mildly annoying news: Microsoft may still ask you to sign in like there is one.*
-
-**First action:** confirm which email address the office has added to the Board group. You can use personal email with an accepted guest invitation, or request your own SHHA mailbox. Start with [the volunteer quick start](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/quick-start-for-new-volunteers), then open Board documents.
-
-## Short Version
-
-1. Use the [Board SharePoint site](https://shha.sharepoint.com/sites/BOARD/) for meeting packets, pre-reads, and Board working files.
-2. Read the meeting pre-reads before Board meetings.
-3. You can upload files to the Board SharePoint when you need to share material with the Board.
-4. When Trish asks for agenda items, email her anything you want added about a week before the meeting.
-5. If you cannot open something, contact **ITHelp@sandiahomeowners.org** and include the link that failed.
-
-## Board SharePoint: Where The Board Files Live
-
-The Board SharePoint site is the Board's file cabinet. It is where meeting pre-reads, packets, drafts, and reference files should live.
-
-**Direct link:** [https://shha.sharepoint.com/sites/BOARD/](https://shha.sharepoint.com/sites/BOARD/)
-
-If Microsoft drops you into a confusing page, do not take it personally. Use the direct link above. It is the front door.
-
-## Meeting Pre-Reads
-
-Before a Board meeting, check the Board SharePoint for the meeting materials. These are the pre-reads: the things everyone is expected to look at before the meeting so the meeting can be a meeting, not a dramatic public reading of PDFs.
-
-If a document seems missing, ask Trish or office staff. If the link opens for others but not for you, contact ITHelp.
-
-## Uploading Files For The Board
-
-Board members can upload files to the Board SharePoint.
-
-1. Open the [Board SharePoint site](https://shha.sharepoint.com/sites/BOARD/).
-2. Open the document library or the folder Trish or the Board is using for that meeting/topic.
-3. Click **Upload**, then choose your file.
-4. After uploading, send the Board or Trish the **Board site address, folder and exact file name**. **Do not use the file’s Share or Copy link button for external members.** Follow the [SharePoint screenshot guide](/link/7).
-
-When in doubt, use a clear file name with the topic and date. Future-you and future-neighbors will appreciate it.
-
-## Agenda Items
-
-Trish will usually prompt Board members for agenda items before a meeting. When she does, send her any agenda item you want considered about a week in advance.
-
-A helpful agenda request includes:
-
-- A short title.
-- Whether the item is for information, discussion, or a decision.
-- The Board site address, folder and exact file name for any background document.
-- Any timing concern, such as "needs a vote this month."
-
-## Board Email Basics
-
-- Use **board@sandiahomeowners.org** when the whole Board should receive a message.
-- Use your own account for ordinary email and Microsoft sign-in.
-- If you also hold an officer role, use that role inbox for official role business so the history stays with the office.
-
-## Quick Help
-
-- **Access denied?** Make sure you accepted the Microsoft invitation, then contact ITHelp if it still fails.
-- **Cannot find pre-reads?** Ask Trish or office staff where that meeting's packet is stored.
-- **Unsure where to upload?** Ask before creating a new folder. Tidier folders make calmer neighbors.
-
-## Related Pages
-
-- [Quick Links &amp; Directory](/books/shha-it-help-guide/page/quick-links-directory)
-- [Volunteer with SHHA Email](/books/shha-it-help-guide/page/volunteer-with-shha-email)
-- [FAQ](/books/shha-it-help-guide/page/faq)
-
-# Record a property ownership change — Office guide
-
-**For office staff recording a property ownership change.** Sign in to [website administration](https://sandiahomeowners.org/private) with your own approved account, then open **Association → Addresses → New Ownership**.
-
-**Use New Ownership only when ownership changes.** Add tenants and other residents manually when ownership is unchanged. The website route still contains `newoccupancy`, but the current button and form are named New Ownership.
-
-## 1. Choose the property and date
-
-1. Open New Ownership from the Addresses page. New Address is a different task.
-2. Select the correct existing address. Check the street number, street and unit.
-3. Enter the actual known **Occupancy Starts At** date. The form initially displays a date; do not assume it is the household's actual start date.
-4. Set **Is Member** to reflect the resident’s expressed membership intent, as handled by the office. Do not copy a previous household’s flag. For a queued membership request, use the [User Queue review and Approved/Denied decision](/link/44), including SHS coordination and the address update requested by the form. A direct checkbox edit does not show that this review occurred or confirm SHS billing.
-5. Enable **Has Secondary Mailing Address** only when a separate mailing address applies, then check its details.
-
-[![Blank New Ownership form showing the address, start date and resident fields](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-11/3onnT459264TTOH5-new-ownership-2026-11.png)](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-11/3onnT459264TTOH5-new-ownership-2026-11.png)
-
-*Current blank form. The displayed date and switches are examples, not a completed household record.*
-
-## 2. Enter the incoming residents
-
-1. Enter each person's first name, last name, email and phone when available. Use **Add Resident** for additional people.
-2. Select the correct role. Existing accounts are matched by **email address**, as stated on the current form. Check uncertain matches before saving to avoid linking the wrong person.
-3. Keep **Directory List Name** and **Directory List Phone** unchecked unless the resident has given permission for the corresponding field.
-
-### If usable resident information is not available
-
-Use the placeholder name **Resident Resident** and an address-based placeholder email such as `123address@fake.fake`. Use a distinct placeholder for the property so email matching does not connect unrelated households. This is not a working email address.
-
-**Follow up:** replace the placeholder name and email with the correct resident information when it arrives. Check the existing property/account association before creating another account. Do not treat a placeholder as a reachable contact, directory consent or evidence of membership.
-
-## 3. Review delivery and directory choices
-
-1. For the standard new-ownership setup, enable printed GRIT and select all three lists shown: GRIT e-Delivery, Frequent Updates and Essential Updates Only.
-2. Check name and phone listing consent separately for each person. Email subscription and printed delivery do not imply directory permission.
-3. Check any secondary mailing address and the household’s expressed membership intent.
-
-[![New Ownership resident roles, directory consent, mailing lists and Create Ownership button](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-11/vyr7yFSdbkrsUcs0-new-ownership-lower-2026-11.png)](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-11/vyr7yFSdbkrsUcs0-new-ownership-lower-2026-11.png)
-
-*Blank form showing all three mailing lists selected and directory name/phone unchecked. No ownership record was submitted for this capture.*
-
-## 4. Create and check the ownership record
-
-1. Review the address, unit, actual date, people, roles, email matches and preferences.
-2. When completing a real approved ownership change, choose **Create Ownership** and confirm the website accepted it.
-3. Check the resulting property and resident associations. Record follow-up for any Resident Resident placeholder.
-4. Tell residents they can use [the Member Area and request form](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/update-your-resident-information-and-preferences) to review their information.
-
-## Tenants and residents without an ownership change
-
-Do not use New Ownership. Follow [Add a resident or tenant manually](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/add-a-resident-or-tenant-manually). Add every tenant individually and associate each with the right property and role.
-
-## Check Welcome Visits
-
-The recorded occupancy start feeds [Welcome Visits](https://toolbox.sandiahomeowners.org/welcome-visits). Authorized staff or volunteers can refresh its website data and review the incoming household. When a household has no recorded occupancy, link/account dates may supply an estimate; those dates do not prove a move-in date. Do not use New Ownership for a tenant simply to produce a date.
-
-Need help? Contact <office@sandiahomeowners.org> for resident records and membership, or [IT Help](mailto:ithelp@sandiahomeowners.org) for technical access. Return to [the Staff guide](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/staff).
-
-# Tram pass kiosk: reservations, printing, and refunds
-
-## Who this is for
-
-This guide is for homeowners making a tram pass reservation at the office kiosk and office staff who may need to reprint passes or process a refund.
-
-## Start the kiosk
-
-Click the link in the kiosk's bookmark bar. It automatically signs in the kiosk's authorized user.
-
-The link is https://www.sandiahomeowners.org/tram-pass-reservations/USERHASH\_TOKEN
-
-The USERHASH\_TOKEN is set in the .env file. Please refer to the password document for its current value.
-
-## Make a tram pass reservation
-
-1. Enter your address and last name in the kiosk web form.
-2. Select the date you want to reserve and the number of tram pass tickets, up to eight.
-3. Select **Submit the pass reservations**.
-4. Follow the prompt to pay at the kiosk terminal.
-5. After payment is complete, the kiosk sends the tram passes to the office printer.
-
-## Reprint a tram pass reservation
-
-If a successful reservation did not print, or needs to be reprinted:
-
-1. Open **Reservations** in the website's administrative area.
-2. Select the reservation and press **Print**.
-
-## Refund a tram pass reservation
-
-1. Process the refund in the Square website interface. Refunds cannot be processed on the kiosk or in the website's administrative area.
-2. After issuing the refund, open the reservation in the website's administrative area. Remove the refunded number of tram passes. If all passes are being refunded, delete the reservation instead.
-
-Removing the refunded passes from the website makes them available for other homeowners to reserve.
-
-## If the kiosk says it is not connected to Square
-
-Only an authorized website administrator should reconnect the website to Square:
-
-1. Log in to the website's administrative area.
-2. Open **Settings**, then select **Square settings**.
-3. In the access token section, select **Authorize** or **Refresh**.
-4. If Square asks you to log in, sign in and select the blue **Allow** button to authorize the requested permissions.
-
-After reconnecting, return to the kiosk and try again.
-
-# Add a resident or tenant manually
-
-**For authorized office staff adding a resident or tenant without changing property ownership.** Start at [website administration](https://sandiahomeowners.org/private) → **Users → Users**. Search for the person's email first so you do not create a duplicate.
-
-Resident accounts are different from backend Administrators and from Microsoft 365 accounts. Use New Ownership only for a change of property ownership.
-
-## 1. Create the resident account
-
-1. If the person has an existing account, open it and check the details instead of creating another.
-2. For a new person, choose **+ New User**. Enter first name, last name, email and phone when available.
-3. Review **Send invitation by email**: the screen says it sends a welcome with login/password information. Use it only for the intended reachable address; a fake.fake placeholder cannot receive email.
-4. Complete the password fields through the approved office setup process. Select only the appropriate account groups; do not assume a Member group establishes billing.
-5. Choose **Create** and confirm the saved account opens. Do not stop at a filled form.
-
-[![Blank New User account form with email, invitation and password fields](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-11/yqViqV97UwtgXl1F-new-user-account-2026-11.png)](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-11/yqViqV97UwtgXl1F-new-user-account-2026-11.png)
-
-*Resident-account form. No real resident data is shown.*
-
-## 2. Associate the saved account with the property
-
-1. Open the saved user's **Address** tab and select **Add Addresses**.
-2. Search for the property. Check the street and unit as well as the number; several streets can have the same number.
-3. Select the correct address. In **Related Addresses Data**, choose the person's actual **User Role**: Owner, Tenant or Other. Use Tenant for tenants.
-4. Leave **List Name in Directory** and **List Phone in Directory** off unless the person has consented separately to each.
-5. Choose **Add**. Confirm the address appears in the saved user's list with the correct unit and role. Reload or reopen the saved account to verify the association.
-
-[![Address tab with Add Addresses and an empty association table](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-11/zfeUMxWhqfpjDdmk-new-user-address-2026-11.png)](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-11/zfeUMxWhqfpjDdmk-new-user-address-2026-11.png)
-
-*Use Add Addresses on the saved account, then verify the populated list. An account group and its address role are separate settings.*
-
-## 3. Add all tenants and check the result
-
-1. Repeat the account check and address association for **each** tenant or other resident.
-2. Preserve existing owners when ownership has not changed. Do not remove people merely because a tenant is added.
-3. Review the household in Welcome Visits if a welcome is needed; date estimates do not establish a move-in date.
-4. Give the resident [the preferences guide](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/update-your-resident-information-and-preferences) and ask them to verify their address and choices.
-
-Need help? Contact <office@sandiahomeowners.org> for resident records and membership, or [IT Help](mailto:ithelp@sandiahomeowners.org) for technical access. Return to [the Staff guide](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/staff).
-
-# Frequently Asked Questions
+- [GRIT Contributor Guide](/books/shha-it-help-guide/page/grit-contributor-guide)
+- [GRIT Internal Production Reference](/books/shha-it-help-guide/page/grit-internal-production-reference)
+- [Quick Reference](/books/shha-it-help-guide/page/quick-reference)
+
+# Help and quick reference
+
+For readers looking for a specific task or an answer. Use [Quick Reference](https://wiki.sandiahomeowners.org/link/11) to find a guide, or open the [FAQ](https://wiki.sandiahomeowners.org/link/19) for common email and access questions. Contact [IT Help](mailto:ithelp@sandiahomeowners.org) if you are stuck.
+
+# Quick Reference
+
+**Who this is for:** residents, volunteers and staff finding an everyday task. Start with [Quick Links &amp; Directory](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/quick-links-directory) for current committee sites, mailing lists and officer addresses.
+
+## Common tasks
+
+- [Choose personal email or request an SHHA mailbox](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/quick-start-for-new-volunteers).
+- [Accept a personal-email invitation](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/welcome-to-shha).
+- [Open your own SHHA mailbox or an approved role mailbox](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/volunteer-with-shha-email).
+- [Email the whole committee](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/committee-and-group-email-guide).
+- [Find, upload or edit committee documents](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/committee-sharepoint-guide).
+- [Find a public utility or an authorized Toolbox task](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/public-utilities-and-shha-toolbox).
+- [Update resident information or preferences](/link/43).
+- [Use the tram pass kiosk](/link/39).
+- [Request or track SHHA membership](/link/44).
+- [Create a survey or RSVP](/link/48).
+- [Find an office procedure](/books/shha-it-help-guide/chapter/office-operations).
+- [Start an IT handover](/link/35).
+- [Troubleshoot email or document access](/link/19).
+
+For an email-address request, contact [office staff](mailto:office@sandiahomeowners.org). For setup or access problems, contact [IT Help](mailto:ithelp@sandiahomeowners.org).
 
 # FAQ
 
@@ -2031,579 +2836,201 @@ For editorial questions or help submitting, email <griteditor@sandiahomeowners.o
 
 For a new SHHA form, start with [Google Forms](https://forms.google.com) and the [forms and results-sharing guide](https://wiki.sandiahomeowners.org/link/48). Google Forms is preferred because Microsoft’s external sharing choices can be awkward. The guide explains the respondent link, the separate read-only results spreadsheet, and the [Microsoft Forms](https://forms.microsoft.com) alternative. Ask [office staff](mailto:office@sandiahomeowners.org) to create or locate the SHHA-owned form.
 
-# Specialty Topics
+# IT administration
 
-# GRIT Contributor Guide
+For IT administrators and staff with approved administrative access. Start with [IT Infrastructure and Handover](https://wiki.sandiahomeowners.org/link/35) for systems and access. Then follow the relevant procedure for Microsoft 365, SharePoint or website administrators.
 
-*Send this page to neighbors, committee chairs, Board members, and volunteers who want to contribute to the GRIT.*
+# IT Infrastructure and Handover
 
-**Note:** This is practical writing and photo guidance, not the official publication policy. Read the [GRIT content rules and submission guide](/books/shha-it-help-guide/page/grit-content-rules-and-submission-guide) for the approved section rules and submission process. Approvals and final editorial decisions remain with the Communications &amp; Publications Committee and the current GRIT editor.
+**Who this is for:** the incoming IT professional and staff arranging continuity. Start by obtaining approved individual access through the office, then read the maintained repository guides. This public page explains the systems and responsibilities; credentials, recovery codes, private records and detailed security configuration belong in approved private documentation.
 
-## Welcome
+*Deployment and address checks: October 13, 2026. Read the current repository status and actual cloud settings before acting; names and migration status can change.*
 
-The GRIT is the community newsletter of Sandia Heights. It is not a newspaper, a social media feed, or an HOA enforcement bulletin.
+## Start with ownership and access
 
-It is a place for neighbors to share information, ideas, stories, photographs, events, accomplishments, local history, and community knowledge.
+1. Ask office staff to arrange approved access to the SHHA GitHub organization, Azure subscription, Microsoft 365/Entra administration and the relevant DNS/service-provider accounts. Use your own named accounts.
+2. The repositories are in the [Sandia Heights Homeowners Association GitHub organization](https://github.com/Sandia-Heights-Homeowners-Association). The office-accessible `sandiahomeowners@gmail.com` account is an organization owner; coordinate access and account recovery through the office.
+3. Confirm a primary and backup administrator, billing/renewal owners and recovery contacts for each service. GitHub access does not grant Azure, Microsoft or DNS access.
+4. Keep passwords, API tokens, database connection strings, MFA recovery codes and resident/editorial records out of this wiki and public Git history.
 
-The best articles help residents feel more connected to the place they live and the people who live here.
+## Service accounts and sign-in
 
-## Quick Submission Tips
+SHHA's designated Google account for service ownership is `sandiahomeowners@gmail.com` (also written `Sandiahomeowners@gmail.com`). Use **Continue with Google** and select that account for providers that support it and are linked to the existing SHHA account. This ownership and sign-in instruction was confirmed by SHHA on October 16, 2026; successful access to each provider still needs to be recorded in the private handover register. An email address on an account does not by itself prove that Google sign-in is linked.
 
-- Write for a neighbor holding the printed GRIT in their hands.
-- Make the local connection obvious: why does this matter in Sandia Heights?
-- Send original image files separately instead of embedding them in a Word document.
-- Include captions and names for people in photos when possible.
-- Use a clear title and include dates, locations, and contact information when relevant.
-- Expect light editing for clarity, length, style, and available space.
+For day-to-day administration, use approved individual membership where the provider supports it, while retaining SHHA ownership. Microsoft services and BookStack's Microsoft editing login retain their existing Microsoft identities. Do not create a replacement account, move resources or change authentication just to make a login match this list. If the expected account opens an empty dashboard or asks you to sign up, stop and ask [IT Help](mailto:ithelp@sandiahomeowners.org) or [office staff](mailto:office@sandiahomeowners.org) to identify the existing account.
 
-## Know Your Audience
+<table id="bkmrk-service-and-entry-po"><thead><tr><th>Service and entry point</th><th>What SHHA must retain</th><th>Sign-in and handover check</th></tr></thead><tbody><tr><td>[Google account](https://myaccount.google.com/), Gmail, Drive and Docs</td><td>Organizational service ownership and shared documents.</td><td>Use the designated `sandiahomeowners@gmail.com` account, subject to the GRIT production-workspace exception below. Keep recovery methods and codes in the approved private register.</td></tr><tr><td>GRIT production: Google Drive and Docs</td><td>The GRIT issue folders, editing templates and production files are in the workspace under `shhagrit@gmail.com`, as confirmed by SHHA on October 18, 2026.</td><td>This is an exception to the general designated Google account. This Gmail account is for Google Drive/file-sharing convenience only; do not email it. For editorial correspondence, use <griteditor@sandiahomeowners.org>. Confirm approved access to this existing workspace through the office/current editor. See the [GRIT content flow and editor procedure](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/grit-monthly-editor-procedure#bkmrk-the-route-from-submi). Keep account recovery information in the private register.</td></tr><tr><td>GRIT ads and source archive: Microsoft OneDrive</td><td>Office-supplied advertisements and the long-term archive of each issue's complete editable layout package, linked assets, text, approved PDF, and printer proof.</td><td>Sign in using `griteditor@sandiahomeowners.org`, as instructed by SHHA. Use this OneDrive access to collect current ads and archive the finished package in the matching year/month folder. Confirm access and the archive location through the Office. See the [archive checklist](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/grit-monthly-editor-procedure#bkmrk-archive-full-package). This Microsoft sign-in is separate from the Google Drive account above.</td></tr><tr><td>[Neon](https://console.neon.tech/)</td><td>GRIT PostgreSQL submissions, settings, captions and photo metadata.</td><td>Use Google sign-in with the designated account; verify the existing SHHA project and correct database branch. Preserve database backups separately from application source and photo files.</td></tr><tr><td>[Name.com via Vercel](https://vercel.com/)</td><td>Domain registrations and renewals held in SHHA's account.</td><td>Access Name.com through Vercel using SHHA's existing account. Confirm the actual domain list, renewal responsibility and delegated access privately; do not assume it holds every SHHA domain or hosts its DNS.</td></tr><tr><td>[Cloudflare](https://dash.cloudflare.com/)</td><td>GRIT Turnstile CAPTCHA and any other configured SHHA services.</td><td>Use the designated Google account when linked; confirm the existing account and Turnstile widget. Check allowed hostnames. Turnstile use does not establish that Cloudflare hosts SHHA DNS.</td></tr><tr><td>[Resend](https://resend.com/login)</td><td>GRIT submission confirmations and sender-domain configuration.</td><td>Use Google sign-in with the designated account; confirm the existing team and sending domain. Provider login and the application's sending API key are separate access paths.</td></tr><tr><td>[GitHub](https://github.com/Sandia-Heights-Homeowners-Association)</td><td>Source repositories, organization ownership, deployment workflows and the public wiki mirror.</td><td>The office-accessible designated account is recorded as an organization owner. Verify its actual sign-in method and retain named maintainer access and a backup owner.</td></tr><tr><td>[Azure](https://portal.azure.com/) and [Microsoft 365](https://admin.microsoft.com/)</td><td>Application hosting, wiki MySQL/files, GRIT Blob photos, mail, SharePoint and Entra identities.</td><td>Use authorized Microsoft identities and assigned roles. Google service ownership does not grant subscription or tenant access. Keep the existing Microsoft BookStack login and individual edit attribution.</td></tr><tr><td>[InMotion](https://www.inmotionhosting.com/)</td><td>The authoritative association-domain DNS documented in the dated DNS section, plus any website/hosting services in the actual account.</td><td>Confirm the current account, login method, website maintainer and DNS owner through the office. Record any exception to Google sign-in privately.</td></tr><tr><td>[Vercel](https://vercel.com/)</td><td>The access route to SHHA's Name.com account, plus the earlier GRIT public host and domain configuration while the Azure cutover remains pending.</td><td>Check the existing team's account and actual sign-in method. Retain access until public hosting, DNS, TLS and rollback requirements are verified. Include Name.com access in any Vercel retirement review.</td></tr><tr><td>[DigitalOcean](https://www.digitalocean.com/)</td><td>Any remaining legacy hosting, reminder workloads and recovery material awaiting retirement review.</td><td>Confirm ownership and sign-in through the private migration handover. Do not retire resources or restart legacy senders as part of documenting accounts.</td></tr><tr><td>Adobe, QuickBooks, Square and other office subscriptions</td><td>GRIT layout licensing and the office's accounting, sales and payment services.</td><td>Ask office staff for each existing owner, approved login and billing contact. Do not assume that every office subscription uses Google or the same shared identity. See [Systems Inventory](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/systems-inventory).</td></tr><tr><td>[DAKboard](https://dakboard.com/app)</td><td>Front office calendar display on a Raspberry Pi 3, with images from SHHA Flickr.</td><td>Use `sandiahomeowners@gmail.com`, confirmed by SHHA on November 1, 2026. See [Front Office Calendar (DAKboard)](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/front-office-calendar-dakboard) for the display and SD-card recovery guide.</td></tr></tbody></table>
 
-The GRIT is primarily a print publication. Approximately 1,800 printed copies are distributed each month.
+Cloudflare's [sign-in documentation](https://developers.cloudflare.com/fundamentals/user-profiles/login/) describes restrictions on linking Google to an existing account; verify the existing login before making changes. For SHHA's Name.com access, start in Vercel as instructed above. A provider's Google button is not proof that it reaches SHHA's existing resources.
 
-A digital version is also emailed and posted online, but only a few hundred readers typically access the issue electronically.
+### Private account handover register
 
-**Write for someone holding a printed copy in their hands.** If a link or QR code is useful, include it, but do not make the article depend on readers clicking around online.
+Maintain the full register in an office-approved private location accessible to the primary and backup administrator independently of this wiki server. For every service, record the account or organization, actual sign-in method and owner, named administrators, billing and renewal responsibility, domains/projects it controls, backup location, and the date access and restoration were last checked. Record a protected credential-vault reference and recovery custodian there; keep passwords, tokens, connection strings, payment details, recovery codes and personal recovery contacts out of this public wiki and Git repository.
 
-## What Makes Good GRIT Content?
+During handover, open each existing service with the incoming administrator, confirm the expected resources and permissions, and update the private register. Preserve domain renewal access, Google account recovery, Neon data, Azure photo bytes, wiki database/files/configuration and production assets separately. The public Markdown/HTML mirror preserves readable documentation; it cannot recover those accounts or replace full system backups.
 
-Ask yourself: **Why should a Sandia Heights resident care?**
+## Systems and sources of truth
 
-Good topics often include:
+<table id="bkmrk-systemresponsibility"><thead><tr><th>System</th><th>Responsibility and infrastructure</th><th>Maintained source</th></tr></thead><tbody><tr><td>Association website and resident database</td><td>The website's MariaDB database owns homeowner, property and resident-link records. Authorized website administrators make corrections there. The toolbox and public dashboard use dedicated SELECT-only access; neither is a replacement membership database.</td><td>Obtain the website maintainer's operating and recovery documentation through the office.</td></tr><tr><td>Microsoft 365</td><td>Owns mailboxes, calendars, committee groups and SharePoint files. Entra supplies Microsoft identity. The toolbox uses Microsoft Graph for calendar/group reads and approved mail delivery; it does not create a second calendar or change group membership.</td><td>Microsoft administration and the private toolbox connection/operations guide.</td></tr><tr><td>SHHA Toolbox</td><td>Node.js 24 LTS application on Azure App Service. Platform Microsoft authentication verifies identity; the app enforces separate tool grants. Operational configuration, successful-send history, queued work and authorized private review state persist outside deployed application files.</td><td>[SHHA-toolbox](https://github.com/Sandia-Heights-Homeowners-Association/SHHA-toolbox), private, deployment branch `main`.</td></tr><tr><td>Public statistics dashboard</td><td>Separate Node.js 24 LTS Azure App Service application at [dashboard.sandiahomeowners.org](https://dashboard.sandiahomeowners.org/). It reads aggregates through SELECT-only queries and generates reports in memory. It has no private staff tools, Graph mail or reminder worker.</td><td>[SHHA-dashboard](https://github.com/Sandia-Heights-Homeowners-Association/SHHA-dashboard), private, deployment branch `main`.</td></tr><tr><td>IT wiki</td><td>Upstream BookStack in an Azure App Service container, with Azure Database for MySQL and persistent Azure Files for configuration/uploads. Public reading and native BookStack Microsoft OIDC editing are separate. Preserve APP\_KEY, the database and uploaded files during upgrades or recovery.</td><td>[SHHA-wiki](https://github.com/Sandia-Heights-Homeowners-Association/SHHA-wiki), public. Local project folder: `SHHA-wiki`. Branch `main` checks tools and mirrors public content; it does not deploy the BookStack container.</td></tr><tr><td>GRIT submissions</td><td>The public site is [sandiaheightsgrit.app](https://sandiaheightsgrit.app/). Its domain still served the Vercel-hosted version at this check. The Azure migration version uses Next.js/React on Node.js 22 LTS, Neon PostgreSQL, private Azure Blob photo storage, Cloudflare Turnstile and Resend. Public-domain cutover to Azure remains separate from deploying that version.</td><td>[grit-newsletter](https://github.com/Sandia-Heights-Homeowners-Association/grit-newsletter), private. Use `azure` for the Azure deployment; `main` retains earlier source. Read its deployment guide before choosing a branch.</td></tr><tr><td>Neighborhood map</td><td>Master mapping work is done in QGIS and exported with qgis2web/OpenLayers. GitHub Pages serves the public web export. Its layers and attribute tables are public; the site does not query the homeowner database. Street tiles use OpenStreetMap; aerial imagery uses USGS. Browser filters do not make any published data private.</td><td>[SHHA-map](https://github.com/Sandia-Heights-Homeowners-Association/SHHA-map), public, publication branch `main`. Back up the master QGIS project and source GIS data separately.</td></tr></tbody></table>
 
-- Local wildlife
-- Gardening in Sandia Heights
-- Hiking and trails
-- Neighborhood history
-- Volunteer efforts
-- Community events
-- Local organizations
-- Wildfire preparedness
-- Astronomy and dark skies
-- Interesting neighbors
-- Practical homeowner knowledge
-- Kids' activities
-- Seasonal topics
+The toolbox, dashboard and Azure newsletter version currently share existing Azure compute, with separate applications, settings and deployments. The wiki uses its own plan, database and file storage. Confirm subscriptions, resources, network configuration and current costs in the protected repository/cloud inventory; a public URL or repository name is not a complete deployment specification.
 
-The strongest articles are relevant to both place, meaning Sandia Heights, and time, meaning what is happening now.
+## Current addresses and DNS
 
-## Avoid HOA Nag-Grams
+- [wiki.sandiahomeowners.org](https://wiki.sandiahomeowners.org/): Azure BookStack; anyone can read, approved Microsoft users can edit.
+- [dashboard.sandiahomeowners.org](https://dashboard.sandiahomeowners.org/): public aggregate dashboard on Azure.
+- [toolbox.sandiahomeowners.org](https://toolbox.sandiahomeowners.org/.auth/login/aad?post_login_redirect_uri=%2Ftools): protected staff toolbox with Microsoft login and per-tool grants.
+- [sandiaheightsgrit.app](https://sandiaheightsgrit.app/): public contribution site; confirm the migration status before changing its host.
+- [Neighborhood map on GitHub Pages](https://sandia-heights-homeowners-association.github.io/SHHA-map/): current map address; a map subdomain is deferred.
 
-Readers generally do not enjoy being scolded. Instead of "Residents should stop doing X," try "Here is why X matters."
+The standalone reminders web address is retired; its function is in **Toolbox → Email Reminders**. Older toolbox statistics/Board Report links redirect to the separate public dashboard.
 
-Teach. Explain. Entertain. Tell stories. Share useful information.
+InMotion provides the authoritative DNS zone for `sandiahomeowners.org` at this check; the GRIT domain uses Vercel nameservers. Registrar, DNS provider and application host are different responsibilities. Moving hosting does not require moving nameservers. Preserve mail and unrelated verification records when changing a web destination. Verify the final HTTPS binding/certificate and Microsoft callback, not just the DNS record.
 
-A reader who learns something interesting is more likely to change behavior than a reader who feels criticized.
+## Microsoft login and permission boundaries
 
-## Bring Your Personality
+The toolbox uses Azure App Service Authentication and its independent group/user grants. A Microsoft sign-in or committee membership does not automatically grant resident-data access. Invited guests can use their own personal email identity in the SHHA tenant without an SHHA email suffix.
 
-The GRIT does not need to sound like a government report. Humor, storytelling, local anecdotes, and personal experiences are welcome.
+BookStack uses its own native OIDC registration and page/role permissions. Do not apply toolbox authentication rules to the wiki: public reading must remain available while edits stay attributed to signed-in people. The GRIT editor uses its own protected editorial access rather than toolbox Microsoft grants.
 
-Articles can be informative while still being warm, neighborly, and enjoyable to read.
+Retain the existing shared Entra application used by the toolbox and Microsoft Graph when retiring legacy reminder code; an older application name is not evidence it can be deleted. Keep the master calendar/sender `admin@sandiahomeowners.org`. SHHA display and reminder timezone is `America/Denver`.
 
-## Photographs Matter
+## Development, deployment and documentation
 
-The printed GRIT is black and white. An image that looks beautiful in color may become muddy and difficult to understand when printed.
+1. Read the project's README, AGENTS.md, deployment and operations guides. Verify the actual deployment branch. Inspect Git status and recent commits; other IT work may share a checkout. Preserve unfinished drafts and do not publish them accidentally.
+2. For Node applications, use the project's declared Node LTS version and committed lockfile. Test with synthetic data. Toolbox/dashboard changes go through their checks and exact Azure deployment; newsletter changes use the Azure branch workflow. A healthy endpoint alone does not verify database, photo, CAPTCHA or email integrations.
+3. For the map, edit the master QGIS source, export outside the repository, use the approved importer, review public fields, then verify GitHub Pages deployment. The website export is not the master GIS backup.
+4. For wiki content, edit the live WYSIWYG page or deliberately send current HTML through BookStack's API. Pull before changing a page, preserve newer human edits and verify live readback. Do not round-trip converted Markdown over rich tables.
+5. The wiki's nightly/on-demand GitHub job exports anonymous public pages as Markdown, rendered HTML and metadata. It makes no BookStack writes and needs no administrator token. Restricted content is omitted from new exports, but previously public content remains in Git history. Maintain private content backups separately.
+6. BookStack software upgrades are separate from content sync. Review the pinned upstream container release, take compatible database/file/configuration backups and plan rollback before applying schema-changing upgrades. Azure deployment CI/CD for the wiki remains work to finish.
 
-### Good Photos
+## Operations and recovery
 
-Useful photos usually have:
+Azure's current toolbox settings enable email sending, reminder scheduling, group monitoring and group notifications. An authorized administrator should verify Operational status and recent delivery history before relying on a rule or changing automation. This settings check is not a test email or proof that every delivery path works.
 
-- Strong contrast
-- A clear subject
-- Simple composition
-- A large foreground object
-- Distinct separation between subject and background
+The retired reminders address does not establish whether every old hosting workload or scheduler has been shut down. Confirm final state import, successful-send history, the prior scheduler's shutdown and rollback arrangements in the private migration runbook before calling that operational cutover complete. Do not restore an old sending service alongside the current worker.
 
-### Photos That Are Hard To Print
+- Toolbox deployments must preserve persistent state, send deduplication history, reminder rules, group baselines, queued notices and access policy. Read its private backup rules: some authorized review/campaign files need separate handling rather than entering routine operational backups.
+- Wiki recovery needs MySQL data, configuration/APP\_KEY and uploaded-file storage. Markdown/HTML or a portable content ZIP is not a complete installation backup. Full recovery testing remains to be completed.
+- GRIT recovery must cover both Neon records and photo bytes. The current public site and Azure preview share live data; use a separate development database for routine testing. Read the repository's approved migration/integration procedures.
+- Keep an independent recovery copy, document responsible people and test restoration. Confirm master GIS backups, DNS/domain renewals and cloud certificate renewal.
 
-Photos often print poorly when they have:
+## First tasks for the incoming IT professional
 
-- Distant subjects
-- Heavy shadows
-- Low contrast
-- Busy backgrounds
-- Lots of similar colors that become the same shade of gray
+1. Confirm office-assisted access, ownership, backup administrators and service billing/renewal contacts.
+2. Recheck live URLs, private repository guides, deployment branches and cloud settings. Resolve discrepancies between older migration notes and current operation.
+3. Review page visibility and repository visibility together before adding sensitive material. The wiki and its public mirror are not a place for private infrastructure inventories or security-remediation details.
+4. Verify recovery coverage and remaining cutovers, including the GRIT public domain, wiki platform deployment workflow and legacy hosting retirement.
+5. Update this overview with verified completion dates; keep passwords, tenant/resource identifiers, permissions inventories and recovery instructions in the approved private runbooks.
 
-## Image Guidelines
+See [Public Utilities and SHHA Toolbox](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/public-utilities-and-shha-toolbox) for the reader-facing guide and [Systems Inventory](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/systems-inventory) for the wider software/service list.
 
-Whenever possible:
+For Google Forms surveys, polls and RSVPs owned through **sandiahomeowners@gmail.com**, follow [Create forms surveys and RSVPs](https://wiki.sandiahomeowners.org/link/48). Keep the form and linked response spreadsheet with SHHA; respondent, results-viewer and editor access are distinct.
 
-- Submit original image files.
-- Do not embed images inside Word documents.
-- Provide captions.
-- Identify people in photographs.
-- Submit multiple image options.
+# Systems Inventory
 
-The editor may crop, resize, or adjust images for publication.
+**Who this is for:** staff and IT administrators identifying the right service. Find the system below and follow its guide or named help contact.
 
-## Length
+<table id="bkmrk-systemwhat-it-doeswh"><thead><tr><th>System</th><th>What it does</th><th>Where to go next</th></tr></thead><tbody><tr><td>Microsoft 365</td><td>Email, calendars, committee groups, shared role mailboxes and SharePoint documents.</td><td>[Choose the right email pattern](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/m365-email-building-blocks); [open committee sites and email links](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/quick-links-directory).</td></tr><tr><td>Association website and membership database</td><td>The website MariaDB database owns homeowner, property and resident-link records. Authorized website staff make corrections there.</td><td>[Public website](https://sandiahomeowners.org). Ask office staff for the authorized website maintainer; private records and connection details stay in protected systems.</td></tr><tr><td>SHHA Toolbox</td><td>Microsoft-authenticated office tools, including Email Reminders. Access is approved separately for each tool.</td><td>[Toolbox guide](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/public-utilities-and-shha-toolbox); [meeting reminder instructions](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/shha-reminders).</td></tr><tr><td>Public statistics dashboard</td><td>Aggregate membership and communication statistics. It reads approved data and does not change the website database.</td><td>[Open the dashboard](https://dashboard.sandiahomeowners.org/); no sign-in needed.</td></tr><tr><td>Neighborhood map</td><td>Published neighborhood boundaries and map layers. It does not query the homeowner database.</td><td>[Open the map](https://sandia-heights-homeowners-association.github.io/SHHA-map/); no sign-in needed.</td></tr><tr><td>GRIT submissions and production</td><td>The portal receives contributions. Layout uses Adobe InDesign; the production guide describes final PDF access and handoffs.</td><td>[Submission instructions](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/grit-content-rules-and-submission-guide); [layout guide](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/grit-layout-monthly-guide); [production reference](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/grit-internal-production-reference).</td></tr><tr><td>IT wiki</td><td>BookStack is the live documentation source. The public GitHub mirror exports readable content; it is not a full recovery backup.</td><td>[Choose a reader route](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/overview). [IT handover](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/it-infrastructure-and-handover) covers hosting and maintenance.</td></tr><tr><td>QuickBooks</td><td>Financial accounting software. Account access and financial records are managed separately from this public guide.</td><td>Contact [office staff](mailto:office@sandiahomeowners.org) for the approved account owner and support route.</td></tr><tr><td>Square</td><td>Used for Sandia Tram ticket sales and advertising payments.</td><td>Contact [office staff](mailto:office@sandiahomeowners.org) for the approved account owner and support route.</td></tr></tbody></table>
 
-Shorter is usually better.
+## Administration and hosting
 
-- **Announcement:** 50-150 words
-- **Short article:** 200-500 words
-- **Feature article:** 500-1,000 words
+Microsoft 365 owns mail, calendars, groups and SharePoint. The toolbox uses those services rather than creating a second calendar or membership directory. The toolbox and dashboard run on Azure App Service; the wiki uses an Azure container with MySQL and persistent file storage; the map uses GitHub Pages. See [IT Infrastructure and Handover](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/it-infrastructure-and-handover) for repository ownership, deployment boundaries and the GRIT hosting transition.
 
-If an article is longer, the editor may shorten it for space.
+For approved individual access to the [SHHA GitHub organization](https://github.com/Sandia-Heights-Homeowners-Association) or service administration, contact [IT Help](mailto:ithelp@sandiahomeowners.org) or office staff. Detailed access inventories, credentials and recovery procedures belong in approved private documentation.
 
-## Final Thought
+For Neon, Name.com, Cloudflare, Resend, Google and the other hosting and production providers, start with the [service account directory and sign-in guidance](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/it-infrastructure-and-handover#bkmrk-service-accounts-and). Use SHHA's designated Google account where supported and linked; retain the documented Microsoft identities. Keep verified ownership, billing and recovery details in the approved private handover register.
 
-The best GRIT articles answer one question: **What would make a neighbor stop flipping pages and read this?**
+# Controls & Security
 
-If the article is local, timely, useful, interesting, or amusing, you are probably on the right track.
+**Who this is for:** staff, volunteers and IT administrators using SHHA accounts and documents. For an access problem or a suspicious sign-in prompt, contact [IT Help](mailto:ithelp@sandiahomeowners.org).
 
-# GRIT Internal Production Reference
+## Use the right account
 
-Internal reference for the Communications &amp; Publications Committee, GRIT editor, layout volunteers, and office staff. This page tracks the working rhythm and handoffs behind each issue.
+1. Use the same email address that received your SHHA invitation for guest access. Volunteers, officers and staff with an SHHA mailbox use their own SHHA account for licensed services.
+2. Open committee documents from the committee SharePoint site. Access comes from approved group membership; a public wiki link does not grant access.
+3. Open a shared role mailbox through your own licensed account. Do not sign in as the shared role address.
 
-**Editor contact:** <griteditor@sandiahomeowners.org>. Use this address for editorial correspondence. The `shhagrit@gmail.com` account is only a convenience for Google Drive and file sharing; **do not email that Gmail address**.
+## Keep private information in protected systems
 
-**Preparing an issue?** Follow the [GRIT Monthly Editor Procedure](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/grit-monthly-editor-procedure) for issue planning, direct Markdown download, the optional Google Docs template, files, and layout handoff. This page covers the production schedule, responsibilities, and approval sequence.
+This wiki and its GitHub content mirror are public. Do not add passwords, API tokens, recovery codes, resident records, private reports or detailed permissions inventories. A later page restriction does not remove material already saved in public Git history.
 
-## Purpose
+Use the correct committee or staff document library for working files. If you are unsure who should see a file, ask office staff before uploading or sharing it.
 
-The Communications &amp; Publications Committee produces the GRIT, the monthly community newsletter of the Sandia Heights Homeowners Association.
+## Request or remove access
 
-This page is an internal operating reference. It is not the public contributor guide and it is not a replacement for official publication policy.
+1. Ask office staff for committee membership changes and provide the person's email address, committee and effective date.
+2. Ask IT Help for shared-mailbox permissions or technical access problems.
+3. After a change, test the affected email or document access. Keep the role mailbox and group-owned documents for the next person; change access rather than deleting the records.
 
-## Audience And Format
+## If something looks suspicious
 
-- **Primary medium:** printed newsletter, approximately 1,800 copies distributed monthly.
-- **Secondary medium:** digital PDF distributed by email and posted online.
-- **Digital reach:** email distribution reaches approximately 3,000 subscribers, with typical open/click rates of 200-300 readers per issue.
+Do not enter a password or approve a sign-in request you did not initiate. Contact IT Help using the address on this page. Describe what happened and include the affected account and time; do not email passwords or one-time codes.
 
-Because most readers receive the printed edition, publication schedules and content selection should prioritize the print audience.
+## Backups and recovery
 
-## Monthly Schedule
+The public wiki export is a readable content copy. Restoring BookStack also requires its database, configuration and uploaded files. Other services have their own recovery procedures. IT maintainers should obtain the approved private operating guides and confirm restoration coverage; cloud hosting alone does not demonstrate a tested recovery process.
 
-### Before the submission deadline: Content collection
+## Where to go next
 
-Committee chairs, Board members, residents, and staff submit articles, announcements, photographs, classifieds, and other content.
+- [Personal-email invitation and access instructions](/books/shha-it-help-guide/page/volunteer-without-shha-email)
+- [Committee SharePoint Guide](/books/shha-it-help-guide/page/committee-sharepoint-guide)
+- [Staff and IT access responsibilities](/books/shha-it-help-guide/page/m365-email-groups-role-inboxes-responsibilities)
+- [IT Infrastructure and Handover](/books/shha-it-help-guide/page/it-infrastructure-and-handover)
 
-Submissions should be entered through [sandiaheightsgrit.app](https://sandiaheightsgrit.app).
+# M365 Email Building Blocks
 
-### 1st of the preceding month: Submission deadline
+SHHA uses four distinct patterns for email addresses in Microsoft 365. Before requesting any new address, understand which pattern fits your need. This page is the reference for anyone planning new committees, roles, or special-purpose addresses.
 
-Submit content by the **1st of the month preceding publication**. For example, submissions for the December issue are due November 1. Late submissions may be held for a future issue.
+Shared-mailbox licensing details: [Microsoft shared mailbox guidance](https://learn.microsoft.com/en-us/microsoft-365/admin/email/about-shared-mailboxes?view=o365-worldwide).
 
-### 20th-25th: Editorial Review
+**Any SHHA volunteer who wants their own SHHA email address may have one.** A personal address such as `first.last@sandiahomeowners.org` is available to volunteers as well as staff. Volunteers may also keep using personal email for committee messages and approved SharePoint guest access. Ask office staff for your preferred option; see [account setup and current license costs](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/sop-new-users-mailboxes-groups).
 
-The Editor:
+For an email-address request, contact [office staff](mailto:office@sandiahomeowners.org). For setup or access problems, contact [IT Help](mailto:ithelp@sandiahomeowners.org).
 
-- Reviews submissions
-- Performs copy editing
-- Requests revisions if needed
-- Selects photographs and artwork
-- Determines article placement
-- Resolves layout constraints
+## The Four Patterns at a Glance
 
-The Editor may shorten or edit submissions for clarity, space, style, and consistency.
+<table id="bkmrk-patternwhat-it-isexa"><thead><tr><th>Pattern</th><th>What it is</th><th>Example</th><th>When to use it</th></tr></thead><tbody><tr><td>**Personal mailbox**; `first.last@sandiahomeowners.org`</td><td>A licensed M365 account owned by one person. Has its own login, calendar, OneDrive, etc.</td><td>`anna.smith@sandiahomeowners.org`</td><td>Any volunteer who requests an SHHA email address, plus staff needing an account. Requires a paid license; an email account does not grant administrator rights.</td></tr><tr><td>**Shared mailbox**; `role@sandiahomeowners.org`</td><td>A mailbox tied to a *position*, not a person. Multiple licensed users can open it from their own account. Retains full email history across holders.</td><td>`president@sandiahomeowners.org`; `cscchair@sandiahomeowners.org`</td><td>Only one of SHHA's six officer roles: President, Vice President, Secretary, Treasurer, ACC Chair, or CSC Chair. Each officer receives Full Access and Send As through the officer's own licensed account.</td></tr><tr><td>**Mailing list (Microsoft Group)**; `committee@sandiahomeowners.org`</td><td>A Microsoft 365 group with a committee email address and connected collaboration resources. Configured inbox delivery sends copies to members, including invited guests. It is different from an Exchange distribution list.</td><td>`csc@sandiahomeowners.org`; `shha-all@sandiahomeowners.org`</td><td>Any group of people who need to receive the same email. Most committees have one. **No license cost** for external members.</td></tr><tr><td>**Alias**; *(additional address on an existing mailbox or group)*</td><td>An extra email address that delivers to an existing mailbox or group. Not a separate mailbox — just an alternative address for the same destination.</td><td>`wildfire@sandiahomeowners.org` → delivers to the ESC group or a specific shared mailbox</td><td>One-off or special-purpose addresses (task forces, events, topical inboxes) where you do **not** need a separate mailbox with its own history. Use when you want a memorable address that maps to something that already exists.</td></tr></tbody></table>
 
-### 25th-29th: Layout And Proofing
+## Which Pattern Do I Need?
 
-The Editor and layout volunteers:
+Walk through these questions when planning a new email address:
 
-- Assemble the issue in Adobe InDesign
-- Verify links, captions, dates, and contact information
-- Prepare advertisements and classifieds
-- Generate proof PDFs
+1. **Does a volunteer or staff member want their own SHHA email mailbox?**
+    - Yes → **Personal mailbox** (requires a license; talk to IT admin)
+    - No → continue
+2. **Is this one of the six designated officer role inboxes that must survive personnel changes?**
+    - Yes → **Shared mailbox**
+    - No → continue
+3. **Does the address need to deliver to a group of people?**
+    - Yes → **Mailing list (Microsoft Group)**
+    - No → continue
+4. **Do you just need a convenient address that routes to an existing mailbox or group?**
+    - Yes → **Alias** on the appropriate existing mailbox or group
+    - No → talk to IT admin to figure out the right approach
 
-Committee members review the PDF draft and provide comments. In the current Google Drive monthly issue folder under **shhagrit@gmail.com**, create a **Draft review** folder, put the draft PDF there, then right-click the folder and choose **Share → General access → Anyone with the link → Commenter**. Send reviewers the folder link with a comment deadline.
+## Combining Patterns
 
-After the comment period, the editor sends required changes to the layout assistant through Upwork. The layout assistant reads the layout package from Google Drive and uploads the revised layout and PDF back there. Check that the edits have been implemented. The layout assistant creates a **new final PDF with the edits incorporated**; retain the original draft PDF and its comments as a separate file. Follow the [draft review and final-PDF sharing steps](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/grit-monthly-editor-procedure#bkmrk-8.-review-the-pdf-an).
+For a committee or task force, the normal setup is:
 
-### Final Board / Secretary Review And Printer Access
+<table id="bkmrk-whatpatternexample-f"><thead><tr><th>What</th><th>Pattern</th><th>Typical result</th></tr></thead><tbody><tr><td>Committee mailing list</td><td>Microsoft Group</td><td>One address that reaches all current members, including external volunteers</td></tr><tr><td>Committee documents</td><td>SharePoint site</td><td>One group-owned Documents library for the committee record</td></tr><tr><td>Friendly alias (optional)</td><td>Alias on the group</td><td>An additional memorable address that routes to the group</td></tr><tr><td>Officer role inbox (only when applicable)</td><td>Shared mailbox</td><td>One of the six officer addresses; never a general chair or task-force mailbox</td></tr></tbody></table>
 
-After comments and edits are complete, place the **new final PDF** in a separate **Final** folder in the monthly Google Drive issue folder, outside the draft-review folder. Share the **PDF itself** as **Anyone with the link → Viewer**. Send the new PDF's view-only link to the **Board for an early preview**, the **printer**, the **Secretary**, and **the Office**, identifying the current issue/version.
+You generally do **not** need to create personal mailboxes for volunteers. External volunteers receive group email at their personal addresses (Gmail, Yahoo, etc.) and use SharePoint in a browser.
 
-This gives the printer direct access to the final PDF in Google Drive and avoids passing large PDF files around as email attachments. It also lets the printer prepare the proof in parallel while content review is finishing.
+## Archive Rule
 
-The Google Drive link should be treated as the authoritative file for the issue. Avoid sending large PDF attachments unless there is a specific reason.
+Every mailing list (Microsoft Group) **must** include `admin@sandiahomeowners.org` as a member. This is the archive account that preserves all committee email for continuity and records. It is not monitored for support.
 
-### Proof Approval
+## Cost Summary
 
-The Office reviews and approves the printer proof after the Secretary has approved the issue content.
+<table id="bkmrk-patternlicense-cost-"><thead><tr><th>Pattern</th><th>License cost</th></tr></thead><tbody><tr><td>Personal mailbox</td><td>Requires a paid M365 license</td></tr><tr><td>Shared mailbox</td><td>Usually no separate mailbox license up to 50 GB. Delegates need licensed Exchange Online mailboxes; archiving, hold and advanced features can require additional licenses.</td></tr><tr><td>Mailing list (Group)</td><td>Free</td></tr><tr><td>Alias</td><td>Free (added to an existing mailbox or group)</td></tr></tbody></table>
 
-Normal path:
+## Where to Go Next
 
-1. Editor sends the view-only final-PDF link to the Board for an early preview, the printer, the Secretary, and the Office.
-2. Printer uses the Google Drive PDF to prepare the proof in parallel.
-3. Secretary approves the content.
-4. The Office reviews the printer proof.
-5. The Office approves the proof if it matches the approved content.
-
-If the Secretary requests changes, which should be infrequent:
-
-1. The Office does not approve the proof.
-2. The editor makes the requested content change.
-3. A new revised final PDF is uploaded to Google Drive and its current view-only link is sent to the Board, printer, Secretary, and the Office.
-4. The printer prepares a revised proof.
-5. The Office reviews and approves only after the corrected content is approved.
-
-### Printer Handoff
-
-The printer should have access to the final Google Drive PDF link as early as practical once the issue goes to Board / Secretary review.
-
-Office staff and the editor should confirm:
-
-- The printer can access the Google Drive file.
-- The printer knows which PDF is the final/current version.
-- The proof is based on the Secretary-approved content.
-- The expected print completion and delivery timing are clear.
-
-### Distribution
-
-Office staff:
-
-- Coordinate printed newsletter distribution.
-- Send email distribution.
-- Post the digital version online.
-
-### Long-term source archive
-
-After approval, the editor obtains the complete editable source package from the layout assistant and preserves it in the Office's **OneDrive monthly issue folder**. Sign in with **griteditor@sandiahomeowners.org**, the same account used to collect the ads. Keep the InDesign source and linked assets, final edited text, approved PDF, and approved printer proof together for long-term archiving. See the [full archive checklist](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/grit-monthly-editor-procedure#bkmrk-archive-full-package).
-
-## Working Roles
-
-- **Communications &amp; Publications Committee:** owns the GRIT as a committee function and supports editorial direction.
-- **Editor:** reviews submissions, edits copy, selects content, resolves fit/placement, sends the final issue for review, and gives the printer direct Google Drive access.
-- **Secretary:** approves the content before the proof is approved.
-- **Printer:** uses the Google Drive PDF to prepare the proof in parallel with final content review.
-- **Office:** reviews and approves the printer proof after Secretary approval, coordinates print/distribution handoff, and holds approval if content changes are requested.
-- **Layout volunteers:** assemble the issue in InDesign and prepare proof PDFs as needed.
-
-## Internal Checkpoints
-
-- Are events still timely by the time the printed GRIT reaches residents?
-- Are dates, locations, names, contact details, and URLs checked?
-- Are photos likely to work in black-and-white print?
-- Are ads and classifieds in the correct issue folder?
-- Is the final Google Drive PDF link clearly identified as the authoritative version?
-- Has the printer been copied or otherwise given direct access to the Google Drive PDF?
-- Has the Secretary approved the content?
-- Is the Office approving the proof only after content approval?
-- If changes are requested, has proof approval been held until the revised content is ready?
-
-## Goal
-
-The purpose of the schedule is to ensure that:
-
-- Events are announced before they occur.
-- Information remains timely and useful.
-- Print readers receive current content.
-- Workload is distributed among volunteers and staff.
-- Publication is not dependent on any one individual.
-- The printer can work from the current Google Drive file instead of oversized email attachments.
-
-# GRIT Layout Monthly Guide
-
-*Use this page each month when preparing the GRIT issue layout.*
-
-**Start with the editorial package.** The [GRIT Monthly Editor Procedure](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/grit-monthly-editor-procedure) explains how to prepare the text, ads, and images for layout. Use the steps below when you are doing the InDesign layout yourself.
-
----
-
-<a id="bkmrk--1"></a>## Monthly Steps
-
-- Copy the template into the month folder.
-- Rename the file for the current month.
- 
----
-
-<a id="bkmrk--3"></a>## Monthly Settings
-
-### Change monthly accent color
-
-- In InDesign: **Window → Color → Swatches**
-- Select **Issue Accent Color**.
-- Enter RGB value, or use the eyedropper tool.
- 
----
-
-<a id="bkmrk--5"></a>## Folder Structure
-
-Your local folder structure should look like this:
-
- ```
-month_name
-  - Ads
-  - Images
-```
-
----
-
-<a id="bkmrk--7"></a>## Download Assets
-
-### Ads
-
-Download the prepared ads from the current issue's **Ads folder in Google Drive**. The editor collects the Office's OneDrive ads and copies them into this layout package.
-
-### Images
-
-Download the matching **Images folder from the Google Drive issue package**. The editor gathers the actual files from the submissions app and email; filenames must match the text references.
-
----
-
-<a id="bkmrk--9"></a>## Skeleton and Layout Setup
-
-### Ensure all guides are visible
-
-- **View → Grids &amp; Guides → Show Guides**
-- **View → Screen Mode → Normal**
- 
-### Insert pages
-
-Insert enough pages so the issue ends on a multiple of 4.
-
-### Insert ads and images
-
-- Use ads in planned ad frames.
-- Use <kbd>Cmd+Shift+Click</kbd> to turn a master frame into an editable box.
-- Use <kbd>Cmd+D</kbd> to place the image.
- 
-### Image fitting behavior
-
-The image masters are created with an Object Style that fits the image you place into the largest dimension.
-
----
-
-<a id="bkmrk--11"></a>## Preserve the editable layout package
-
-Upload the editable InDesign source and all linked assets back to the Google Drive issue folder, along with the PDFs. After final proof approval, supply the editor with the complete source package for [long-term archiving in OneDrive](/books/shha-it-help-guide/page/grit-monthly-editor-procedure#bkmrk-archive-full-package). Preserve the folder structure and filenames; a PDF alone does not contain the editable layout source.
-
-## GRIT Layout FAQ
-
-### Do I need to use exact folder names?
-
-Yes. Keep the month folder with `Ads` and `Images` subfolders so links and placement are predictable.
-
-### Why does Cmd+Shift+Click matter?
-
-It unlocks master-page frames so you can edit a specific issue page without changing the master itself.
-
-### What if page count is not a multiple of 4?
-
-Insert pages until the total is divisible by 4. Print layout and booklet flow depend on this.
-
-### Related Pages
-
-- [GRIT Contributor Guide](/books/shha-it-help-guide/page/grit-contributor-guide)
-- [GRIT Internal Production Reference](/books/shha-it-help-guide/page/grit-internal-production-reference)
-- [Quick Reference](/books/shha-it-help-guide/page/quick-reference)
-
-# GRIT content rules and submission guide
-
-**For residents, neighbors, Board and committee members, office staff, and anyone contributing to the GRIT.** Start by choosing the section that fits your contribution, then submit it through the [GRIT Submission Portal](https://sandiaheightsgrit.app/).
-
-<p class="callout info">**Approved rules, in a reader-friendly format.** This page presents the GRIT Content Rules &amp; Submission Guide approved by the Communications &amp; Publications Committee on June 22, 2026. The [original approved PDF](https://www.sandiahomeowners.org/storage/app/media/committees/Communications%20and%20Publications/Communications%20and%20Publications%20Current/grit-content-rules-submission-guide.pdf?download=1) is available for reference.</p>
-
-## Start here
-
-1. **Choose your section.** Use the guide below to decide whether your submission is a community contribution, classified, local event, or advertisement.
-2. **Prepare your content.** Check the rules for that section. For photos and graphics, check that details remain clear in black and white.
-3. **Submit through the portal.** Open the [GRIT Submission Portal](https://sandiaheightsgrit.app/) and select the category that best matches your content. If you are unsure, choose the closest match; editors can reassign it.
-
-**Need help or unable to use the portal?** Email your submission or questions to the GRIT editor at <griteditor@sandiahomeowners.org>.
-
-<p class="callout info">**Plan for the next issue.** The GRIT submission deadline is the **1st of the month preceding publication**. For example, submissions for the December issue are due November 1. Submit through the [GRIT Submission Portal](https://sandiaheightsgrit.app/). Publication in a particular issue is not guaranteed.</p>
-
-## Keep it informative, constructive, and neighborly
-
-The GRIT welcomes content that educates, celebrates community involvement, shares useful information, and helps residents connect with one another.
-
-Articles work best when they explain an issue, provide context, share an experience, or offer a solution. Content focused mainly on criticism, complaints, or repeated reminders is less likely to be effective. Editors may edit it for tone and clarity, or it may fail editorial review.
-
-## Choose your section
-
-<table id="bkmrk-sectionuse-it-forkey" style="width: 100%; border-collapse: collapse;"><thead><tr><th scope="col" style="width: 25%;">Section</th><th scope="col" style="width: 40%;">Use it for</th><th scope="col" style="width: 35%;">Key point</th></tr></thead><tbody><tr><td>[**Community Contributions**](#bkmrk-community-contributions)</td><td>Stories, opinions, experiences, and useful community information.</td><td>Write in a personal capacity, rather than on behalf of SHHA or a committee.</td></tr><tr><td>[**Classifieds**](#bkmrk-classifieds)</td><td>Brief personal or small-business announcements.</td><td>Maximum 300 characters; plain text only.</td></tr><tr><td>[**Local Events**](#bkmrk-local-events)</td><td>Community activities and public-interest events.</td><td>Include date, time, and location when applicable. No commercial promotion.</td></tr><tr><td>[**Advertising**](#bkmrk-advertising)</td><td>Promotional or marketing content.</td><td>Contact the SHHA office about paid advertising.</td></tr></tbody></table>
-
-## Community Contributions
-
-This is the main section for resident-submitted content. Most submissions received through the portal are considered for this section unless another section is more appropriate.
-
-Residents, Board members, committee members, office staff, and other community contributors may submit here when writing **in a personal capacity**, rather than on behalf of SHHA or an SHHA committee.
-
-Examples include:
-
-- Opinions and commentary.
-- Educational content and personal experiences relevant to the community.
-- Local history, nature, and wildlife observations.
-- Neighbor appreciation and community announcements.
-- Other topics likely to interest Sandia Heights residents.
-
-<p class="callout info">**Whose views are these?** Community Contributions reflect the author's views. They do not necessarily represent SHHA, its Board of Directors, committees, employees, or volunteers.</p>
-
-## Classifieds
-
-Classifieds give residents and local businesses a simple, equitable way to share brief announcements. Examples include services offered, items for sale, lost and found, requests for assistance, lessons or tutoring, pet sitting, babysitting, handyman services, and similar personal or small-business notices.
-
-<table id="bkmrk-requirementwhat-to-d" style="width: 100%; border-collapse: collapse;"><thead><tr><th scope="col" style="width: 24%;">Requirement</th><th scope="col" style="width: 76%;">What to do</th></tr></thead><tbody><tr><td>**Length**</td><td>Keep your listing to a maximum of **300 characters**.</td></tr><tr><td>**Format**</td><td>Use plain text only: no images, logos, flyers, or special formatting.</td></tr><tr><td>**Contact details**</td><td>You may include contact information and website links. Editors may shorten long web addresses or turn them into QR codes (scannable squares that open a link).</td></tr><tr><td>**Eligibility**</td><td>Open to residents and businesses with a physical presence in the Sandia Heights area.</td></tr><tr><td>**Repeat listings**</td><td>Resubmit each month if you want continued publication. Business-related listings are limited to **one publication per calendar quarter** to encourage variety and reduce repetitive content.</td></tr><tr><td>**Publication**</td><td>Subject to available space and editorial discretion.</td></tr></tbody></table>
-
-<p class="callout warning">**A submission is not a standing order.** Classifieds must be resubmitted for each month in which publication is desired. For business-related listings, the once-per-calendar-quarter limit still applies.</p>
-
-## Local Events
-
-Use this section for upcoming community activities and public-interest events, such as gatherings, educational programs, workshops, performances, fundraisers, meetups, and similar public events.
-
-- **Who can submit:** residents and organizations with a physical presence in the Sandia Heights area, or events taking place within Sandia Heights that interest the Sandia Heights community.
-- **Include the essentials:** date, time, and location when applicable.
-- **Submit again for another month:** listings must be resubmitted each month if continued publication is desired.
-
-<p class="callout warning">**Recurring events are not automatically republished.** Commercial advertising, promotional content, and business marketing disguised as event listings are not permitted in Local Events.</p>
-
-## Advertising
-
-Any submission that includes images, logos, extended promotional text, or marketing-style content may be treated as paid advertising.
-
-For advertising inquiries, contact the SHHA office at <office@sandiahomeowners.org>.
-
-## Choose photos and graphics that work in print
-
-Photos and graphics are encouraged and can bring a story to life. The GRIT appears in color online and is mailed in black and white to more than 1,800 Sandia Heights households each month.
-
-1. **Choose high-resolution images.** Use images with enough detail to look clear when printed.
-2. **Check important details in black and white.** Make sure readers can still see the subject, labels, and other information.
-3. **Use enough contrast.** Text and important details should stand out from the background.
-4. **Do not rely on color alone.** A label or highlight that works in color may disappear when printed.
-
-![The same plant graphic in color on the left and black and white on the right. The yellow taproot label and outline become difficult to see in the black-and-white version.](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-10/embedded-image-gjtfc1k4.jpeg)
-
-*Example from the approved guide: the yellow callout works in color but is hard to see in black and white. A different color choice for the callout box and text can make the printed version readable.*
-
-For more practical writing and photo advice, see the [GRIT Contributor Guide](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/grit-contributor-guide).
-
-## Send your submission
-
-1. **Open the [GRIT Submission Portal](https://sandiaheightsgrit.app/).** This is the preferred submission route. It helps editors track content, communicate with contributors, manage revisions, and route submissions to the right section.
-2. **Select the best-fitting category and submit your content.** If you are unsure, choose the closest category; editors may move your submission to a more appropriate section.
-3. **If you cannot use the portal, email the editor.** Send your submission to <griteditor@sandiahomeowners.org>.
-
-## What happens after you submit?
-
-- **Editorial review:** editors may edit for clarity, length, style, formatting, and available space. Their goal is to preserve your voice and intent.
-- **Substantive changes:** if significant changes are proposed, editors will make a good-faith effort to provide the revised version for your review and approval.
-- **Minor changes:** grammar, style, formatting, and changes for space constraints may be made without additional review.
-- **Issue placement:** publication in a particular issue cannot be guaranteed. Depending on space, timing, and editorial needs, content may appear in a future issue, be abbreviated, or occasionally be declined.
-
-For complete details about publication, editing, and contributor rights, read the [GRIT Submission Terms &amp; Conditions (PDF)](https://www.sandiahomeowners.org/storage/app/media/committees/Communications%20and%20Publications/Communications%20and%20Publications%20Current/grit-submission-terms-conditions.pdf).
-
-## Ready to contribute?
-
-**[Submit through the GRIT portal](https://sandiaheightsgrit.app/)**, or ask the [GRIT editor](mailto:griteditor@sandiahomeowners.org) for help. For policy questions, contact the [Communications &amp; Publications Committee](https://www.sandiahomeowners.org/association/committees/communications-publications-committee).
-
-# GRIT Monthly Editor Procedure
-
-**For the GRIT editor and anyone covering the role.** Start by selecting the correct issue in the [submissions app](https://sandiaheightsgrit.app/), then follow the steps below through layout, approval, and archiving.
-
-**Editor contact:** <griteditor@sandiahomeowners.org>. This address also signs in to the office's **OneDrive** for collecting ads and archiving the finished layout package. The Google account `shhagrit@gmail.com` is for Google Drive/file-sharing convenience only; **do not email that Gmail address**.
-
-## The route from content to archive
-
-<p class="callout info">**Google Drive is the working issue folder; OneDrive is the long-term archive.** Ads, text, and images come together in Google Drive. The layout assistant reads that package and uploads the layout and PDF there. After approval, preserve the complete source package in OneDrive.</p>
-
-[![Complete GRIT workflow: collect ads from OneDrive, text from the submissions app, and images from the app and email in the Google Drive issue folder under shhagrit@gmail.com, which is for file sharing only. Contact the editor at griteditor@sandiahomeowners.org. The layout assistant reads the package from Google Drive, communicates through Upwork, and returns the layout and draft PDF there. Reviewers comment on the draft. The assistant incorporates edits and creates a new final PDF, shared as Viewer with the Board, printer, Secretary, and Office. The Secretary approves content, the printer prepares a proof, and the Office approves the final proof. Finally, sign in to OneDrive with griteditor@sandiahomeowners.org and archive the full editable layout package, assets, text, approved PDF, and proof for the long term.](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-10/embedded-image-vgnsaadr.png)](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-10/embedded-image-vgnsaadr.png)
-
-[Open the flowchart at full size](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-10/embedded-image-vgnsaadr.png).
-
-## 1. Open the workspaces and issue folder
-
-1. Confirm access to the submissions app's editor area, **Google Drive under shhagrit@gmail.com**, the office's **OneDrive using griteditor@sandiahomeowners.org**, and the existing layout contract in **Upwork → Messages**. Ask the Office to arrange missing access.
-2. In Google Drive, open **My Drive → Monthly Issues → \[year\] → \[issue folder\]**. Create the issue folder if needed, including **Ads** and **Images** subfolders. Clearly name combined issues.
-3. Keep this issue's text, assets, layout files, and PDF versions together. Google Drive and OneDrive are separate services; copying between them is a manual step.
-
-For sign-in help, use [Quick Links &amp; Directory](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/quick-links-directory). Keep passwords and account-recovery details out of issue documents.
-
-## 2. Plan the issue
-
-1. In the app's **Issue Planning** area, check the selected month, especially when finishing an earlier or combined issue.
-2. Review new submissions and the backlog. Use **Plan** to select items, then **Content Flow** to arrange the reading order.
-3. Check dates, titles, bylines, relevance, and space. Follow up on expected material and resolve placeholders before layout. A contributor's private contact details are not automatically a published byline.
-4. Agree the word/page budget and turnaround with the layout assistant. The final printed booklet must have a page count divisible by four. Follow the [approved content and editing rules](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/grit-content-rules-and-submission-guide) when shortening or revising contributions.
-
-The GRIT submission deadline is the **1st of the month preceding publication**. For example, submissions for the December issue are due November 1. Confirm layout and proofing dates with the Office and layout assistant; see the [production schedule and responsibilities](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/grit-internal-production-reference).
-
-## 3. Collect ads and images
-
-1. Sign in to the office's **OneDrive with griteditor@sandiahomeowners.org**. Office staff supply current ads by the issue deadline. Use **GRIT Editor Workspace → Monthly Issues → \[year\] → \[issue\] → Ads**, or the workspace the Office provides.
-2. Download the current ads, extract the ZIP if necessary, and upload the actual files to the Google Drive issue's **Ads** folder.
-3. Collect photographs and graphics from the **submissions app and email**, then upload them to **Images**. Copy carried-over or reusable artwork into this issue without disturbing earlier archives or master files.
-
-<p class="callout info">**Text references do not contain image files.** Supply the actual images, with filenames and captions that match the text. Check that important details remain readable in black and white.</p>
-
-## 4. Download the issue's Markdown
-
-**Markdown** is plain text with formatting markers, such as `#` before a heading. A `.md` file gives the layout assistant the issue text and image-filename notes.
-
-1. In the submissions app, open **Newsletter Preview** and confirm the issue month and reading order.
-2. Choose **Download Markdown** to download all the planned issue's Markdown in one file. It normally appears in your computer's **Downloads** folder.
-
-<p class="callout info">**The Google Docs/Markdown-sidebar workflow is optional.** You can use the app's direct download without going through Google Docs.</p>
-
-### Optional: edit in the Google Docs template
-
-1. If you prefer editing in Google Docs, copy **Master Template Content Editing** into the issue folder. Paste the issue's Markdown into **GRIT → Open Markdown Sidebar** and choose **Insert at cursor**. Work in the copy.
-2. Keep titles as **Heading 1**, bylines as **Heading 2**, and body text as ordinary paragraphs. Ask the template maintainer about unfamiliar authorization prompts.
-3. Export the edited document to Markdown using the approved template method. Compare the result with the document: the sidebar's download may contain its earlier input rather than later document edits. Resolve any mismatch before layout.
-
-## 5. Review the text and image notes
-
-1. Read the issue from start to finish. Correct spelling, dates, links, titles, and bylines; remove placeholders and replace any “Untitled submission” headings.
-2. Identify each intended image by its exact filename, caption, and any placement note; for example, `[PHOTO: fence-illustration.png]`. Confirm the file is in **Images**. Update the text reference if you rename a file.
-3. Follow the contributor-review requirements for substantive edits. Recheck any illustration for accuracy and print readability.
-
-## 6. Upload the checked text to Google Drive
-
-1. Open the final `.md` file in a plain-text editor. Check the article order, recent corrections, titles, bylines, and image filenames.
-2. In the Google Drive issue folder, choose **New → File upload**. Give the text file a clear issue/version name and identify the current version.
-
-## 7. Hand the package to the layout assistant
-
-The package is ready when the checked text, current ads, and all referenced images are present and open correctly.
-
-1. Use the existing **Upwork → Messages** conversation. Send the Google Drive issue-folder link, exact text filename/version, placement notes, outstanding items, and the agreed first-PDF deadline.
-2. Confirm the layout assistant can open the folder. The assistant reads the package from **Google Drive** and uploads the editable layout files and draft PDF back there.
-3. Coordinate later corrections through the same conversation, identifying exactly what changed.
-
-## 8. Review the PDF and complete approval
-
-### Share the draft for comments
-
-1. Check the returned PDF against the text and assets: article completeness, bylines, dates, links, captions, images, ads, and black-and-white readability.
-2. Create **Draft review** inside the monthly Google Drive folder and put the draft PDF there. Keep working documents and source assets in the other issue folders.
-3. **Right-click Draft review → Share → General access → Anyone with the link → Commenter.** Choose **Copy link**, then **Done**. Send reviewers the folder link, current PDF filename, and a comment deadline with date, time, and time zone.
-4. Review the comments and send agreed corrections to the layout assistant through Upwork. Check that the revised layout incorporates them.
-
-### Share the new final PDF as view only
-
-<p class="callout info">**The final version is a new PDF with the edits incorporated.** Keep the original commented draft as a separate file.</p>
-
-1. Have the layout assistant upload the **new final PDF** to a **Final** folder alongside **Draft review**.
-2. **Right-click the new PDF itself → Share → General access → Anyone with the link → Viewer.** Choose **Copy link**, then **Done**. Check that the link opens in a private browser window.
-3. Send that PDF link to the **Board for an early preview**, the **printer**, the **Secretary**, and the **Office**. Identify the issue/version and response deadline.
-
-### Approve the content and printer proof
-
-1. Obtain the **Secretary's content approval**. The printer can prepare a proof in parallel from the linked PDF.
-2. The **Office approves the final printer proof after Secretary content approval**, checking that it matches the approved PDF.
-3. If changes are required, hold proof approval. Have the layout assistant upload a new revised PDF, send its view-only link to the same recipients, and repeat content approval and printer-proof approval.
-4. Coordinate print distribution, email distribution, and online posting with the Office.
-
-## 9. Archive the full source package in OneDrive
-
-1. Ask the layout assistant for the complete editable layout package, including the **InDesign source files and all linked images, artwork, and ads**. Include any supplied templates and an IDML exchange-format copy if available, so a future layout assistant can reopen the issue.
-2. Add the final edited text/Markdown, any Google Docs editing export used, the **approved PDF**, and the **approved printer proof**. Preserve the folder structure and filenames used by the layout.
-3. Sign in to **OneDrive using griteditor@sandiahomeowners.org**. Open the Office's **GRIT Editor Workspace → Monthly Issues → \[year\] → \[issue\]**, or the archive location confirmed by the Office, and upload the full package.
-4. Open the archived source files, linked assets, and PDFs to confirm the upload is complete. Clearly identify the approved version and any combined issue.
-
-<p class="callout info">**Keep completed issue folders for long-term archiving.** Preserve earlier issues and the complete source package, so future editors can reuse or rebuild an issue. Google Drive's working folder does not automatically synchronize to OneDrive.</p>
-
-## If something is missing or looks wrong
-
-<table id="bkmrk-what-you-seewhat-to-"><thead><tr><th>What you see</th><th>What to check next</th></tr></thead><tbody><tr><td>The planned articles seem to have disappeared.</td><td>Check the selected issue month; the default may have advanced.</td></tr><tr><td>A downloaded Markdown file is missing from Google Drive.</td><td>Look in your computer's Downloads folder, verify the file, then upload it to the issue folder.</td></tr><tr><td>A recent Google Docs correction is missing from the Markdown.</td><td>Compare the export with the document and ask the template maintainer to resolve the export method before layout.</td></tr><tr><td>The assistant cannot find an image.</td><td>Check that the actual file is uploaded and that its filename exactly matches the text reference.</td></tr><tr><td>The GRIT menu does not appear.</td><td>Wait for the copied template to load, then confirm you copied the script-enabled Master Template Content Editing document. Ask the maintainer if it still does not appear.</td></tr><tr><td>Sign-in, authorization, or file sharing fails.</td><td>Confirm the intended GRIT account and ask the office/current editor or IT help to check access. Do not change organization security settings to get around the prompt.</td></tr></tbody></table>
-
-For [Google Drive sharing and inherited access](https://support.google.com/drive/answer/7166529?hl=en), use Google's guide. For hands-on layout work, see the [GRIT Layout Monthly Guide](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/grit-layout-monthly-guide); for schedules and roles, see the [GRIT Internal Production Reference](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/grit-internal-production-reference).
-
-# Technical Reference
+- **Need to create a new user or shared mailbox?** See [SOP: New Users, Mailboxes &amp; Groups](/books/shha-it-help-guide/page/sop-new-users-mailboxes-groups).
+- **Need to tell someone what to do next?** Use [Office Onboarding Email Templates](/books/shha-it-help-guide/page/office-onboarding-email-templates).
+- **Need to add/remove members from an existing group?** See the SOPs in *M365 Email Groups, Role Inboxes &amp; Responsibilities*.
+- **Not sure what you need?** Email <ithelp@sandiahomeowners.org> with a description of the goal and IT admin will recommend the right pattern.
 
 # M365 Email Groups, Role Inboxes & Responsibilities
 
@@ -2801,60 +3228,6 @@ Maintain a simple inventory table (in the wiki or internal operations file) with
 - [M365 Email Building Blocks](/books/shha-it-help-guide/page/m365-email-building-blocks) — understand the four email patterns (personal mailbox, shared mailbox, mailing list, alias) and when to use each
 - [SOP: New Users, Mailboxes &amp; Groups](/books/shha-it-help-guide/page/sop-new-users-mailboxes-groups) — step-by-step admin procedures for creating users, shared mailboxes, groups, and aliases
 - [Office Onboarding Email Templates](/books/shha-it-help-guide/page/office-onboarding-email-templates) — copy-and-send messages for the people who receive new access
-
-# M365 Email Building Blocks
-
-SHHA uses four distinct patterns for email addresses in Microsoft 365. Before requesting any new address, understand which pattern fits your need. This page is the reference for anyone planning new committees, roles, or special-purpose addresses.
-
-Shared-mailbox licensing details: [Microsoft shared mailbox guidance](https://learn.microsoft.com/en-us/microsoft-365/admin/email/about-shared-mailboxes?view=o365-worldwide).
-
-**Any SHHA volunteer who wants their own SHHA email address may have one.** A personal address such as `first.last@sandiahomeowners.org` is available to volunteers as well as staff. Volunteers may also keep using personal email for committee messages and approved SharePoint guest access. Ask office staff for your preferred option; see [account setup and current license costs](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/sop-new-users-mailboxes-groups).
-
-For an email-address request, contact [office staff](mailto:office@sandiahomeowners.org). For setup or access problems, contact [IT Help](mailto:ithelp@sandiahomeowners.org).
-
-## The Four Patterns at a Glance
-
-<table id="bkmrk-patternwhat-it-isexa"><thead><tr><th>Pattern</th><th>What it is</th><th>Example</th><th>When to use it</th></tr></thead><tbody><tr><td>**Personal mailbox**; `first.last@sandiahomeowners.org`</td><td>A licensed M365 account owned by one person. Has its own login, calendar, OneDrive, etc.</td><td>`anna.smith@sandiahomeowners.org`</td><td>Any volunteer who requests an SHHA email address, plus staff needing an account. Requires a paid license; an email account does not grant administrator rights.</td></tr><tr><td>**Shared mailbox**; `role@sandiahomeowners.org`</td><td>A mailbox tied to a *position*, not a person. Multiple licensed users can open it from their own account. Retains full email history across holders.</td><td>`president@sandiahomeowners.org`; `cscchair@sandiahomeowners.org`</td><td>Only one of SHHA's six officer roles: President, Vice President, Secretary, Treasurer, ACC Chair, or CSC Chair. Each officer receives Full Access and Send As through the officer's own licensed account.</td></tr><tr><td>**Mailing list (Microsoft Group)**; `committee@sandiahomeowners.org`</td><td>A Microsoft 365 group with a committee email address and connected collaboration resources. Configured inbox delivery sends copies to members, including invited guests. It is different from an Exchange distribution list.</td><td>`csc@sandiahomeowners.org`; `shha-all@sandiahomeowners.org`</td><td>Any group of people who need to receive the same email. Most committees have one. **No license cost** for external members.</td></tr><tr><td>**Alias**; *(additional address on an existing mailbox or group)*</td><td>An extra email address that delivers to an existing mailbox or group. Not a separate mailbox — just an alternative address for the same destination.</td><td>`wildfire@sandiahomeowners.org` → delivers to the ESC group or a specific shared mailbox</td><td>One-off or special-purpose addresses (task forces, events, topical inboxes) where you do **not** need a separate mailbox with its own history. Use when you want a memorable address that maps to something that already exists.</td></tr></tbody></table>
-
-## Which Pattern Do I Need?
-
-Walk through these questions when planning a new email address:
-
-1. **Does a volunteer or staff member want their own SHHA email mailbox?**
-    - Yes → **Personal mailbox** (requires a license; talk to IT admin)
-    - No → continue
-2. **Is this one of the six designated officer role inboxes that must survive personnel changes?**
-    - Yes → **Shared mailbox**
-    - No → continue
-3. **Does the address need to deliver to a group of people?**
-    - Yes → **Mailing list (Microsoft Group)**
-    - No → continue
-4. **Do you just need a convenient address that routes to an existing mailbox or group?**
-    - Yes → **Alias** on the appropriate existing mailbox or group
-    - No → talk to IT admin to figure out the right approach
-
-## Combining Patterns
-
-For a committee or task force, the normal setup is:
-
-<table id="bkmrk-whatpatternexample-f"><thead><tr><th>What</th><th>Pattern</th><th>Typical result</th></tr></thead><tbody><tr><td>Committee mailing list</td><td>Microsoft Group</td><td>One address that reaches all current members, including external volunteers</td></tr><tr><td>Committee documents</td><td>SharePoint site</td><td>One group-owned Documents library for the committee record</td></tr><tr><td>Friendly alias (optional)</td><td>Alias on the group</td><td>An additional memorable address that routes to the group</td></tr><tr><td>Officer role inbox (only when applicable)</td><td>Shared mailbox</td><td>One of the six officer addresses; never a general chair or task-force mailbox</td></tr></tbody></table>
-
-You generally do **not** need to create personal mailboxes for volunteers. External volunteers receive group email at their personal addresses (Gmail, Yahoo, etc.) and use SharePoint in a browser.
-
-## Archive Rule
-
-Every mailing list (Microsoft Group) **must** include `admin@sandiahomeowners.org` as a member. This is the archive account that preserves all committee email for continuity and records. It is not monitored for support.
-
-## Cost Summary
-
-<table id="bkmrk-patternlicense-cost-"><thead><tr><th>Pattern</th><th>License cost</th></tr></thead><tbody><tr><td>Personal mailbox</td><td>Requires a paid M365 license</td></tr><tr><td>Shared mailbox</td><td>Usually no separate mailbox license up to 50 GB. Delegates need licensed Exchange Online mailboxes; archiving, hold and advanced features can require additional licenses.</td></tr><tr><td>Mailing list (Group)</td><td>Free</td></tr><tr><td>Alias</td><td>Free (added to an existing mailbox or group)</td></tr></tbody></table>
-
-## Where to Go Next
-
-- **Need to create a new user or shared mailbox?** See [SOP: New Users, Mailboxes &amp; Groups](/books/shha-it-help-guide/page/sop-new-users-mailboxes-groups).
-- **Need to tell someone what to do next?** Use [Office Onboarding Email Templates](/books/shha-it-help-guide/page/office-onboarding-email-templates).
-- **Need to add/remove members from an existing group?** See the SOPs in *M365 Email Groups, Role Inboxes &amp; Responsibilities*.
-- **Not sure what you need?** Email <ithelp@sandiahomeowners.org> with a description of the goal and IT admin will recommend the right pattern.
 
 # SOP: New Users, Mailboxes & Groups
 
@@ -3243,114 +3616,6 @@ The shortcut points to the group-owned SharePoint library. It does not copy file
 - [Permission levels in SharePoint](https://learn.microsoft.com/en-us/sharepoint/understanding-permission-levels)
 - [Add shortcuts to shared folders in OneDrive](https://support.microsoft.com/en-US/onedrive/add-shortcuts-to-shared-folders-in-onedrive)
 
-# IT Infrastructure and Handover
-
-**Who this is for:** the incoming IT professional and staff arranging continuity. Start by obtaining approved individual access through the office, then read the maintained repository guides. This public page explains the systems and responsibilities; credentials, recovery codes, private records and detailed security configuration belong in approved private documentation.
-
-*Deployment and address checks: October 13, 2026. Read the current repository status and actual cloud settings before acting; names and migration status can change.*
-
-## Start with ownership and access
-
-1. Ask office staff to arrange approved access to the SHHA GitHub organization, Azure subscription, Microsoft 365/Entra administration and the relevant DNS/service-provider accounts. Use your own named accounts.
-2. The repositories are in the [Sandia Heights Homeowners Association GitHub organization](https://github.com/Sandia-Heights-Homeowners-Association). The office-accessible `sandiahomeowners@gmail.com` account is an organization owner; coordinate access and account recovery through the office.
-3. Confirm a primary and backup administrator, billing/renewal owners and recovery contacts for each service. GitHub access does not grant Azure, Microsoft or DNS access.
-4. Keep passwords, API tokens, database connection strings, MFA recovery codes and resident/editorial records out of this wiki and public Git history.
-
-## Service accounts and sign-in
-
-SHHA's designated Google account for service ownership is `sandiahomeowners@gmail.com` (also written `Sandiahomeowners@gmail.com`). Use **Continue with Google** and select that account for providers that support it and are linked to the existing SHHA account. This ownership and sign-in instruction was confirmed by SHHA on October 16, 2026; successful access to each provider still needs to be recorded in the private handover register. An email address on an account does not by itself prove that Google sign-in is linked.
-
-For day-to-day administration, use approved individual membership where the provider supports it, while retaining SHHA ownership. Microsoft services and BookStack's Microsoft editing login retain their existing Microsoft identities. Do not create a replacement account, move resources or change authentication just to make a login match this list. If the expected account opens an empty dashboard or asks you to sign up, stop and ask [IT Help](mailto:ithelp@sandiahomeowners.org) or [office staff](mailto:office@sandiahomeowners.org) to identify the existing account.
-
-<table id="bkmrk-service-and-entry-po"><thead><tr><th>Service and entry point</th><th>What SHHA must retain</th><th>Sign-in and handover check</th></tr></thead><tbody><tr><td>[Google account](https://myaccount.google.com/), Gmail, Drive and Docs</td><td>Organizational service ownership and shared documents.</td><td>Use the designated `sandiahomeowners@gmail.com` account, subject to the GRIT production-workspace exception below. Keep recovery methods and codes in the approved private register.</td></tr><tr><td>GRIT production: Google Drive and Docs</td><td>The GRIT issue folders, editing templates and production files are in the workspace under `shhagrit@gmail.com`, as confirmed by SHHA on October 18, 2026.</td><td>This is an exception to the general designated Google account. This Gmail account is for Google Drive/file-sharing convenience only; do not email it. For editorial correspondence, use <griteditor@sandiahomeowners.org>. Confirm approved access to this existing workspace through the office/current editor. See the [GRIT content flow and editor procedure](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/grit-monthly-editor-procedure#bkmrk-the-route-from-submi). Keep account recovery information in the private register.</td></tr><tr><td>GRIT ads and source archive: Microsoft OneDrive</td><td>Office-supplied advertisements and the long-term archive of each issue's complete editable layout package, linked assets, text, approved PDF, and printer proof.</td><td>Sign in using `griteditor@sandiahomeowners.org`, as instructed by SHHA. Use this OneDrive access to collect current ads and archive the finished package in the matching year/month folder. Confirm access and the archive location through the Office. See the [archive checklist](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/grit-monthly-editor-procedure#bkmrk-archive-full-package). This Microsoft sign-in is separate from the Google Drive account above.</td></tr><tr><td>[Neon](https://console.neon.tech/)</td><td>GRIT PostgreSQL submissions, settings, captions and photo metadata.</td><td>Use Google sign-in with the designated account; verify the existing SHHA project and correct database branch. Preserve database backups separately from application source and photo files.</td></tr><tr><td>[Name.com via Vercel](https://vercel.com/)</td><td>Domain registrations and renewals held in SHHA's account.</td><td>Access Name.com through Vercel using SHHA's existing account. Confirm the actual domain list, renewal responsibility and delegated access privately; do not assume it holds every SHHA domain or hosts its DNS.</td></tr><tr><td>[Cloudflare](https://dash.cloudflare.com/)</td><td>GRIT Turnstile CAPTCHA and any other configured SHHA services.</td><td>Use the designated Google account when linked; confirm the existing account and Turnstile widget. Check allowed hostnames. Turnstile use does not establish that Cloudflare hosts SHHA DNS.</td></tr><tr><td>[Resend](https://resend.com/login)</td><td>GRIT submission confirmations and sender-domain configuration.</td><td>Use Google sign-in with the designated account; confirm the existing team and sending domain. Provider login and the application's sending API key are separate access paths.</td></tr><tr><td>[GitHub](https://github.com/Sandia-Heights-Homeowners-Association)</td><td>Source repositories, organization ownership, deployment workflows and the public wiki mirror.</td><td>The office-accessible designated account is recorded as an organization owner. Verify its actual sign-in method and retain named maintainer access and a backup owner.</td></tr><tr><td>[Azure](https://portal.azure.com/) and [Microsoft 365](https://admin.microsoft.com/)</td><td>Application hosting, wiki MySQL/files, GRIT Blob photos, mail, SharePoint and Entra identities.</td><td>Use authorized Microsoft identities and assigned roles. Google service ownership does not grant subscription or tenant access. Keep the existing Microsoft BookStack login and individual edit attribution.</td></tr><tr><td>[InMotion](https://www.inmotionhosting.com/)</td><td>The authoritative association-domain DNS documented in the dated DNS section, plus any website/hosting services in the actual account.</td><td>Confirm the current account, login method, website maintainer and DNS owner through the office. Record any exception to Google sign-in privately.</td></tr><tr><td>[Vercel](https://vercel.com/)</td><td>The access route to SHHA's Name.com account, plus the earlier GRIT public host and domain configuration while the Azure cutover remains pending.</td><td>Check the existing team's account and actual sign-in method. Retain access until public hosting, DNS, TLS and rollback requirements are verified. Include Name.com access in any Vercel retirement review.</td></tr><tr><td>[DigitalOcean](https://www.digitalocean.com/)</td><td>Any remaining legacy hosting, reminder workloads and recovery material awaiting retirement review.</td><td>Confirm ownership and sign-in through the private migration handover. Do not retire resources or restart legacy senders as part of documenting accounts.</td></tr><tr><td>Adobe, QuickBooks, Square and other office subscriptions</td><td>GRIT layout licensing and the office's accounting, sales and payment services.</td><td>Ask office staff for each existing owner, approved login and billing contact. Do not assume that every office subscription uses Google or the same shared identity. See [Systems Inventory](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/systems-inventory).</td></tr><tr><td>[DAKboard](https://dakboard.com/app)</td><td>Front office calendar display on a Raspberry Pi 3, with images from SHHA Flickr.</td><td>Use `sandiahomeowners@gmail.com`, confirmed by SHHA on November 1, 2026. See [Front Office Calendar (DAKboard)](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/front-office-calendar-dakboard) for the display and SD-card recovery guide.</td></tr></tbody></table>
-
-Cloudflare's [sign-in documentation](https://developers.cloudflare.com/fundamentals/user-profiles/login/) describes restrictions on linking Google to an existing account; verify the existing login before making changes. For SHHA's Name.com access, start in Vercel as instructed above. A provider's Google button is not proof that it reaches SHHA's existing resources.
-
-### Private account handover register
-
-Maintain the full register in an office-approved private location accessible to the primary and backup administrator independently of this wiki server. For every service, record the account or organization, actual sign-in method and owner, named administrators, billing and renewal responsibility, domains/projects it controls, backup location, and the date access and restoration were last checked. Record a protected credential-vault reference and recovery custodian there; keep passwords, tokens, connection strings, payment details, recovery codes and personal recovery contacts out of this public wiki and Git repository.
-
-During handover, open each existing service with the incoming administrator, confirm the expected resources and permissions, and update the private register. Preserve domain renewal access, Google account recovery, Neon data, Azure photo bytes, wiki database/files/configuration and production assets separately. The public Markdown/HTML mirror preserves readable documentation; it cannot recover those accounts or replace full system backups.
-
-## Systems and sources of truth
-
-<table id="bkmrk-systemresponsibility"><thead><tr><th>System</th><th>Responsibility and infrastructure</th><th>Maintained source</th></tr></thead><tbody><tr><td>Association website and resident database</td><td>The website's MariaDB database owns homeowner, property and resident-link records. Authorized website administrators make corrections there. The toolbox and public dashboard use dedicated SELECT-only access; neither is a replacement membership database.</td><td>Obtain the website maintainer's operating and recovery documentation through the office.</td></tr><tr><td>Microsoft 365</td><td>Owns mailboxes, calendars, committee groups and SharePoint files. Entra supplies Microsoft identity. The toolbox uses Microsoft Graph for calendar/group reads and approved mail delivery; it does not create a second calendar or change group membership.</td><td>Microsoft administration and the private toolbox connection/operations guide.</td></tr><tr><td>SHHA Toolbox</td><td>Node.js 24 LTS application on Azure App Service. Platform Microsoft authentication verifies identity; the app enforces separate tool grants. Operational configuration, successful-send history, queued work and authorized private review state persist outside deployed application files.</td><td>[SHHA-toolbox](https://github.com/Sandia-Heights-Homeowners-Association/SHHA-toolbox), private, deployment branch `main`.</td></tr><tr><td>Public statistics dashboard</td><td>Separate Node.js 24 LTS Azure App Service application at [dashboard.sandiahomeowners.org](https://dashboard.sandiahomeowners.org/). It reads aggregates through SELECT-only queries and generates reports in memory. It has no private staff tools, Graph mail or reminder worker.</td><td>[SHHA-dashboard](https://github.com/Sandia-Heights-Homeowners-Association/SHHA-dashboard), private, deployment branch `main`.</td></tr><tr><td>IT wiki</td><td>Upstream BookStack in an Azure App Service container, with Azure Database for MySQL and persistent Azure Files for configuration/uploads. Public reading and native BookStack Microsoft OIDC editing are separate. Preserve APP\_KEY, the database and uploaded files during upgrades or recovery.</td><td>[SHHA-wiki](https://github.com/Sandia-Heights-Homeowners-Association/SHHA-wiki), public. Local project folder: `SHHA-wiki`. Branch `main` checks tools and mirrors public content; it does not deploy the BookStack container.</td></tr><tr><td>GRIT submissions</td><td>The public site is [sandiaheightsgrit.app](https://sandiaheightsgrit.app/). Its domain still served the Vercel-hosted version at this check. The Azure migration version uses Next.js/React on Node.js 22 LTS, Neon PostgreSQL, private Azure Blob photo storage, Cloudflare Turnstile and Resend. Public-domain cutover to Azure remains separate from deploying that version.</td><td>[grit-newsletter](https://github.com/Sandia-Heights-Homeowners-Association/grit-newsletter), private. Use `azure` for the Azure deployment; `main` retains earlier source. Read its deployment guide before choosing a branch.</td></tr><tr><td>Neighborhood map</td><td>Master mapping work is done in QGIS and exported with qgis2web/OpenLayers. GitHub Pages serves the public web export. Its layers and attribute tables are public; the site does not query the homeowner database. Street tiles use OpenStreetMap; aerial imagery uses USGS. Browser filters do not make any published data private.</td><td>[SHHA-map](https://github.com/Sandia-Heights-Homeowners-Association/SHHA-map), public, publication branch `main`. Back up the master QGIS project and source GIS data separately.</td></tr></tbody></table>
-
-The toolbox, dashboard and Azure newsletter version currently share existing Azure compute, with separate applications, settings and deployments. The wiki uses its own plan, database and file storage. Confirm subscriptions, resources, network configuration and current costs in the protected repository/cloud inventory; a public URL or repository name is not a complete deployment specification.
-
-## Current addresses and DNS
-
-- [wiki.sandiahomeowners.org](https://wiki.sandiahomeowners.org/): Azure BookStack; anyone can read, approved Microsoft users can edit.
-- [dashboard.sandiahomeowners.org](https://dashboard.sandiahomeowners.org/): public aggregate dashboard on Azure.
-- [toolbox.sandiahomeowners.org](https://toolbox.sandiahomeowners.org/.auth/login/aad?post_login_redirect_uri=%2Ftools): protected staff toolbox with Microsoft login and per-tool grants.
-- [sandiaheightsgrit.app](https://sandiaheightsgrit.app/): public contribution site; confirm the migration status before changing its host.
-- [Neighborhood map on GitHub Pages](https://sandia-heights-homeowners-association.github.io/SHHA-map/): current map address; a map subdomain is deferred.
-
-The standalone reminders web address is retired; its function is in **Toolbox → Email Reminders**. Older toolbox statistics/Board Report links redirect to the separate public dashboard.
-
-InMotion provides the authoritative DNS zone for `sandiahomeowners.org` at this check; the GRIT domain uses Vercel nameservers. Registrar, DNS provider and application host are different responsibilities. Moving hosting does not require moving nameservers. Preserve mail and unrelated verification records when changing a web destination. Verify the final HTTPS binding/certificate and Microsoft callback, not just the DNS record.
-
-## Microsoft login and permission boundaries
-
-The toolbox uses Azure App Service Authentication and its independent group/user grants. A Microsoft sign-in or committee membership does not automatically grant resident-data access. Invited guests can use their own personal email identity in the SHHA tenant without an SHHA email suffix.
-
-BookStack uses its own native OIDC registration and page/role permissions. Do not apply toolbox authentication rules to the wiki: public reading must remain available while edits stay attributed to signed-in people. The GRIT editor uses its own protected editorial access rather than toolbox Microsoft grants.
-
-Retain the existing shared Entra application used by the toolbox and Microsoft Graph when retiring legacy reminder code; an older application name is not evidence it can be deleted. Keep the master calendar/sender `admin@sandiahomeowners.org`. SHHA display and reminder timezone is `America/Denver`.
-
-## Development, deployment and documentation
-
-1. Read the project's README, AGENTS.md, deployment and operations guides. Verify the actual deployment branch. Inspect Git status and recent commits; other IT work may share a checkout. Preserve unfinished drafts and do not publish them accidentally.
-2. For Node applications, use the project's declared Node LTS version and committed lockfile. Test with synthetic data. Toolbox/dashboard changes go through their checks and exact Azure deployment; newsletter changes use the Azure branch workflow. A healthy endpoint alone does not verify database, photo, CAPTCHA or email integrations.
-3. For the map, edit the master QGIS source, export outside the repository, use the approved importer, review public fields, then verify GitHub Pages deployment. The website export is not the master GIS backup.
-4. For wiki content, edit the live WYSIWYG page or deliberately send current HTML through BookStack's API. Pull before changing a page, preserve newer human edits and verify live readback. Do not round-trip converted Markdown over rich tables.
-5. The wiki's nightly/on-demand GitHub job exports anonymous public pages as Markdown, rendered HTML and metadata. It makes no BookStack writes and needs no administrator token. Restricted content is omitted from new exports, but previously public content remains in Git history. Maintain private content backups separately.
-6. BookStack software upgrades are separate from content sync. Review the pinned upstream container release, take compatible database/file/configuration backups and plan rollback before applying schema-changing upgrades. Azure deployment CI/CD for the wiki remains work to finish.
-
-## Operations and recovery
-
-Azure's current toolbox settings enable email sending, reminder scheduling, group monitoring and group notifications. An authorized administrator should verify Operational status and recent delivery history before relying on a rule or changing automation. This settings check is not a test email or proof that every delivery path works.
-
-The retired reminders address does not establish whether every old hosting workload or scheduler has been shut down. Confirm final state import, successful-send history, the prior scheduler's shutdown and rollback arrangements in the private migration runbook before calling that operational cutover complete. Do not restore an old sending service alongside the current worker.
-
-- Toolbox deployments must preserve persistent state, send deduplication history, reminder rules, group baselines, queued notices and access policy. Read its private backup rules: some authorized review/campaign files need separate handling rather than entering routine operational backups.
-- Wiki recovery needs MySQL data, configuration/APP\_KEY and uploaded-file storage. Markdown/HTML or a portable content ZIP is not a complete installation backup. Full recovery testing remains to be completed.
-- GRIT recovery must cover both Neon records and photo bytes. The current public site and Azure preview share live data; use a separate development database for routine testing. Read the repository's approved migration/integration procedures.
-- Keep an independent recovery copy, document responsible people and test restoration. Confirm master GIS backups, DNS/domain renewals and cloud certificate renewal.
-
-## First tasks for the incoming IT professional
-
-1. Confirm office-assisted access, ownership, backup administrators and service billing/renewal contacts.
-2. Recheck live URLs, private repository guides, deployment branches and cloud settings. Resolve discrepancies between older migration notes and current operation.
-3. Review page visibility and repository visibility together before adding sensitive material. The wiki and its public mirror are not a place for private infrastructure inventories or security-remediation details.
-4. Verify recovery coverage and remaining cutovers, including the GRIT public domain, wiki platform deployment workflow and legacy hosting retirement.
-5. Update this overview with verified completion dates; keep passwords, tenant/resource identifiers, permissions inventories and recovery instructions in the approved private runbooks.
-
-See [Public Utilities and SHHA Toolbox](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/public-utilities-and-shha-toolbox) for the reader-facing guide and [Systems Inventory](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/systems-inventory) for the wider software/service list.
-
-For Google Forms surveys, polls and RSVPs owned through **sandiahomeowners@gmail.com**, follow [Create forms surveys and RSVPs](https://wiki.sandiahomeowners.org/link/48). Keep the form and linked response spreadsheet with SHHA; respondent, results-viewer and editor access are distinct.
-
-# Front Office Calendar (DAKboard)
-
-**For office staff and IT support.** The front office calendar is a DAKboard display running on a **Raspberry Pi 3**. Its microSD card was replaced in **September 2026**.
-
-## Manage the display
-
-- [DAKboard control panel](https://dakboard.com/app) — sign in using **sandiahomeowners@gmail.com** to manage the screen and its content.
-- [SHHA Flickr photos](https://www.flickr.com/photos/204683280@N03/) — the display pulls its images from this account.
-
-## If it stops working
-
-<table id="bkmrk-problem-what-to-do-s"><thead><tr><th>Problem</th><th>What to do</th></tr></thead><tbody><tr><td>Screen is blank</td><td>Check the monitor's power and HDMI input, the HDMI cable, and the Raspberry Pi's power. Restart the Pi.</td></tr><tr><td>Pi will not start, freezes, or repeatedly stops displaying</td><td>Reflash the microSD card with DAKOS using the steps below. If the card fails again, replace it.</td></tr><tr><td>Display runs, but photos or content are missing</td><td>Check the internet connection and the screen's sources in the DAKboard control panel. For images, check the SHHA Flickr source.</td></tr></tbody></table>
-
-## Reflash the SD card
-
-1. Power off the Raspberry Pi and remove its microSD card. Put the card in a reader connected to another computer.
-2. Use [Raspberry Pi Imager](https://www.raspberrypi.com/software/) and follow the official [Download and Install DAKOS instructions](https://dakboard.freshdesk.com/support/solutions/articles/35000125880-raspberry-pi-download-and-install-dakos). Write **DAKboard OS (DAKOS)** to the card; writing erases the selected card.
-3. Reinsert the card, power on, and follow the on-screen setup to reconnect to the office network and the existing SHHA DAKboard account. Select the existing front office screen.
-
-Still stuck? Contact [IT Help](mailto:ithelp@sandiahomeowners.org). Return to the [Staff guide](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/staff) for other office procedures.
-
 # Add a CSC ACC or IT website volunteer
 
 **For authorized website administrators setting up a CSC, ACC or IT volunteer.** Start at [website administration](https://sandiahomeowners.org/private) → **Settings → Administrators → New Administrator**.
@@ -3380,221 +3645,3 @@ This is a backend login. A resident account under Users, a committee mailing-lis
 6. Arrange any separate committee email, SharePoint or Microsoft access through [the account/group SOP](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/sop-new-users-mailboxes-groups). A backend account does not supply those services.
 
 Need help? Contact <office@sandiahomeowners.org> for resident records and membership, or [IT Help](mailto:ithelp@sandiahomeowners.org) for technical access. Return to [the Staff guide](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/staff).
-
-# Operations & Administration
-
-Systems inventory, security controls, HR and personnel management.
-
-# Systems Inventory
-
-**Who this is for:** staff and IT administrators identifying the right service. Find the system below and follow its guide or named help contact.
-
-<table id="bkmrk-systemwhat-it-doeswh"><thead><tr><th>System</th><th>What it does</th><th>Where to go next</th></tr></thead><tbody><tr><td>Microsoft 365</td><td>Email, calendars, committee groups, shared role mailboxes and SharePoint documents.</td><td>[Choose the right email pattern](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/m365-email-building-blocks); [open committee sites and email links](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/quick-links-directory).</td></tr><tr><td>Association website and membership database</td><td>The website MariaDB database owns homeowner, property and resident-link records. Authorized website staff make corrections there.</td><td>[Public website](https://sandiahomeowners.org). Ask office staff for the authorized website maintainer; private records and connection details stay in protected systems.</td></tr><tr><td>SHHA Toolbox</td><td>Microsoft-authenticated office tools, including Email Reminders. Access is approved separately for each tool.</td><td>[Toolbox guide](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/public-utilities-and-shha-toolbox); [meeting reminder instructions](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/shha-reminders).</td></tr><tr><td>Public statistics dashboard</td><td>Aggregate membership and communication statistics. It reads approved data and does not change the website database.</td><td>[Open the dashboard](https://dashboard.sandiahomeowners.org/); no sign-in needed.</td></tr><tr><td>Neighborhood map</td><td>Published neighborhood boundaries and map layers. It does not query the homeowner database.</td><td>[Open the map](https://sandia-heights-homeowners-association.github.io/SHHA-map/); no sign-in needed.</td></tr><tr><td>GRIT submissions and production</td><td>The portal receives contributions. Layout uses Adobe InDesign; the production guide describes final PDF access and handoffs.</td><td>[Submission instructions](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/grit-content-rules-and-submission-guide); [layout guide](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/grit-layout-monthly-guide); [production reference](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/grit-internal-production-reference).</td></tr><tr><td>IT wiki</td><td>BookStack is the live documentation source. The public GitHub mirror exports readable content; it is not a full recovery backup.</td><td>[Choose a reader route](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/overview). [IT handover](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/it-infrastructure-and-handover) covers hosting and maintenance.</td></tr><tr><td>QuickBooks</td><td>Financial accounting software. Account access and financial records are managed separately from this public guide.</td><td>Contact [office staff](mailto:office@sandiahomeowners.org) for the approved account owner and support route.</td></tr><tr><td>Square</td><td>Used for Sandia Tram ticket sales and advertising payments.</td><td>Contact [office staff](mailto:office@sandiahomeowners.org) for the approved account owner and support route.</td></tr></tbody></table>
-
-## Administration and hosting
-
-Microsoft 365 owns mail, calendars, groups and SharePoint. The toolbox uses those services rather than creating a second calendar or membership directory. The toolbox and dashboard run on Azure App Service; the wiki uses an Azure container with MySQL and persistent file storage; the map uses GitHub Pages. See [IT Infrastructure and Handover](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/it-infrastructure-and-handover) for repository ownership, deployment boundaries and the GRIT hosting transition.
-
-For approved individual access to the [SHHA GitHub organization](https://github.com/Sandia-Heights-Homeowners-Association) or service administration, contact [IT Help](mailto:ithelp@sandiahomeowners.org) or office staff. Detailed access inventories, credentials and recovery procedures belong in approved private documentation.
-
-For Neon, Name.com, Cloudflare, Resend, Google and the other hosting and production providers, start with the [service account directory and sign-in guidance](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/it-infrastructure-and-handover#bkmrk-service-accounts-and). Use SHHA's designated Google account where supported and linked; retain the documented Microsoft identities. Keep verified ownership, billing and recovery details in the approved private handover register.
-
-# Controls & Security
-
-**Who this is for:** staff, volunteers and IT administrators using SHHA accounts and documents. For an access problem or a suspicious sign-in prompt, contact [IT Help](mailto:ithelp@sandiahomeowners.org).
-
-## Use the right account
-
-1. Use the same email address that received your SHHA invitation for guest access. Volunteers, officers and staff with an SHHA mailbox use their own SHHA account for licensed services.
-2. Open committee documents from the committee SharePoint site. Access comes from approved group membership; a public wiki link does not grant access.
-3. Open a shared role mailbox through your own licensed account. Do not sign in as the shared role address.
-
-## Keep private information in protected systems
-
-This wiki and its GitHub content mirror are public. Do not add passwords, API tokens, recovery codes, resident records, private reports or detailed permissions inventories. A later page restriction does not remove material already saved in public Git history.
-
-Use the correct committee or staff document library for working files. If you are unsure who should see a file, ask office staff before uploading or sharing it.
-
-## Request or remove access
-
-1. Ask office staff for committee membership changes and provide the person's email address, committee and effective date.
-2. Ask IT Help for shared-mailbox permissions or technical access problems.
-3. After a change, test the affected email or document access. Keep the role mailbox and group-owned documents for the next person; change access rather than deleting the records.
-
-## If something looks suspicious
-
-Do not enter a password or approve a sign-in request you did not initiate. Contact IT Help using the address on this page. Describe what happened and include the affected account and time; do not email passwords or one-time codes.
-
-## Backups and recovery
-
-The public wiki export is a readable content copy. Restoring BookStack also requires its database, configuration and uploaded files. Other services have their own recovery procedures. IT maintainers should obtain the approved private operating guides and confirm restoration coverage; cloud hosting alone does not demonstrate a tested recovery process.
-
-## Where to go next
-
-- [Personal-email invitation and access instructions](/books/shha-it-help-guide/page/volunteer-without-shha-email)
-- [Committee SharePoint Guide](/books/shha-it-help-guide/page/committee-sharepoint-guide)
-- [Staff and IT access responsibilities](/books/shha-it-help-guide/page/m365-email-groups-role-inboxes-responsibilities)
-- [IT Infrastructure and Handover](/books/shha-it-help-guide/page/it-infrastructure-and-handover)
-
-# Membership and outreach
-
-**For office staff, membership volunteers and welcoming teams.** Start with [Membership requests and tracking](https://wiki.sandiahomeowners.org/link/44) for intake, Pending requests, decisions and SHS coordination.
-
-Then use [inherited membership definitions](https://wiki.sandiahomeowners.org/link/46) for multi-property questions, and [Welcome Visits](https://wiki.sandiahomeowners.org/link/47) for household welcome work. These guides distinguish website records, billing and completed outreach.
-
-For help, contact [office staff](mailto:office@sandiahomeowners.org).
-
-# Membership requests and tracking
-
-**For residents asking to join and office staff handling membership requests.** Residents: use one of the request routes below or contact the office. Staff: check the person's request and correct property/unit. Website account access, a membership request, the website's Is Member flag and SHS billing are distinct.
-
-**Check existing shared-ownership coverage before treating a household as needing a new membership.** Membership from an actual dues-paying property extends to other properties owned or co-owned by people on that property. It does not pass onward through a person connected only to an inherited property. The website’s Is Member flags do not currently capture this extension. See [inherited membership and the members-only export limitation](/link/46).
-
-## How membership requests reach the office
-
-- A resident submits the [Account Request form](https://sandiahomeowners.org/account/request).
-- A resident signs in with a magic link and uses the membership toggle when their address is not marked Member. The form shows **Pending**, and the request appears under **Users → User Queue**.
-- A resident contacts the office by phone, email or an in-person visit.
-
-**Important exception:** a new person may move to an address while its old membership is still marked active. The new person will not get the usual join prompt. Ask them to contact the office explicitly about joining; do not treat the old flag as their consent or billing enrollment.
-
-[![Pending request enters User Queue; staff open MEMBERSHIP REQUESTED, coordinate with SHS and review Approved or Denied; direct Is Member editing is a separate interface; billing confirmation and routine reconciliation are absent](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-11/OGV4iVZay4bEJ6Ig-membership-queue-review-flow-2026-11.png)](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-11/OGV4iVZay4bEJ6Ig-membership-queue-review-flow-2026-11.png)
-
-*Queued membership review includes an explicit decision and instructions to coordinate with SHS. A direct property checkbox edit is a separate interface. Neither is confirmation of SHS billing; routine reconciliation is not in place.*
-
-## Check the membership request queue
-
-When a resident requests membership through the Member Area toggle, the form shows **Pending** and the request appears under **Users → User Queue** in the website backend.
-
-1. Sign in to the [website backend](https://sandiahomeowners.org/private) with your approved staff account.
-2. Open **Users → User Queue** and review pending requests.
-3. Check the resident and property/unit, then follow the current office handling below.
-
-**Check this queue manually from time to time.** Email notification has not been confirmed, so do not rely on an email to alert you. Pending means the request is waiting for review; it does not confirm SHS billing.
-
-## Review and decide a queued request
-
-1. Click the request in **Users → User Queue**. Check the request type, resident and exact property/unit.
-2. Look for the red **MEMBERSHIP REQUESTED** notice. It identifies the resident’s request to join.
-3. Coordinate with **Sandia Heights Services (SHS)** to initiate billing and update the address to reflect the new membership status, as the form instructs.
-4. Under **Your Decision**, choose the appropriate **Approved** or **Denied** option. In the signed-in resident example below, the form says no account decision is required; do not create a duplicate account for that request.
-5. When the intended decision is ready to save, choose **Save &amp; Close**. Check the saved request decision and the address’s membership status separately. Do not assume that choosing Approved proves SHS billing started or that the address was updated automatically.
-
-[![Office example with red MEMBERSHIP REQUESTED notice instructing staff to coordinate utility billing and update the address](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-11/RpmihIILzfekiCME-queue-membership-warning-2026-11.png)](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-11/RpmihIILzfekiCME-queue-membership-warning-2026-11.png)
-
-*Test User at the SHHA office, Unit 3: a demonstration request, not a residential household. The warning tells staff to coordinate billing and update the address. No request decision was changed for this screenshot.*
-
-[![Your Decision with unselected Approved and Denied radio buttons, signed-in-user explanation and Save and Close button](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-11/ou7sOhggpvwzDjje-queue-membership-decision-2026-11.png)](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-11/ou7sOhggpvwzDjje-queue-membership-decision-2026-11.png)
-
-*The example’s Approved and Denied controls were left untouched. The logged-in user already has an account. Save &amp; Close was not clicked.*
-
-### How this differs from changing Is Member directly
-
-The property record also allows a direct **Is Member** checkbox edit. That is a different interface from the queued request’s explicit Approved/Denied review. A property flag alone does not show that staff reviewed the queued request or coordinated with SHS.
-
-## What is not currently tracked
-
-The queue provides a website decision, but there is no separate recorded follow-up confirming that SHS billing started, and no routine audit or reconciliation against SHS records. The website’s Is Member flag and a saved Approved decision do not establish that SHS received a billing request or started billing.
-
-## Finding information about a new member
-
-Evidence of requests and communications with SHS is in the office inbox. Search the relevant correspondence for the person and property/unit. Review the website’s Users → User Queue request/decision and property record separately from correspondence with SHS. There is no separate recorded follow-up establishing that billing began. A sent request or the Is Member flag alone is not confirmation of SHS billing.
-
-Resident names, request details, billing evidence and follow-up notes belong in approved private systems, not in this public wiki.
-
-For instructions residents can follow, use [Update your resident information and preferences](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/update-your-resident-information-and-preferences).
-
-Need help? Contact <office@sandiahomeowners.org> for resident records and membership, or [IT Help](mailto:ithelp@sandiahomeowners.org) for technical access. Return to [the Staff guide](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/staff).
-
-## Continue with membership and outreach
-
-- [Understand inherited memberships](https://wiki.sandiahomeowners.org/link/46) before interpreting multi-property groups or choosing an outreach audience.
-- [Use Welcome Visits for household outreach](https://wiki.sandiahomeowners.org/link/47) to assign volunteers and record packet preparation and delivery.
-
-# Understand inherited memberships
-
-**For office staff, membership volunteers and administrators reviewing owners with more than one property.** Start in [Addresses &amp; people](https://toolbox.sandiahomeowners.org/addresses) → **Advanced** → **Quick checks** → **Owners &amp; accounts** → **Ownership &amp; membership**.
-
-## SHHA’s shared ownership membership rule
-
-**SHHA uses shared ownership for membership coverage.** Anyone on a dues-paying property extends membership to other properties they own or co-own. Those additional properties have **inherited membership**; their complete co-owner lists do not have to be identical. Coverage must come from an actual dues-paying property; it does not pass onward through a co-owner whose connection is only to an inherited property.
-
-### Which property pays dues matters
-
-Alice owns A. Alice and Bob co-own B. Bob owns C.
-
-<table id="bkmrk-actual-dues-paying-p"><thead><tr><th>Actual dues-paying property</th><th>Coverage</th><th>Reason</th></tr></thead><tbody><tr><td>A, owned by Alice</td><td>A pays; B inherits; C is not covered by A’s payment.</td><td>Alice’s payment extends to B. Bob’s connection to inherited B does not extend that coverage to C.</td></tr><tr><td>B, co-owned by Alice and Bob</td><td>B pays; A and C both inherit.</td><td>Both Alice and Bob are on the dues-paying property, so coverage extends to the other properties each owns or co-owns.</td></tr></tbody></table>
-
-## Why a website members-only export is incomplete
-
-The website does not currently apply shared-ownership coverage. It records each property’s **Is Member** flag; the ownership comparison views are in Toolbox. A property absent from a members-only export may still be covered through shared ownership.
-
-**As of November 18, 2026, SHHA estimates that exporting only website members misses roughly 100 properties under this membership definition.** This is an approximate coverage estimate, not an audited count of dues payments. Check shared ownership before classifying an address as uncovered or choosing an outreach audience.
-
-## Toolbox comparison definitions
-
-Use **Shared ownership** as the starting comparison, then check the actual dues-paying source within each group. The tool can group a chain more broadly than SHHA’s coverage rule. It retains Individual properties and Identical ownership as alternative comparisons; no comparison result updates website records or verifies SHS billing.
-
-<table id="bkmrk-definitionwhat-it-gr"><thead><tr><th>Definition</th><th>What it groups</th><th>Separate comparison example</th></tr></thead><tbody><tr><td>Individual properties</td><td>Each property is a separate membership unit.</td><td>Counts X, Y and Z as three separate units.</td></tr><tr><td>Identical ownership</td><td>Properties group only when their complete lists of linked owners match.</td><td>Alice owns X and Y. Alice and Bob own Z. X and Y group together; Z stays separate: two units.</td></tr><tr><td>Shared ownership</td><td>Properties group through a common linked owner, including connected chains of co-owners.</td><td>The same X, Y and Z group together through Alice: one unit.</td></tr></tbody></table>
-
-The practical difference is often an extra co-owner: “Alice” and “Alice + Bob” are different complete owner lists for Identical ownership, but share Alice for Shared ownership.
-
-The tool’s Shared ownership comparison can join the whole A–B–C chain above. Apply SHHA’s actual coverage rule within that group: C does not inherit when only A pays dues; C does inherit when jointly owned B is the dues-paying property. A connected group alone is not a coverage or billing decision.
-
-## Read the two inherited counts carefully
-
-- **Inherited memberships** is the selected scenario’s count of properties beyond one per group. It can include groups with no property currently marked Member. It is not a count of newly enrolled or paying members. Apply the dues-paying-source check before treating a grouped property as covered.
-- **Possible inherited properties / count** identifies properties not marked Member in a group that also contains a property marked Member. These are review candidates; a current Member flag is not billing evidence.
-
-## Review a group before outreach or changes
-
-1. Select **Shared ownership** to review the chosen membership rule. Read **Details** for the definition and example; the other definitions remain available for comparison.
-2. Review **Owners**, **All properties &amp; membership**, **Already marked Member**, **Possible inherited properties** and **Possible inherited count**.
-3. With **Identical ownership** or **Shared ownership** selected, use **Only possible inherited memberships** to narrow to groups with a recorded Member property and another property not marked Member. Leave it unchecked to see all multi-property groups, including groups whose properties are all marked Member or none are. This checkbox is hidden for Individual properties, which has no inheritance grouping.
-4. Check the actual linked owner accounts and address/unit. Matching names do not establish that two accounts are the same person.
-5. Identify the actual dues-paying property and the person’s connection to it, then check their ownership or co-ownership of each additional property. Do not extend coverage through someone whose only connection is to an inherited property. Resolve uncertain ownership or billing with the office. Use the [membership request and review process](/link/44) for a real enrollment request.
-
-Choosing a definition changes the comparison, not dues, property flags, resident links or GRIT delivery. A property whose previous household’s Member flag remains on is a separate record-review issue; it can hide the new resident’s join prompt. See [membership requests and tracking](/link/44).
-
-For welcoming a household, continue to [Welcome Visits](https://wiki.sandiahomeowners.org/link/47). For a confusing ownership or billing case, contact [office staff](mailto:office@sandiahomeowners.org). For tool access, contact [IT Help](mailto:ithelp@sandiahomeowners.org).
-
-# Use Welcome Visits for household outreach
-
-**For office staff and welcoming volunteers with approved Welcome Visits access.** Open [Welcome Visits](https://toolbox.sandiahomeowners.org/welcome-visits) from SHHA Toolbox. If access is restricted, ask [office staff](mailto:office@sandiahomeowners.org) or [IT Help](mailto:ithelp@sandiahomeowners.org). The tool tracks household welcome work separately from membership enrollment and SHS billing.
-
-## Find the right household
-
-1. Wait for the list to load. Use **Refresh list** when you need current website information.
-2. Choose **Show**. **All visits &amp; history** includes delivered entries; **To visit** hides delivered entries. Use **Needs a volunteer** or **Assigned visits** for assignment work.
-3. Search by address, name or volunteer. Check the unit and incoming household, not just the street number.
-4. Choose the **Arrival period** and date order. The default period is the past 12 months; use **Choose dates…** for a specific range.
-5. Use **Display &amp; more options** for resident type, date details and fields. New tenants can appear in the main visit list even while the owner remains linked. Unconfirmed owner additions are under **Person added / co-owners**.
-
-## Understand the arrival date and membership label
-
-- **Recorded occupancy** comes from the website’s recorded ownership/occupancy start.
-- **Estimated arrival** uses resident/address association dates. Account creation is a fallback when a link date is missing. Neither proves a move-in date.
-- **Person added / move-in unconfirmed** calls for review; a new account or added co-owner does not by itself establish a new household.
-- A committee-entered move-in date takes priority. Review **Move-in dates** when saved and website dates differ.
-
-Membership colors and **Other properties** show website records. They do not confirm payment or automatically determine visit eligibility. Before treating a household as uncovered, check whether membership extends from an actual dues-paying property through shared ownership. A connection only to an inherited property does not extend coverage onward to another co-owner’s properties. The website’s property flag does not currently capture that extension. Use [SHHA’s inherited membership rule](https://wiki.sandiahomeowners.org/link/46) for multi-property questions and [membership requests and tracking](/link/44) for enrollment.
-
-## Record the welcome work
-
-1. Set the **Volunteer** and add useful **Notes**. Use **Save edit** when the tool shows an unsaved edit; confirm it saved for the committee.
-2. Mark **Packet created** only when the welcome packet is prepared.
-3. Mark **Delivered** only after delivery. Packet creation and delivery are independent; one does not establish the other.
-4. If a visit is not needed, use the rightmost **No visit needed** checkbox. The entry moves to **Show → No visit needed**; assignments, checks and notes are retained.
-5. To restore that entry, use **Undo** in the notice or uncheck it under **No visit needed**. This decision applies to the entry, not every later household at the address.
-
-Checkbox changes save shared committee work. Read the save confirmation or error; do not assume a failed save reached other volunteers. Ask the committee lead or office if the household, visit need or packet type is uncertain.
-
-## Use the meeting and packet views
-
-**Meeting view** collapses resident details and history for discussion. Confirm the household’s homeowner/tenant bag label. Use **Bag PDF** or **Cover PDF** for one household and check the address and HOA Unit before preparing the packet.
-
-**Copy view**, **Print list** and CSV can include contact details and notes even when those fields are collapsed on screen. Keep these outputs in approved private committee storage and communication channels.
-
-**Finished?** Check the volunteer, preparation/delivery state and notes for the correct household. A delivered welcome packet does not complete membership enrollment. Send membership intent to the office through the [membership request process](/link/44).
-
-For source record corrections, use [property ownership changes](/link/37) or [manual resident and tenant additions](/link/41). Do not create another ownership change just to give a tenant an arrival date. For help, contact [office staff](mailto:office@sandiahomeowners.org) or [IT Help](mailto:ithelp@sandiahomeowners.org).

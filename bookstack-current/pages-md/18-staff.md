@@ -2,26 +2,26 @@
 
 *This page is for office staff and operations support volunteers.*
 
-When ownership is unchanged, add tenants and other residents manually. Follow [Add a resident or tenant manually](/link/41); do not use New Occupancy for those additions.
+When ownership is unchanged, add tenants and other residents manually. Follow [Add a resident or tenant manually](https://wiki.sandiahomeowners.org/link/41); do not use New Occupancy for those additions.
 
 **Any SHHA volunteer who wants their own SHHA email address may have one.** A personal address such as `first.last@sandiahomeowners.org` is available to volunteers as well as staff. Volunteers may also keep using personal email for committee messages and approved SharePoint guest access. Ask office staff for your preferred option; see [account setup and current license costs](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/sop-new-users-mailboxes-groups).
 
 For an email-address request, contact [office staff](mailto:office@sandiahomeowners.org). For setup or access problems, contact [IT Help](mailto:ithelp@sandiahomeowners.org).
 
-For the lobby display, see [Front Office Calendar (DAKboard)](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/front-office-calendar-dakboard) for sign-in, photos and SD-card recovery.
+For the lobby display, use the [front office calendar guide](/link/38). For tram pass printing or refunds, use the [kiosk guide](/link/39).
 
 ## Website records and welcome visits
 
 For a property ownership change, follow [Record a property ownership change — Office guide](https://wiki.sandiahomeowners.org/link/37). It shows the website form, printed GRIT and mailing-list setup, directory consent, and the connection to Welcome Visits.
 
-- [Add a resident or tenant manually](/link/41) — add every resident without recording another ownership change.
-- [Add a CSC, ACC or IT website volunteer](/link/42) — Settings → Administrators; IT volunteers use the legacy ITC Lead role.
-- [Resident account and preferences guide](/link/43) — explain /account versus /account/request and independent consent settings.
-- [Membership requests and tracking](/link/44) — intake routes, SHS billing and the flowchart.
+- [Add a resident or tenant manually](https://wiki.sandiahomeowners.org/link/41) — add every resident without recording another ownership change.
+- [Add a CSC, ACC or IT website volunteer](https://wiki.sandiahomeowners.org/link/42) — Settings → Administrators; IT volunteers use the legacy ITC Lead role.
+- [Resident account and preferences guide](https://wiki.sandiahomeowners.org/link/43) — explain /account versus /account/request and independent consent settings.
+- [Membership requests and tracking](https://wiki.sandiahomeowners.org/link/44) — intake routes, SHS billing and the flowchart.
 
-**Membership request queue:** check **Users → User Queue** in the website backend manually from time to time. Member Area membership requests appear as **Pending**. Open the request to see **MEMBERSHIP REQUESTED** and the **Approved / Denied** decision. Staff are instructed to coordinate with SHS and update the address; changing Is Member directly does not show that this review occurred. Email notification has not been confirmed; do not rely on an email alert. See [membership requests and tracking](/link/44) for the current handling and billing limitations.
+**Membership request queue:** check **Users → User Queue** in the website backend manually from time to time. Member Area membership requests appear as **Pending**. Open the request to see **MEMBERSHIP REQUESTED** and the **Approved / Denied** decision. Staff are instructed to coordinate with SHS and update the address; changing Is Member directly does not show that this review occurred. Email notification has not been confirmed; do not rely on an email alert. See [membership requests and tracking](https://wiki.sandiahomeowners.org/link/44) for the current handling and billing limitations.
 
-For multi-property membership questions and welcoming work, use the [Membership and outreach chapter](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/chapter/membership-and-outreach): [inherited membership definitions](https://wiki.sandiahomeowners.org/link/46) and [Welcome Visits](https://wiki.sandiahomeowners.org/link/47).
+For membership coverage and welcoming work, open [Resident services and membership](/books/shha-it-help-guide/chapter/resident-services-and-membership) for [shared-ownership coverage](/link/46) and [Welcome Visits](/link/47).
 
 ---
 
@@ -69,12 +69,24 @@ For multi-property membership questions and welcoming work, use the [Membership 
 
 <div id="bkmrk-see-also%3A-sop%3A-leade">**See also:** [SOP: Leadership transition for role inbox](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/m365-email-groups-role-inboxes-responsibilities)</div>---
 
-<a id="bkmrk--14"></a>
+## Open a colleague's mailbox in Outlook
+
+Use this procedure when IT has already granted your SHHA account access to a colleague's mailbox for office coverage.
+
+1. Open [Outlook on the web](https://outlook.office.com/mail/) and sign in with **your own SHHA account**.
+2. Select your profile picture or initials in the top right and choose **Open another mailbox**.
+3. Enter your colleague's SHHA email address and choose **Open**. Outlook opens a separate window or tab. Check the mailbox name before working in it.
+
+If only a folder was shared with you, use **Add shared folder or mailbox** in Outlook's folder list and expand **Shared with me**. The [Outlook FAQ](https://wiki.sandiahomeowners.org/link/19#bkmrk--14) shows where to find that menu. If Outlook denies access, ask [IT Help](mailto:ithelp@sandiahomeowners.org) to verify which mailbox or folder your account can open. Sending from the colleague's address requires separate permission.
+
+---
+
+<a id="bkmrk--15"></a>
 
 ## Staff Reminders
 
 - Most volunteers do not need paid licenses.
-- For committee files, send the committee site address, folder and file name. Follow the [SharePoint guide](/link/7) rather than Share or Copy link.
+- For committee files, send the committee site address, folder and file name. Follow the [SharePoint guide](https://wiki.sandiahomeowners.org/link/7) rather than Share or Copy link.
 - Committee files belong in the committee SharePoint Documents library. A copied link does not replace approved access permissions.
 
 ### Related Pages
@@ -83,7 +95,7 @@ For multi-property membership questions and welcoming work, use the [Membership 
 - [FAQ](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/faq)
 - [Quick Reference](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/quick-reference)
 - [M365 Email Groups &amp; Roles](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/m365-email-groups-role-inboxes-responsibilities)
-- [Specialty Topics](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/systems-inventory)
+- [Systems inventory](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/systems-inventory)
 
 ## Create a survey or RSVP
 
