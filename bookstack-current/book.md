@@ -12,7 +12,7 @@ For anyone looking for a link, committee address or SHHA tool. Open the [directo
 
 ## Public tools
 
-<div class="callout info" id="bkmrk-open-to-everyone.-no" style="padding:0.85rem 1rem;">**Open to everyone. No sign-in needed.**
+<div class="rounded" id="bkmrk-open-to-everyone.-no" style="padding:0.85rem 1rem;border:1px solid #94b1ca;background-color:rgba(71,132,178,0.12);">**Open to everyone. No sign-in needed.**
 
 <div class="grid third" id="bkmrk-what-you-needwhere-t-1"><span aria-hidden="true" style="font-size:1.5rem;line-height:1.4;">📊</span>  
 **[Membership &amp; communication dashboard](https://dashboard.sandiahomeowners.org/)**  
@@ -38,9 +38,11 @@ Each committee has its own SharePoint site for storing documents, meeting minute
 
 Sending files to a volunteer who uses personal email? Follow the [SharePoint screenshot guide](https://wiki.sandiahomeowners.org/link/7). Use the committee site address above, folder and file name. **Do not use the file’s Share or Copy link button.**
 
-<p class="callout info">![Heidi the opossum](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-12/c6At2MmylVP3GHvq-heidi-opossum.png)**[Ask Heidi!](https://toolbox.sandiahomeowners.org/.auth/login/aad?post_login_redirect_uri=%2Fask-the-wiki)**  
+## Ask Heidi
+
+![Heidi the opossum](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-12/c6At2MmylVP3GHvq-heidi-opossum.png)**[Open Ask Heidi](https://toolbox.sandiahomeowners.org/.auth/login/aad?post_login_redirect_uri=%2Fask-the-wiki)**  
 Get step-by-step help from the SHHA Wiki chatbot. Try “How do I find my committee’s SharePoint files?”  
-Microsoft sign-in required. Use your SHHA account or the account SHHA invited.</p>
+Microsoft sign-in required. Use your SHHA account or the account SHHA invited.
 
 **Bookmark [wiki.sandiahomeowners.org](https://wiki.sandiahomeowners.org/).** This is the everyday SHHA directory.
 
