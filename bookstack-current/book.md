@@ -14,7 +14,7 @@ For anyone looking for a link, committee address or SHHA tool. Open the [directo
 
 <div class="callout info" id="bkmrk-open-to-everyone.-no" style="padding:0.85rem 1rem;">**Open to everyone. No sign-in needed.**
 
-<div id="bkmrk-what-you-needwhere-t-1" style="display:flex;flex-wrap:wrap;gap:0.65rem;"><span aria-hidden="true" style="font-size:1.5rem;line-height:1.4;">📊</span>  
+<div class="grid third" id="bkmrk-what-you-needwhere-t-1"><span aria-hidden="true" style="font-size:1.5rem;line-height:1.4;">📊</span>  
 **[Membership &amp; communication dashboard](https://dashboard.sandiahomeowners.org/)**  
 See membership totals and how far SHHA’s updates reach.
 
