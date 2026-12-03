@@ -1,14 +1,26 @@
 # Quick Links & Directory
 
-<p class="callout info">![Heidi the opossum](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-12/c6At2MmylVP3GHvq-heidi-opossum.png)**[Ask Heidi!](https://toolbox.sandiahomeowners.org/.auth/login/aad?post_login_redirect_uri=%2Fask-the-wiki)**  
-Get step-by-step help from the SHHA Wiki chatbot. Try “How do I find my committee’s SharePoint files?”  
-Microsoft sign-in required. Use your SHHA account or the account SHHA invited.</p>
+**New here?** [Choose your starting point](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/overview) or [browse all wiki chapters](/books/shha-it-help-guide). For an access problem, contact [IT Help](mailto:ithelp@sandiahomeowners.org).
 
-**Who this is for:** staff and volunteers looking for everyday links. New here? [Choose your starting point](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/overview) or [browse all wiki chapters](/books/shha-it-help-guide). For an access problem, contact [IT Help](mailto:ithelp@sandiahomeowners.org).
+## Public tools
 
-**Bookmark [wiki.sandiahomeowners.org](https://wiki.sandiahomeowners.org/).** This is the everyday SHHA directory.
+<div class="callout info" id="bkmrk-open-to-everyone.-no" style="padding:0.85rem 1rem;">**Open to everyone. No sign-in needed.**
 
-## SharePoint Sites (Committee Document Libraries)
+<div id="bkmrk-what-you-needwhere-t-1" style="display:flex;flex-wrap:wrap;gap:0.65rem;"><span aria-hidden="true" style="font-size:1.5rem;line-height:1.4;">📊</span>  
+**[Membership &amp; communication dashboard](https://dashboard.sandiahomeowners.org/)**  
+See membership totals and how far SHHA’s updates reach.
+
+<span aria-hidden="true" style="font-size:1.5rem;line-height:1.4;">🗺️</span>  
+**[Neighborhood map](https://sandia-heights-homeowners-association.github.io/SHHA-map/)**  
+Explore Sandia Heights boundaries and map layers.
+
+<span aria-hidden="true" style="font-size:1.5rem;line-height:1.4;">📰</span>  
+**[Submit to the GRIT](https://sandiaheightsgrit.app/)**  
+Send news, stories or photos to the neighborhood newsletter.
+
+</div>[More about SHHA’s online tools](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/public-utilities-and-shha-toolbox)
+
+</div>## SharePoint Sites (Committee Document Libraries)
 
 Each committee has its own SharePoint site for storing documents, meeting minutes, and work products. Click the link for your committee below.
 
@@ -18,15 +30,15 @@ Each committee has its own SharePoint site for storing documents, meeting minute
 
 Sending files to a volunteer who uses personal email? Follow the [SharePoint screenshot guide](https://wiki.sandiahomeowners.org/link/7). Use the committee site address above, folder and file name. **Do not use the file’s Share or Copy link button.**
 
+<p class="callout info">![Heidi the opossum](https://wiki.sandiahomeowners.org/uploads/images/gallery/2026-12/c6At2MmylVP3GHvq-heidi-opossum.png)**[Ask Heidi!](https://toolbox.sandiahomeowners.org/.auth/login/aad?post_login_redirect_uri=%2Fask-the-wiki)**  
+Get step-by-step help from the SHHA Wiki chatbot. Try “How do I find my committee’s SharePoint files?”  
+Microsoft sign-in required. Use your SHHA account or the account SHHA invited.</p>
+
+**Bookmark [wiki.sandiahomeowners.org](https://wiki.sandiahomeowners.org/).** This is the everyday SHHA directory.
+
 ## Login Links
 
 <table id="bkmrk-what-you-needwhere-t"><thead><tr><th>What you need</th><th>Where to go</th><th>Who uses it</th></tr></thead><tbody><tr><td>Email (anyone with a licensed SHHA mailbox)</td><td>[Outlook for SHHA email](https://outlook.office.com/)</td><td>Volunteers, officers and staff with SHHA mailboxes</td></tr><tr><td>OneDrive / personal files</td><td>[onedrive.com](https://onedrive.com)</td><td>Licensed users</td></tr><tr><td>Admin console (manage users &amp; groups)</td><td>[admin.microsoft.com](https://admin.microsoft.com)</td><td>IT admins only</td></tr><tr><td>Committee files (SharePoint)</td><td>See [SharePoint Sites](#bkmrk-sharepoint-sites-%28co) above</td><td>All volunteers</td></tr><tr><td>Create surveys, RSVPs and polls</td><td>[Google Forms — preferred](https://forms.google.com); [Microsoft Forms — alternative](https://forms.microsoft.com)</td><td>Office and authorized form creators; see the [forms and results-sharing guide](https://wiki.sandiahomeowners.org/link/48)</td></tr></tbody></table>
-
-## Public utilities
-
-<table id="bkmrk-what-you-needwhere-t-1"><thead><tr><th>What you need</th><th>Where to go</th></tr></thead><tbody><tr><td>Membership and communication statistics</td><td>[Public dashboard](https://dashboard.sandiahomeowners.org/) — totals, communication reach and a one-page report; no login.</td></tr><tr><td>Neighborhood map</td><td>[Open the map](https://sandia-heights-homeowners-association.github.io/SHHA-map/) — neighborhood layers, legends and public layer data; no login.</td></tr><tr><td>Submit to the GRIT</td><td>[GRIT submission forms](https://sandiaheightsgrit.app/) — contributions, photographs and current guidelines; no login for public forms.</td></tr></tbody></table>
-
-See [Public Utilities and SHHA Toolbox](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/public-utilities-and-shha-toolbox) for what each tool does.
 
 <small>**Staff and authorized volunteers:** [sign in to SHHA Toolbox](https://toolbox.sandiahomeowners.org/.auth/login/aad?post_login_redirect_uri=%2Ftools) for office tools, including Email Reminders. Access is approved per tool; the former standalone reminders address is retired.</small>
 
