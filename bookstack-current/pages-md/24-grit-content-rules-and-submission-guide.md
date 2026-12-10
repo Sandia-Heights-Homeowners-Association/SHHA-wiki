@@ -97,3 +97,9 @@ For complete details about publication, editing, and contributor rights, read th
 ## Ready to contribute?
 
 **[Submit through the GRIT portal](https://sandiaheightsgrit.app/)**, or ask the [GRIT editor](mailto:griteditor@sandiahomeowners.org) for help. For policy questions, contact the [Communications &amp; Publications Committee](https://www.sandiahomeowners.org/association/committees/communications-publications-committee).
+
+## IT administration
+
+The submission portal runs separately from Toolbox. Neon PostgreSQL holds submission records and photo references. Private Azure Blob storage holds the photo files. Cloudflare Turnstile checks public form submissions and Resend handles configured confirmation email. Verify the live form and photo access after changes, and back up both the records and the files.
+
+[Private GRIT portal deployment guide](https://github.com/Sandia-Heights-Homeowners-Association/grit-newsletter/blob/main/DEPLOYMENT.md) · [IT handover](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/it-infrastructure-and-handover) · [All Toolbox guides](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/public-utilities-and-shha-toolbox)

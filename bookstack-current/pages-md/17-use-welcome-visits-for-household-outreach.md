@@ -1,6 +1,6 @@
 # Use Welcome Visits for household outreach
 
-**For office staff and welcoming volunteers with approved Welcome Visits access.** Open [Welcome Visits](https://toolbox.sandiahomeowners.org/welcome-visits) from SHHA Toolbox. If access is restricted, ask [office staff](mailto:office@sandiahomeowners.org) or [IT Help](mailto:ithelp@sandiahomeowners.org). The tool tracks household welcome work separately from membership enrollment and SHS billing.
+**For office staff and welcoming volunteers with approved Welcome Visits access.** Open [Welcome Visits](https://toolbox.sandiahomeowners.org/.auth/login/aad?post_login_redirect_uri=%2Fwelcome-visits) from SHHA Toolbox. If access is restricted, ask [office staff](mailto:office@sandiahomeowners.org) or [IT Help](mailto:ithelp@sandiahomeowners.org). The tool tracks household welcome work separately from membership enrollment and SHS billing.
 
 ## Find the right household
 
@@ -38,3 +38,9 @@ Checkbox changes save shared committee work. Read the save confirmation or error
 **Finished?** Check the volunteer, preparation/delivery state and notes for the correct household. A delivered welcome packet does not complete membership enrollment. Send membership intent to the office through the [membership request process](/link/44).
 
 For source record corrections, use [property ownership changes](/link/37) or [manual resident and tenant additions](/link/41). Do not create another ownership change just to give a tenant an arrival date. For help, contact [office staff](mailto:office@sandiahomeowners.org) or [IT Help](mailto:ithelp@sandiahomeowners.org).
+
+## IT administration
+
+The website is the source of resident links and recorded occupancy. Toolbox keeps assignments, delivery checks, notes and overrides in separate private visit records. A refresh preserves committee work and prior households. Visit state and the separately maintained packet library need explicit recovery coverage. Authorized covenant replacements are matched by HOA unit, and personalized packet PDFs are generated on demand.
+
+[Private Toolbox maintainer guide](https://github.com/Sandia-Heights-Homeowners-Association/SHHA-toolbox/blob/main/docs/staff-workflows.md) · [IT handover](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/it-infrastructure-and-handover)

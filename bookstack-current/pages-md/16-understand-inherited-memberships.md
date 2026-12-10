@@ -20,6 +20,8 @@ The website does not currently apply shared-ownership coverage. It records each 
 
 ## Toolbox comparison definitions
 
+Other Toolbox screens can show **Associated member** when one or more co-owner links lead to a property marked Member. This is a cue to review. The rule above still requires a direct shared owner with the actual dues-paying property.
+
 Use **Shared ownership** as the starting comparison, then check the actual dues-paying source within each group. The tool can group a chain more broadly than SHHA’s coverage rule. It retains Individual properties and Identical ownership as alternative comparisons; no comparison result updates website records or verifies SHS billing.
 
 <table id="bkmrk-definitionwhat-it-gr"><thead><tr><th>Definition</th><th>What it groups</th><th>Separate comparison example</th></tr></thead><tbody><tr><td>Individual properties</td><td>Each property is a separate membership unit.</td><td>Counts X, Y and Z as three separate units.</td></tr><tr><td>Identical ownership</td><td>Properties group only when their complete lists of linked owners match.</td><td>Alice owns X and Y. Alice and Bob own Z. X and Y group together; Z stays separate: two units.</td></tr><tr><td>Shared ownership</td><td>Properties group through a common linked owner, including connected chains of co-owners.</td><td>The same X, Y and Z group together through Alice: one unit.</td></tr></tbody></table>

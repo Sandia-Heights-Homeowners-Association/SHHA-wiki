@@ -1,12 +1,12 @@
 # SHHA Reminders
 
-**Who this is for:** staff and volunteers with approved Reminders access. Start by checking the event in its calendar, then open [SHHA Toolbox](https://toolbox.sandiahomeowners.org/.auth/login/aad?post_login_redirect_uri=%2Ftools) and choose Reminders.
+**Who this is for:** staff and volunteers with approved Reminders access. Start by checking the event in its calendar, then open [SHHA Toolbox](https://toolbox.sandiahomeowners.org/.auth/login/aad?post_login_redirect_uri=%2Ftools) and choose **Calendar-Based Email Reminders**.
 
 Sign in with your approved SHHA Microsoft account or invited personal-email identity. An SHHA email suffix is not required. Tool access is separate from sign-in; contact IT Help if the card is Restricted.
 
 ## Check the event in the right calendar
 
-1. **Board meetings:** the Office organizer creates or edits the Teams/Outlook meeting and invites `admin@sandiahomeowners.org`, including updates and cancellations. That address receives invitations; staff do not maintain duplicate meeting dates there.
+1. **Board and committee meetings:** check the event’s source in Reminders. For an Outlook/Teams event, have its organizer update the original meeting and send the update to the calendar used by Toolbox. For the Google-to-Teams workflow, edit the source event in its approved Google calendar, then review its private Teams meeting link in Toolbox.
 2. **GRIT deadlines:** staff maintain the selected deadline in SHHA’s public Google calendar and mark it Free so it does not reserve the room. The submission guide maintains the publication deadline policy.
 3. Refresh the calendars in Reminders when needed. The tool imports dates; calendar invitation text does not create or authorize a reminder.
 
@@ -31,3 +31,15 @@ Canceled occurrences do not send. A successful send is not repeated just because
 For an email-address request, contact [office staff](mailto:office@sandiahomeowners.org). For setup or access problems, contact [IT Help](mailto:ithelp@sandiahomeowners.org).
 
 Return to [the Toolbox guide](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/public-utilities-and-shha-toolbox). IT maintainers should use [IT Infrastructure and Handover](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/it-infrastructure-and-handover) and the private operating guide.
+
+## Send a one-time reminder
+
+1. Choose **Send one-time reminder** and select the exact event.
+2. Review the event, recipients, sender and message. Confirm when you intend to send immediately.
+3. Check **Delivery history** for the submission result. The recurring setup continues on its own schedule.
+
+## IT administration
+
+Microsoft calendars, the configured Google calendar and approved private feeds provide event data. The separate Teams meetings workflow can create private Microsoft meetings for approved Google events. Confirm the event source, feed access and organizer in the app. Back up reminder setups, event links and delivery history together. Check sending and scheduler status, the correct calendar’s refresh, and Exchange message trace for an uncertain send.
+
+[Private Toolbox maintainer guide](https://github.com/Sandia-Heights-Homeowners-Association/SHHA-toolbox/blob/main/docs/calendar-teams.md) · [Operational status](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/operational-status)

@@ -101,50 +101,71 @@ Use [Create forms surveys and RSVPs](https://wiki.sandiahomeowners.org/link/48) 
 
 # Public Utilities and SHHA Toolbox
 
-**For neighbors using public resources and for staff and volunteers doing SHHA work.** Find public resources on the [SHHA Toolbox homepage](https://toolbox.sandiahomeowners.org/) or use [Microsoft sign-in](https://toolbox.sandiahomeowners.org/.auth/login/aad?post_login_redirect_uri=%2Ftools) to open the Toolbox’s **Internal tools**.
+**Who this is for** · neighbors, volunteers, staff and IT maintainers. Choose the guide for the job you need to do. Each guide explains where to start and what IT needs to maintain.
 
 ## Public utilities
 
-- [Statistics Dashboard](https://dashboard.sandiahomeowners.org/) shows membership trends, email-list totals and communication coverage. You can download a one-page summary.
-- [SHHA wiki](https://wiki.sandiahomeowners.org/) has guides for staff, volunteers and IT. Anyone can read them.
-- [GRIT submissions](https://sandiaheightsgrit.app/) accepts newsletter contributions and photos. See the [GRIT submission guide](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/grit-content-rules-and-submission-guide) for preparation and deadlines.
-- [Neighborhood map](https://sandia-heights-homeowners-association.github.io/SHHA-map/) shows units, neighborhood areas and map layers.
+Find these links on the [Toolbox homepage](https://toolbox.sandiahomeowners.org/). The two Google searches require a Google sign-in.
 
-The Toolbox also links to two NotebookLM searches. Sign in with a personal Google account to use them.
+- **[Statistics Dashboard](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/statistics-dashboard)** — See neighborhood-wide membership and communication totals and download a one-page report.
+- **[SHHA wiki](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/shha-wiki)** — Find SHHA procedures and learn how to maintain the live help guide.
+- **[GRIT submissions](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/grit-content-rules-and-submission-guide)** — Send newsletter contributions and photographs to the GRIT.
+- **[Neighborhood map](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/neighborhood-map)** — Explore neighborhood boundaries, units and public map layers.
 
-- [ACC Design Guidelines Search](https://notebook.google.com/notebook/7d292bfd-74e7-4e21-8726-2ac1159c00bc)
-- [Covenants Search](https://notebook.google.com/notebook/7b81f817-fcd4-4c6e-869b-2cce37ca9220)
+- **[ACC Design Guidelines Search](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/acc-design-guidelines-search)** — Ask questions about SHHA architectural design guidance and check the cited source.
+- **[Covenants Search](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/covenants-search)** — Find a possible covenant passage and check it against the official document for your unit.
 
 ## Open the signed-in Toolbox
 
-1. Use [Microsoft sign-in for SHHA Toolbox](https://toolbox.sandiahomeowners.org/.auth/login/aad?post_login_redirect_uri=%2Ftools). Use your SHHA Microsoft account or the same personal email address SHHA invited. An SHHA mailbox is optional.
-2. After signing in, find **Internal tools**. Select a card marked **Private · Available**. If a card is gray and says **Restricted**, ask [IT Help](mailto:ithelp@sandiahomeowners.org) to check your access to that tool.
-3. To return from a tool, use **All tools** where it appears, or select **SHHA Toolbox** in the header.
+1. Use [Microsoft sign-in for SHHA Toolbox](https://toolbox.sandiahomeowners.org/.auth/login/aad?post_login_redirect_uri=%2Ftools) with your SHHA account or the same email address SHHA invited.
+2. Find **Internal tools** and select a card marked **Private · Available**. A gray **Restricted** card means your current account lacks that tool’s access.
+3. Use **All tools** or the **SHHA Toolbox** heading to return to the tool list.
 
 Website administration, committee SharePoint and GRIT editorial access are managed separately. Use [Quick Links &amp; Directory](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/quick-links-directory) to open your committee site.
 
-## Choose the task
+## Choose an internal tool
 
-### Ask Heidi!
+### [Ask Heidi!](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/ask-heidi)
 
-Open **Ask Heidi!** at the top of **Internal tools** to ask how to do something at SHHA. The chatbot uses the published wiki and links to its sources. Try asking how to find your committee’s SharePoint files. If you use **Draft a reply**, remove personal details, passwords and sign-in codes before pasting the inquiry and review the draft before sending it yourself.
+Find answers in the public wiki or get a draft reply for a common SHHA question.
 
-<table id="bkmrk-tooluse-it-forfirst-"><thead><tr><th scope="col">Tool</th><th scope="col">What to do</th></tr></thead><tbody><tr><th colspan="2" scope="rowgroup">Homeowner Database</th></tr><tr><th scope="row">Addresses &amp; People</th><td>Start with **Simple search** to find an address or person. Use **Quick checks** for ready-made searches and **Advanced** for more detail, as your access allows. See [inherited memberships](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/understand-inherited-memberships) when reviewing ownership across properties.</td></tr><tr><th scope="row">Database Health</th><td>Select **Load database** to see potential issues such as missing contact details or records that need review. Open the linked record in **Addresses &amp; People** for context. Authorized staff make any confirmed corrections in website administration.</td></tr><tr><th scope="row">SHS Billing Reconciliation</th><td>Compare Sandia Heights Services (SHS) billing with SHHA membership. Start with a saved import or choose **New SHS import** for an approved report. Check the report date and match the properties before reviewing membership or contact differences. Use [membership requests and tracking](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/membership-requests-and-tracking) for office follow-up.</td></tr></tbody><tbody><tr><th colspan="2" scope="rowgroup">Microsoft 365 &amp; Communications</th></tr><tr><th scope="row">Invite Volunteers to Microsoft</th><td>Check the volunteer’s personal email address and approved Microsoft groups. Select **Preview email** and confirm the details before sending the invitation. If the volunteer requests an SHHA mailbox, follow the [account setup guide](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/sop-new-users-mailboxes-groups).</td></tr><tr><th scope="row">Calendar-Based Email Reminders</th><td>Use the [scheduled reminders guide](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/shha-reminders) to review and activate future emails. To send an extra email now, choose **Send one-time reminder**, select the imported event, and review the recipients and message before sending. Check **Delivery history** for the result. The existing schedule continues separately.</td></tr><tr><th scope="row">Automatic Welcome and Group Membership Emailer</th><td>Review automatic welcome emails and Microsoft group notices. Check **Recent emails** before retrying a message. For an optional one-time roster, preview the email and recipients before sending. Manage group membership in Microsoft 365.</td></tr></tbody><tbody><tr><th colspan="2" scope="rowgroup">Productivity &amp; Reference</th></tr><tr><th scope="row">Printed Directory</th><td>Choose **Load information from database**, select a section and preview its first PDF page before downloading it. The printed directory follows residents’ information-sharing choices.</td></tr><tr><th scope="row">Welcome Visits</th><td>Use the [Welcome Visits guide](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/use-welcome-visits-for-household-outreach) to review recent move-ins, assign visits and record packet preparation and delivery. Check whether the arrival date is recorded or estimated before following up.</td></tr><tr><th scope="row">Bulk Emailer</th><td>Import the intended recipients and prepare a personalized message or scheduled campaign. Review the messages, recipients, sender and timing before approving delivery.</td></tr></tbody></table>
+### Homeowner database
 
-## Understand automatic group notices
+- **[Addresses &amp; People](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/addresses-people)** — Find an address or person and use saved searches to review records.
+- **[Database Health](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/database-health)** — Find missing contact information, possible duplicate accounts and other records to review.
+- **[SHS Billing Reconciliation](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/shs-billing-reconciliation)** — Compare Sandia Heights Services billing with SHHA’s website records and track follow-up.
+- **[County address reconciliation](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/county-address-reconciliation)** — Compare county site addresses with SHHA property records and prepare webmaster recommendations.
 
-1. Make membership changes in Microsoft 365. The emailer picks up group changes automatically.
-2. Check **Mailing-list timing**. **Instant** sends notices as changes are picked up. **Daily digest** combines the day’s net changes. **Off** pauses automatic emails to that list while monitoring continues. Removal notices and one-time updates have separate controls.
-3. Use **Recent emails** to check submission status. If a send is unconfirmed, ask IT Help to check before you send again.
-4. For an optional one-time roster, open **Send a one-time update** and review the preview and recipients. Confirm only when you are ready to send the email.
+### Microsoft 365 and communications
 
-## Help and next steps
+- **[Invite Volunteers to Microsoft](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/invite-volunteers-to-microsoft)** — Invite an external volunteer to use their own email for SHHA Microsoft access.
+- **[Audit Volunteers &amp; Mailing Lists](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/audit-volunteers-mailing-lists)** — Review Microsoft group rosters, accounts and shared mailbox delegates.
+- **[Calendar-Based Email Reminders](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/shha-reminders)** — Review, activate and troubleshoot scheduled or one-time reminder emails.
 
-Toolbox administrators can check tool access in **Permissions Manager** and review service and sending status in **Operational status**. Keep resident information and downloaded reports in the approved protected systems.
+### Productivity and reference
 
-For an email-address request, contact [office staff](mailto:office@sandiahomeowners.org). For setup or access problems, contact [IT Help](mailto:ithelp@sandiahomeowners.org).
+- **[Printed Directory](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/printed-directory)** — Preview and print the resident directory using the recorded listing preferences.
+- **[Welcome Visits](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/use-welcome-visits-for-household-outreach)** — Find incoming households, assign visits and record packet delivery.
+- **[Bulk Emailer](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/bulk-emailer)** — Prepare a reviewed batch of personalized office email and track delivery.
+- **[GRIT Distribution](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/grit-distribution)** — Prepare the monthly printed GRIT address list for the printer.
 
-IT maintainers can start with [IT Infrastructure and Handover](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/it-infrastructure-and-handover).
+### Automatic group notices
+
+[Automatic welcome and group emails](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/automatic-welcome-and-group-emails) is available under **Email settings** in [Audit Volunteers &amp; Mailing Lists](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/audit-volunteers-mailing-lists).
+
+## Check membership labels before using a report
+
+Toolbox can mark a property **Associated member** through a chain of co-owners. For SHHA coverage, check that the property shares an owner directly with a property that actually pays dues. See [the membership rule and an example](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/understand-inherited-memberships). This can affect the required membership audit and the printed GRIT audience. Confirm the actual properties with the office before acting on those results.
+
+## Administration and help
+
+- **[Permissions Manager](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/permissions-manager)** — Review the Toolbox’s saved access rules for tools, groups and individuals.
+- **[Operational status](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/operational-status)** — Check background jobs, sending controls, wiki freshness and backup results.
+- **[Parcel reconciliation archive](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/parcel-reconciliation-archive)** — Understand the earlier parcel migration workspace and where current address review happens.
+
+Ask [office staff](mailto:office@sandiahomeowners.org) about office procedures or [IT Help](mailto:ithelp@sandiahomeowners.org) about access and setup.
+
+Browse the [Toolbox guides chapter](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/chapter/shha-toolbox-guides) or open [IT Infrastructure and Handover](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/it-infrastructure-and-handover).
 
 # Getting Started
 
@@ -1375,6 +1396,8 @@ The website does not currently apply shared-ownership coverage. It records each 
 
 ## Toolbox comparison definitions
 
+Other Toolbox screens can show **Associated member** when one or more co-owner links lead to a property marked Member. This is a cue to review. The rule above still requires a direct shared owner with the actual dues-paying property.
+
 Use **Shared ownership** as the starting comparison, then check the actual dues-paying source within each group. The tool can group a chain more broadly than SHHA’s coverage rule. It retains Individual properties and Identical ownership as alternative comparisons; no comparison result updates website records or verifies SHS billing.
 
 <table id="bkmrk-definitionwhat-it-gr"><thead><tr><th>Definition</th><th>What it groups</th><th>Separate comparison example</th></tr></thead><tbody><tr><td>Individual properties</td><td>Each property is a separate membership unit.</td><td>Counts X, Y and Z as three separate units.</td></tr><tr><td>Identical ownership</td><td>Properties group only when their complete lists of linked owners match.</td><td>Alice owns X and Y. Alice and Bob own Z. X and Y group together; Z stays separate: two units.</td></tr><tr><td>Shared ownership</td><td>Properties group through a common linked owner, including connected chains of co-owners.</td><td>The same X, Y and Z group together through Alice: one unit.</td></tr></tbody></table>
@@ -1402,7 +1425,7 @@ For welcoming a household, continue to [Welcome Visits](https://wiki.sandiahomeo
 
 # Use Welcome Visits for household outreach
 
-**For office staff and welcoming volunteers with approved Welcome Visits access.** Open [Welcome Visits](https://toolbox.sandiahomeowners.org/welcome-visits) from SHHA Toolbox. If access is restricted, ask [office staff](mailto:office@sandiahomeowners.org) or [IT Help](mailto:ithelp@sandiahomeowners.org). The tool tracks household welcome work separately from membership enrollment and SHS billing.
+**For office staff and welcoming volunteers with approved Welcome Visits access.** Open [Welcome Visits](https://toolbox.sandiahomeowners.org/.auth/login/aad?post_login_redirect_uri=%2Fwelcome-visits) from SHHA Toolbox. If access is restricted, ask [office staff](mailto:office@sandiahomeowners.org) or [IT Help](mailto:ithelp@sandiahomeowners.org). The tool tracks household welcome work separately from membership enrollment and SHS billing.
 
 ## Find the right household
 
@@ -1440,6 +1463,12 @@ Checkbox changes save shared committee work. Read the save confirmation or error
 **Finished?** Check the volunteer, preparation/delivery state and notes for the correct household. A delivered welcome packet does not complete membership enrollment. Send membership intent to the office through the [membership request process](/link/44).
 
 For source record corrections, use [property ownership changes](/link/37) or [manual resident and tenant additions](/link/41). Do not create another ownership change just to give a tenant an arrival date. For help, contact [office staff](mailto:office@sandiahomeowners.org) or [IT Help](mailto:ithelp@sandiahomeowners.org).
+
+## IT administration
+
+The website is the source of resident links and recorded occupancy. Toolbox keeps assignments, delivery checks, notes and overrides in separate private visit records. A refresh preserves committee work and prior households. Visit state and the separately maintained packet library need explicit recovery coverage. Authorized covenant replacements are matched by HOA unit, and personalized packet PDFs are generated on demand.
+
+[Private Toolbox maintainer guide](https://github.com/Sandia-Heights-Homeowners-Association/SHHA-toolbox/blob/main/docs/staff-workflows.md) · [IT handover](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/it-infrastructure-and-handover)
 
 # Office operations
 
@@ -1833,13 +1862,13 @@ Thank you,
 
 # SHHA Reminders
 
-**Who this is for:** staff and volunteers with approved Reminders access. Start by checking the event in its calendar, then open [SHHA Toolbox](https://toolbox.sandiahomeowners.org/.auth/login/aad?post_login_redirect_uri=%2Ftools) and choose Reminders.
+**Who this is for:** staff and volunteers with approved Reminders access. Start by checking the event in its calendar, then open [SHHA Toolbox](https://toolbox.sandiahomeowners.org/.auth/login/aad?post_login_redirect_uri=%2Ftools) and choose **Calendar-Based Email Reminders**.
 
 Sign in with your approved SHHA Microsoft account or invited personal-email identity. An SHHA email suffix is not required. Tool access is separate from sign-in; contact IT Help if the card is Restricted.
 
 ## Check the event in the right calendar
 
-1. **Board meetings:** the Office organizer creates or edits the Teams/Outlook meeting and invites `admin@sandiahomeowners.org`, including updates and cancellations. That address receives invitations; staff do not maintain duplicate meeting dates there.
+1. **Board and committee meetings:** check the event’s source in Reminders. For an Outlook/Teams event, have its organizer update the original meeting and send the update to the calendar used by Toolbox. For the Google-to-Teams workflow, edit the source event in its approved Google calendar, then review its private Teams meeting link in Toolbox.
 2. **GRIT deadlines:** staff maintain the selected deadline in SHHA’s public Google calendar and mark it Free so it does not reserve the room. The submission guide maintains the publication deadline policy.
 3. Refresh the calendars in Reminders when needed. The tool imports dates; calendar invitation text does not create or authorize a reminder.
 
@@ -1864,6 +1893,18 @@ Canceled occurrences do not send. A successful send is not repeated just because
 For an email-address request, contact [office staff](mailto:office@sandiahomeowners.org). For setup or access problems, contact [IT Help](mailto:ithelp@sandiahomeowners.org).
 
 Return to [the Toolbox guide](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/public-utilities-and-shha-toolbox). IT maintainers should use [IT Infrastructure and Handover](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/it-infrastructure-and-handover) and the private operating guide.
+
+## Send a one-time reminder
+
+1. Choose **Send one-time reminder** and select the exact event.
+2. Review the event, recipients, sender and message. Confirm when you intend to send immediately.
+3. Check **Delivery history** for the submission result. The recurring setup continues on its own schedule.
+
+## IT administration
+
+Microsoft calendars, the configured Google calendar and approved private feeds provide event data. The separate Teams meetings workflow can create private Microsoft meetings for approved Google events. Confirm the event source, feed access and organizer in the app. Back up reminder setups, event links and delivery history together. Check sending and scheduler status, the correct calendar’s refresh, and Exchange message trace for an uncertain send.
+
+[Private Toolbox maintainer guide](https://github.com/Sandia-Heights-Homeowners-Association/SHHA-toolbox/blob/main/docs/calendar-teams.md) · [Operational status](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/operational-status)
 
 # Front Office Calendar (DAKboard)
 
@@ -1989,6 +2030,12 @@ For complete details about publication, editing, and contributor rights, read th
 ## Ready to contribute?
 
 **[Submit through the GRIT portal](https://sandiaheightsgrit.app/)**, or ask the [GRIT editor](mailto:griteditor@sandiahomeowners.org) for help. For policy questions, contact the [Communications &amp; Publications Committee](https://www.sandiahomeowners.org/association/committees/communications-publications-committee).
+
+## IT administration
+
+The submission portal runs separately from Toolbox. Neon PostgreSQL holds submission records and photo references. Private Azure Blob storage holds the photo files. Cloudflare Turnstile checks public form submissions and Resend handles configured confirmation email. Verify the live form and photo access after changes, and back up both the records and the files.
+
+[Private GRIT portal deployment guide](https://github.com/Sandia-Heights-Homeowners-Association/grit-newsletter/blob/main/DEPLOYMENT.md) · [IT handover](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/it-infrastructure-and-handover) · [All Toolbox guides](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/public-utilities-and-shha-toolbox)
 
 # GRIT Contributor Guide
 
@@ -2894,7 +2941,7 @@ During handover, open each existing service with the incoming administrator, con
 
 ## Systems and sources of truth
 
-<table id="bkmrk-systemresponsibility"><thead><tr><th>System</th><th>Responsibility and infrastructure</th><th>Maintained source</th></tr></thead><tbody><tr><td>Association website and resident database</td><td>The website's MariaDB database owns homeowner, property and resident-link records. Authorized website administrators make corrections there. The toolbox and public dashboard use dedicated SELECT-only access; neither is a replacement membership database.</td><td>Obtain the website maintainer's operating and recovery documentation through the office.</td></tr><tr><td>Microsoft 365</td><td>Owns mailboxes, calendars, committee groups and SharePoint files. Entra supplies Microsoft identity. The toolbox uses Microsoft Graph for calendar/group reads and approved mail delivery; it does not create a second calendar or change group membership.</td><td>Microsoft administration and the private toolbox connection/operations guide.</td></tr><tr><td>SHHA Toolbox</td><td>Node.js 24 LTS application on Azure App Service. Platform Microsoft authentication verifies identity; the app enforces separate tool grants. Operational configuration, successful-send history, queued work and authorized private review state persist outside deployed application files.</td><td>[SHHA-toolbox](https://github.com/Sandia-Heights-Homeowners-Association/SHHA-toolbox), private, deployment branch `main`.</td></tr><tr><td>Public statistics dashboard</td><td>Separate Node.js 24 LTS Azure App Service application at [dashboard.sandiahomeowners.org](https://dashboard.sandiahomeowners.org/). It reads aggregates through SELECT-only queries and generates reports in memory. It has no private staff tools, Graph mail or reminder worker.</td><td>[SHHA-dashboard](https://github.com/Sandia-Heights-Homeowners-Association/SHHA-dashboard), private, deployment branch `main`.</td></tr><tr><td>IT wiki</td><td>Upstream BookStack in an Azure App Service container, with Azure Database for MySQL and persistent Azure Files for configuration/uploads. Public reading and native BookStack Microsoft OIDC editing are separate. Preserve APP\_KEY, the database and uploaded files during upgrades or recovery.</td><td>[SHHA-wiki](https://github.com/Sandia-Heights-Homeowners-Association/SHHA-wiki), public. Local project folder: `SHHA-wiki`. Branch `main` checks tools and mirrors public content; it does not deploy the BookStack container.</td></tr><tr><td>GRIT submissions</td><td>The public site is [sandiaheightsgrit.app](https://sandiaheightsgrit.app/). Its domain still served the Vercel-hosted version at this check. The Azure migration version uses Next.js/React on Node.js 22 LTS, Neon PostgreSQL, private Azure Blob photo storage, Cloudflare Turnstile and Resend. Public-domain cutover to Azure remains separate from deploying that version.</td><td>[grit-newsletter](https://github.com/Sandia-Heights-Homeowners-Association/grit-newsletter), private. Use `azure` for the Azure deployment; `main` retains earlier source. Read its deployment guide before choosing a branch.</td></tr><tr><td>Neighborhood map</td><td>Master mapping work is done in QGIS and exported with qgis2web/OpenLayers. GitHub Pages serves the public web export. Its layers and attribute tables are public; the site does not query the homeowner database. Street tiles use OpenStreetMap; aerial imagery uses USGS. Browser filters do not make any published data private.</td><td>[SHHA-map](https://github.com/Sandia-Heights-Homeowners-Association/SHHA-map), public, publication branch `main`. Back up the master QGIS project and source GIS data separately.</td></tr></tbody></table>
+<table id="bkmrk-systemresponsibility"><thead><tr><th>System</th><th>Responsibility and infrastructure</th><th>Maintained source</th></tr></thead><tbody><tr><td>Association website and resident database</td><td>The website's MariaDB database owns homeowner, property and resident-link records. Authorized website administrators make corrections there. The toolbox and public dashboard use dedicated SELECT-only access; neither is a replacement membership database.</td><td>Obtain the website maintainer's operating and recovery documentation through the office.</td></tr><tr><td>Microsoft 365</td><td>Owns mailboxes, calendars, committee groups and SharePoint files. Entra supplies Microsoft identity. The Toolbox uses Microsoft Graph to read calendars and groups and submit approved email. [Invite Volunteers to Microsoft](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/invite-volunteers-to-microsoft) can also create invited guests and make approved committee assignments. Reminders can create approved private Teams meetings.</td><td>Microsoft administration and the private toolbox connection/operations guide.</td></tr><tr><td>SHHA Toolbox</td><td>Node.js 24 LTS application on Azure App Service. Platform Microsoft authentication verifies identity; the app enforces separate tool grants. Operational configuration, successful-send history, queued work and authorized private review state persist outside deployed application files.</td><td>[SHHA-toolbox](https://github.com/Sandia-Heights-Homeowners-Association/SHHA-toolbox), private, deployment branch `main`.</td></tr><tr><td>Public statistics dashboard</td><td>Separate Node.js 24 LTS Azure App Service application at [dashboard.sandiahomeowners.org](https://dashboard.sandiahomeowners.org/). It reads aggregates through SELECT-only queries and generates reports in memory. It has no private staff tools, Graph mail or reminder worker.</td><td>[SHHA-dashboard](https://github.com/Sandia-Heights-Homeowners-Association/SHHA-dashboard), private, deployment branch `main`.</td></tr><tr><td>IT wiki</td><td>Upstream BookStack in an Azure App Service container, with Azure Database for MySQL and persistent Azure Files for configuration/uploads. Public reading and native BookStack Microsoft OIDC editing are separate. Preserve APP\_KEY, the database and uploaded files during upgrades or recovery.</td><td>[SHHA-wiki](https://github.com/Sandia-Heights-Homeowners-Association/SHHA-wiki), public. Local project folder: `SHHA-wiki`. Branch `main` checks tools and mirrors public content; it does not deploy the BookStack container.</td></tr><tr><td>GRIT submissions</td><td>The public site is [sandiaheightsgrit.app](https://sandiaheightsgrit.app/). Its domain still served the Vercel-hosted version at this check. The Azure migration version uses Next.js/React on Node.js 22 LTS, Neon PostgreSQL, private Azure Blob photo storage, Cloudflare Turnstile and Resend. Public-domain cutover to Azure remains separate from deploying that version.</td><td>[grit-newsletter](https://github.com/Sandia-Heights-Homeowners-Association/grit-newsletter), private. Use `azure` for the Azure deployment; `main` retains earlier source. Read its deployment guide before choosing a branch.</td></tr><tr><td>Neighborhood map</td><td>Master mapping work is done in QGIS and exported with qgis2web/OpenLayers. GitHub Pages serves the public web export. Its layers and attribute tables are public; the site does not query the homeowner database. Street tiles use OpenStreetMap; aerial imagery uses USGS. Browser filters do not make any published data private.</td><td>[SHHA-map](https://github.com/Sandia-Heights-Homeowners-Association/SHHA-map), public, publication branch `main`. Back up the master QGIS project and source GIS data separately.</td></tr></tbody></table>
 
 The toolbox, dashboard and Azure newsletter version currently share existing Azure compute, with separate applications, settings and deployments. The wiki uses its own plan, database and file storage. Confirm subscriptions, resources, network configuration and current costs in the protected repository/cloud inventory; a public URL or repository name is not a complete deployment specification.
 
@@ -2912,7 +2959,7 @@ InMotion provides the authoritative DNS zone for `sandiahomeowners.org` at this 
 
 ## Microsoft login and permission boundaries
 
-The toolbox uses Azure App Service Authentication and its independent group/user grants. A Microsoft sign-in or committee membership does not automatically grant resident-data access. Invited guests can use their own personal email identity in the SHHA tenant without an SHHA email suffix.
+The toolbox uses Azure App Service Authentication and its independent group/user grants. Saved Toolbox grants control tool and resident-data access. Some tools are available to all verified SHHA members and invited guests. See [Permissions Manager](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/permissions-manager) for the saved policy and controls. Invited guests can use their own personal email identity in the SHHA tenant without an SHHA email suffix.
 
 BookStack uses its own native OIDC registration and page/role permissions. Do not apply toolbox authentication rules to the wiki: public reading must remain available while edits stay attributed to signed-in people. The GRIT editor uses its own protected editorial access rather than toolbox Microsoft grants.
 
@@ -3668,3 +3715,445 @@ This is a backend login. A resident account under Users, a committee mailing-lis
 6. Arrange any separate committee email, SharePoint or Microsoft access through [the account/group SOP](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/sop-new-users-mailboxes-groups). A backend account does not supply those services.
 
 Need help? Contact <office@sandiahomeowners.org> for resident records and membership, or [IT Help](mailto:ithelp@sandiahomeowners.org) for technical access. Return to [the Staff guide](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/staff).
+
+# SHHA Toolbox guides
+
+For anyone using or maintaining an SHHA tool. Start with the [Toolbox guide](https://wiki.sandiahomeowners.org/link/34) to choose a task. Each page gives the everyday steps and the information IT needs to maintain the tool.
+
+Existing guides also cover [Calendar-Based Email Reminders](https://wiki.sandiahomeowners.org/link/6), [Welcome Visits](https://wiki.sandiahomeowners.org/link/47) and [GRIT submissions](https://wiki.sandiahomeowners.org/link/33).
+
+# Statistics Dashboard
+
+**Who this is for** · Neighbors, office staff and Board members looking for published totals.
+
+[Open Statistics Dashboard](https://dashboard.sandiahomeowners.org/). Anyone can view it.
+
+## Read and share the figures
+
+1. Start with the current membership or reach figures. Open the **?** near a section to see what its counts include.
+2. Use the inherited-membership view to review estimated coverage and compare printed GRIT mailing scenarios. Confirm actual print preferences for mailing work.
+3. Download the one-page PDF from the dashboard. Keep the report date and definitions with the figures when sharing them.
+
+A membership flag records a website setting. Use SHS billing and the office’s review process to confirm dues. People can appear on more than one mailing list.
+
+## IT administration
+
+SHHA-dashboard is a separate Azure App Service with its own release workflow. It reads approved aggregates from the website database using a read-only account. Historical charts and the PDF have the same public-data boundary as the page. After a release, verify the expected revision, open public figures and the PDF signed out, and confirm that the reports show aggregates only.
+
+[Private dashboard repository](https://github.com/Sandia-Heights-Homeowners-Association/SHHA-dashboard/blob/main/README.md) · [IT handover](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/it-infrastructure-and-handover)
+
+## Help and next steps
+
+[Understand inherited memberships](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/understand-inherited-memberships) · [GRIT Distribution](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/grit-distribution) · [All Toolbox guides](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/public-utilities-and-shha-toolbox) · [IT Help](mailto:ithelp@sandiahomeowners.org)
+
+# SHHA wiki
+
+**Who this is for** · Anyone looking for SHHA instructions and approved editors maintaining them.
+
+[Open the SHHA wiki](https://wiki.sandiahomeowners.org/). Reading is public.
+
+## Find or update a guide
+
+1. Use **Quick Links &amp; Directory** for day-to-day links, or start with the reader routes on **Overview**.
+2. Search for the task or select the book to browse chapters. Use the named help contact on the page if you get stuck.
+3. Approved editors sign in with their own Microsoft identity, open the existing page and choose **Edit**. Save, then check the live page and its links in a signed-out window.
+
+## IT administration
+
+Azure BookStack is the content source. Its database, uploaded files and configuration need their own recovery plan. The SHHA-wiki GitHub workflow exports only public pages. Preserve the existing page when updating a guide so its ID link survives title and location changes. Check visibility before publishing and use the public sync run to verify the mirror.
+
+[Wiki editing and sync instructions](https://github.com/Sandia-Heights-Homeowners-Association/SHHA-wiki/blob/main/README.md) · [IT handover](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/it-infrastructure-and-handover)
+
+## Help and next steps
+
+[Choose a starting point](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/overview) · [Quick Links &amp; Directory](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/quick-links-directory) · [All Toolbox guides](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/public-utilities-and-shha-toolbox) · [IT Help](mailto:ithelp@sandiahomeowners.org)
+
+# Neighborhood map
+
+**Who this is for** · Neighbors, volunteers and staff looking for places or boundaries.
+
+[Open the neighborhood map](https://sandia-heights-homeowners-association.github.io/SHHA-map/). Anyone can view it.
+
+## Find a place
+
+1. Search for the address or pan and zoom to the area.
+2. Open the layer list to show the boundaries or features you need. Read the legend for colors and symbols. Select a feature for its published attributes.
+3. Use **Fit neighborhood** to return to the whole area. For a governing boundary or parcel decision, confirm the relevant official record with the office.
+
+## IT administration
+
+The public SHHA-map repository publishes a static QGIS export on GitHub Pages. Back up the master QGIS project and source geographic files separately. Review the approved fields before exporting a layer, then verify the deployed search, layers and map attribution signed out. Anyone can download published layer attributes. Website homeowner records are outside this map’s data sources.
+
+[Map maintenance guide](https://github.com/Sandia-Heights-Homeowners-Association/SHHA-map/blob/main/docs/maintenance.md)
+
+## Help and next steps
+
+[All Toolbox guides](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/public-utilities-and-shha-toolbox) · [office staff](mailto:office@sandiahomeowners.org)
+
+# ACC Design Guidelines Search
+
+**Who this is for** · Homeowners and Architectural Control Committee volunteers checking design guidance.
+
+[Open ACC Design Guidelines Search](https://notebook.google.com/notebook/7d292bfd-74e7-4e21-8726-2ac1159c00bc) and sign in with a personal Google account.
+
+## Check a design question
+
+1. Ask a specific question, such as which guidelines address exterior lighting.
+2. Open the answer’s citation and check the document’s date and what it actually says. Confirm current requirements or approval steps with the Architectural Control Committee through the office.
+
+## IT administration
+
+The Toolbox card opens a shared Google NotebookLM notebook. Confirm the actual owner and backup maintainer with the office during handover. Update the source list when the committee publishes a replacement, then test from a normal viewer account. Keep official source documents and approval records in their maintained locations.
+
+[Service ownership and handover](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/it-infrastructure-and-handover)
+
+## Help and next steps
+
+[All Toolbox guides](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/public-utilities-and-shha-toolbox) · [office staff](mailto:office@sandiahomeowners.org)
+
+# Covenants Search
+
+**Who this is for** · Homeowners and Covenant Support Committee volunteers looking for covenant wording.
+
+[Open Covenants Search](https://notebook.google.com/notebook/7b81f817-fcd4-4c6e-869b-2cce37ca9220) and sign in with a personal Google account.
+
+## Find the passage for your unit
+
+1. Include the HOA unit or subdivision and a specific topic in your question.
+2. Open the cited passage and confirm the unit and wording against the [official unit covenant documents](https://sandiahomeowners.org/association/committees/covenant-support-committee/unit-covenants). Ask the office to connect you with the Covenant Support Committee if the unit or document is uncertain.
+
+## IT administration
+
+This Google NotebookLM notebook has its own sharing and sources, separate from the ACC notebook. Confirm its actual owner and approved backup maintainer privately, keep the unit documents and amendments current, and test sharing from a regular viewer account. The official documents should remain available independently of NotebookLM.
+
+[Service ownership and handover](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/it-infrastructure-and-handover)
+
+## Help and next steps
+
+[All Toolbox guides](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/public-utilities-and-shha-toolbox) · [office staff](mailto:office@sandiahomeowners.org)
+
+# Addresses & People
+
+**Who this is for** · Staff and volunteers who need the homeowner database for approved SHHA work.
+
+[Open Addresses &amp; People](https://toolbox.sandiahomeowners.org/.auth/login/aad?post_login_redirect_uri=%2Faddresses) and choose **Simple search** if available.
+
+## Find and check a record
+
+1. Enter part of a name or street address. Confirm the unit and whether the person is listed as an owner or resident before using the result.
+2. Use **Quick checks** for saved searches. With **Advanced** access, use the filters or ownership comparison for a narrower list.
+3. Check the headings and filters before downloading a CSV. Keep resident records in the approved private workspace. Give confirmed corrections to staff authorized to edit the website.
+
+Toolbox can mark a property **Associated member** through a chain of co-owners. For SHHA coverage, check that the property shares an owner directly with a property that actually pays dues. See [the membership rule and an example](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/understand-inherited-memberships).
+
+## IT administration
+
+Website MariaDB is the source. Toolbox reads a limited, read-only snapshot. Simple search, Advanced and Quick checks have separate permissions. Advanced uses the Database Viewer grant, which also protects GRIT Distribution. Old Resident Search, Database Viewer and Resident Outreach bookmarks redirect here after their original access check. Validate the intended field and download access separately.
+
+[Private Toolbox maintainer guide](https://github.com/Sandia-Heights-Homeowners-Association/SHHA-toolbox/blob/main/docs/staff-workflows.md) · [IT handover](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/it-infrastructure-and-handover)
+
+## Help and next steps
+
+[Review shared ownership](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/understand-inherited-memberships) · [GRIT Distribution](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/grit-distribution) · [Update resident information](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/update-your-resident-information-and-preferences) · [All Toolbox guides](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/public-utilities-and-shha-toolbox) · [IT Help](mailto:ithelp@sandiahomeowners.org)
+
+# Database Health
+
+**Who this is for** · Office staff and approved volunteers doing data cleanup.
+
+[Open Database Health](https://toolbox.sandiahomeowners.org/.auth/login/aad?post_login_redirect_uri=%2Fdatabase-health) and select **Load database**.
+
+## Review and follow up
+
+1. Choose an issue set. Counts can represent properties or linked accounts, depending on the selected check.
+2. Open an address or name in Addresses &amp; People. Verify possible duplicate accounts with additional evidence before treating them as one person.
+3. Ask authorized website staff to make confirmed corrections, then select **Reload database** to check the result. Keep exported CSV or PDF lists private.
+
+Toolbox can mark a property **Associated member** through a chain of co-owners. For SHHA coverage, check that the property shares an owner directly with a property that actually pays dues. See [the membership rule and an example](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/understand-inherited-memberships).
+
+## IT administration
+
+The checks run on a read-only website snapshot and reflect source data at load time. They have no completion or suppression queue. The Required membership audit uses a shared saved HOA-unit selection and excludes records the software classifies as associated. Confirm that selection and review chain-only cases before relying on the audit for compliance.
+
+[Private Toolbox maintainer guide](https://github.com/Sandia-Heights-Homeowners-Association/SHHA-toolbox/blob/main/docs/database-health.md) · [IT handover](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/it-infrastructure-and-handover)
+
+## Help and next steps
+
+[Check the membership rule](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/understand-inherited-memberships) · [Correct resident information](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/update-your-resident-information-and-preferences) · [All Toolbox guides](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/public-utilities-and-shha-toolbox) · [office staff](mailto:office@sandiahomeowners.org)
+
+# SHS Billing Reconciliation
+
+**Who this is for** · Office staff and authorized membership reviewers comparing a billing report with website records.
+
+[Open SHS Billing Reconciliation](https://toolbox.sandiahomeowners.org/.auth/login/aad?post_login_redirect_uri=%2Fmembership-reconciliation) and choose the intended saved import or **New SHS import**.
+
+## Review a billing period
+
+1. Check the date and whether the report covers the whole neighborhood before importing the approved file. Use **Refresh SHHA** when you need to compare with today’s website records.
+2. Open **Address Mapping Workspace** and resolve uncertain address associations. Compare the unit, street direction and source records before saving a match.
+3. Review **Member discrepancies**, **Changes since last import** or **Suggested contact updates**. Check the person and current source values before following up.
+4. Record review notes in the shared workspace. Route verified billing corrections to SHS and website corrections to authorized website staff.
+
+A difference between reports can reflect timing, a closed account, an address mismatch or an incomplete report. Confirm payment and membership with the office before changing a record.
+
+## IT administration
+
+Saved imports retain selected SHS data, a captured SHHA snapshot, shared address matches and review history in protected persistent storage. The tool reads the website and does not write to either source. Operational snapshots exclude the private reconciliation workspace. Confirm its approved recovery coverage separately before moving or restoring the app.
+
+[Private Toolbox maintainer guide](https://github.com/Sandia-Heights-Homeowners-Association/SHHA-toolbox/blob/main/docs/membership-reconciliation.md) · [IT handover](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/it-infrastructure-and-handover)
+
+## Help and next steps
+
+[Membership requests and tracking](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/membership-requests-and-tracking) · [Check the membership rule](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/understand-inherited-memberships) · [All Toolbox guides](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/public-utilities-and-shha-toolbox) · [office staff](mailto:office@sandiahomeowners.org)
+
+# County address reconciliation
+
+**Who this is for** · Office staff and authorized reviewers checking property inventory and proposed corrections.
+
+[Open County address reconciliation](https://toolbox.sandiahomeowners.org/.auth/login/aad?post_login_redirect_uri=%2Fcounty-address-reconciliation) and check the source date in the **?** help.
+
+## Review the comparison
+
+1. Select **Refresh SHHA** to compare with current website records.
+2. Review **Matches**, **Recommended additions**, **Recommended removals** and **County-only sites**. Open **Details** for source rows and evidence.
+3. Check site address, unit, land use and county identifier together. A vacant lot, common site or building-level point can appear in the county data without representing a household.
+4. Review uncertain entries and merge scenarios with the office and webmaster. If approved, send **Download webmaster CSV** privately to the webmaster for manual changes.
+
+## IT administration
+
+The comparison pairs a retained county address baseline with a read-only SHHA property snapshot. Keep the baseline and source provenance in approved storage. Full property details require the separate Addresses &amp; People Advanced grant. Keep its data separate from the [archived parcel workspace](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/parcel-reconciliation-archive) and SHS billing imports. Standard operational backups exclude the county workspace.
+
+[Private Toolbox maintainer guide](https://github.com/Sandia-Heights-Homeowners-Association/SHHA-toolbox/blob/main/docs/county-address-reconciliation.md) · [IT handover](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/it-infrastructure-and-handover)
+
+## Help and next steps
+
+[All Toolbox guides](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/public-utilities-and-shha-toolbox) · [office staff](mailto:office@sandiahomeowners.org)
+
+# Invite Volunteers to Microsoft
+
+**Who this is for** · Staff and authorized volunteers onboarding an external volunteer.
+
+[Open Invite Volunteers to Microsoft](https://toolbox.sandiahomeowners.org/.auth/login/aad?post_login_redirect_uri=%2Fvolunteer-invitations) with the volunteer’s exact personal sign-in email and approved committee assignment.
+
+## Preview, send and confirm
+
+1. Enter the name and one email address without a plus tag. Check for an existing guest or prior invitation before trying again.
+2. Review the subject and welcome wording. A Toolbox administrator can select approved committee groups when that option is available.
+3. Select **Preview email**. Check the invitation and any separate committee message. Close the preview and use **Create invitation and send email** when ready.
+4. Use **Recent invitations** to check the result. Ask the volunteer to accept the invitation with the invited email and follow [Welcome to SHHA](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/welcome-to-shha).
+
+Microsoft acceptance of the Office email means it was submitted for delivery. Check guest redemption and committee membership separately. Ask IT Help to trace an uncertain submission before retrying.
+
+## IT administration
+
+Microsoft Entra owns guest accounts. Toolbox creates the guest and sends the Office invitation. Approved committee assignment is an additional administrator-only action limited to configured eligible groups, with its own results. Office mail and optional committee membership writes use different Microsoft permissions. Check Entra and Exchange message trace after an uncertain result and retain the private invitation history under the approved recovery process.
+
+[Private Toolbox maintainer guide](https://github.com/Sandia-Heights-Homeowners-Association/SHHA-toolbox/blob/main/docs/volunteer-invitations.md) · [IT handover](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/it-infrastructure-and-handover)
+
+## Help and next steps
+
+[Create SHHA accounts and manage Microsoft groups](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/sop-new-users-mailboxes-groups) · [Volunteer acceptance instructions](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/welcome-to-shha) · [All Toolbox guides](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/public-utilities-and-shha-toolbox) · [IT Help](mailto:ithelp@sandiahomeowners.org)
+
+# Audit Volunteers & Mailing Lists
+
+**Who this is for** · Staff, committee leads and Toolbox administrators checking Microsoft access.
+
+[Open Audit Volunteers &amp; Mailing Lists](https://toolbox.sandiahomeowners.org/.auth/login/aad?post_login_redirect_uri=%2Fvolunteers-and-mailing-lists) and start with **Groups**.
+
+## Check the right list
+
+1. Use **Groups** to find the relevant committee, Board or chair group. Compare the email address as well as the display name.
+2. Use **Review Users** for accounts with no groups found or only SHHA-all. Confirm direct invitations, file shares, group coverage and Toolbox grants before any account cleanup.
+3. Administrators can open **Shared Mailboxes** for Exchange delegate permissions. Check the snapshot date before relying on it.
+4. For an approved one-time roster email, preview the group and recipients before confirming. Use **Email settings** for automatic notices.
+
+## IT administration
+
+Microsoft 365 is the source. This audit reads Microsoft Graph and an independently refreshed Exchange snapshot. Some group types and hidden rosters are outside its coverage. Shared mailbox detail and certain exports require Toolbox administrator access, and roster sending uses the group-email grant. Manage source membership and delegates in Microsoft 365.
+
+[Private Toolbox maintainer guide](https://github.com/Sandia-Heights-Homeowners-Association/SHHA-toolbox/blob/main/docs/volunteers-and-mailing-lists.md) · [IT handover](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/it-infrastructure-and-handover)
+
+## Help and next steps
+
+[Automatic welcome and group emails](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/automatic-welcome-and-group-emails) · [Committee email guide](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/committee-and-group-email-guide) · [All Toolbox guides](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/public-utilities-and-shha-toolbox) · [IT Help](mailto:ithelp@sandiahomeowners.org)
+
+# Automatic welcome and group emails
+
+**Who this is for** · Staff and approved Toolbox users reviewing Microsoft group or new-user notices.
+
+[Open Email settings](https://toolbox.sandiahomeowners.org/.auth/login/aad?post_login_redirect_uri=%2Fvolunteers-and-mailing-lists%2Fautomatic-emails) from **Audit Volunteers &amp; Mailing Lists**.
+
+## Manage notices
+
+1. Make group membership changes in Microsoft 365. The emailer checks for those changes automatically.
+2. Under **Mailing-list timing**, choose **Instant**, **Daily digest** or **Off** for the intended list. A digest combines the day’s net changes. Off pauses automatic updates to the list while monitoring continues. Personal removal notices have a separate setting.
+3. Use **Recent emails** to review submissions. Preview and confirm a one-time update only when you intend to send it.
+4. Review the new-user welcome wording separately from group notices and the Microsoft invitation. Ask IT Help to verify an unconfirmed send before retrying.
+
+## IT administration
+
+Graph group and user notifications trigger background checks. Discovery and later scans cover missed events, and the first successful group read establishes a baseline. Persistent state tracks baselines, pending notices and submission outcomes. Check worker switches, Office sender connection and Microsoft message trace separately. Preserve the latest delivery history when restoring to avoid duplicates.
+
+[Private Toolbox maintainer guide](https://github.com/Sandia-Heights-Homeowners-Association/SHHA-toolbox/blob/main/docs/group-updates.md) · [IT handover](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/it-infrastructure-and-handover)
+
+## Help and next steps
+
+[Audit Volunteers &amp; Mailing Lists](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/audit-volunteers-mailing-lists) · [Committee email guide](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/committee-and-group-email-guide) · [All Toolbox guides](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/public-utilities-and-shha-toolbox) · [IT Help](mailto:ithelp@sandiahomeowners.org)
+
+# Printed Directory
+
+**Who this is for** · Staff and approved directory preparers.
+
+[Open Printed Directory](https://toolbox.sandiahomeowners.org/.auth/login/aad?post_login_redirect_uri=%2Fdirectory) and select **Load information from database**.
+
+## Prepare the directory
+
+1. Choose **Residents by Name**, **Residents by HOA Unit** or **HOA Unit Index**.
+2. Check **Print settings**. Use matching settings for the HOA Unit list and its index so the page numbers agree. Use **Preview first PDF page** before downloading.
+3. Get the cover from **Cover Page**. If printing both sides, use actual size and long-edge flip. Start each part on the front of a new sheet.
+
+Name and phone listings follow the resident’s website preferences. Unlisted names appear as **Resident** without a phone in the unit list. Keep previews and printer files in approved storage and share them only for the directory process.
+
+## IT administration
+
+The tool reads the website using a dedicated grant and applies listing preferences before returning rows. It rechecks preferences before generating PDFs in memory. Shared print settings and the administrator-managed cover have their own stored state. Verify consent masking, index page numbers and the approved cover after a release or restore.
+
+[Private Toolbox maintainer guide](https://github.com/Sandia-Heights-Homeowners-Association/SHHA-toolbox/blob/main/docs/directory.md) · [IT handover](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/it-infrastructure-and-handover)
+
+## Help and next steps
+
+[Update resident listing preferences](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/update-your-resident-information-and-preferences) · [All Toolbox guides](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/public-utilities-and-shha-toolbox) · [office staff](mailto:office@sandiahomeowners.org)
+
+# Bulk Emailer
+
+**Who this is for** · Staff and authorized senders preparing an approved office campaign.
+
+[Open Bulk Emailer](https://toolbox.sandiahomeowners.org/.auth/login/aad?post_login_redirect_uri=%2Fbulk-emailer) and select **New campaign**.
+
+## Import, review and send
+
+1. Paste or upload the approved recipient list. Preview the header and map the email column and any fields used in the message.
+2. Write the subject and message. Choose the optional Mountain time start and pacing, then continue to Review.
+3. Check each recipient and personalized preview. Resolve held rows, save the campaign, and follow the approved sender test and approval process.
+4. After approval, use **Pause now** or **Cancel remaining** to stop new submissions if needed. An email already submitted can still arrive. Ask IT Help to investigate uncertain submissions before retrying.
+
+## IT administration
+
+This tool uses the imported list and keeps campaign state separate from the homeowner database. Office sending has its own delegated sender connection, worker and safety switches. Check prerequisites in Help &amp; sender setup and reconcile uncertain submissions with Exchange. Campaigns and credentials are excluded from standard operational backups.
+
+[Private Toolbox maintainer guide](https://github.com/Sandia-Heights-Homeowners-Association/SHHA-toolbox/blob/main/docs/outreach.md) · [IT handover](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/it-infrastructure-and-handover)
+
+## Help and next steps
+
+[All Toolbox guides](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/public-utilities-and-shha-toolbox) · [IT Help](mailto:ithelp@sandiahomeowners.org)
+
+# GRIT Distribution
+
+**Who this is for** · Authorized office or GRIT distribution staff preparing a print mailing.
+
+[Open GRIT Distribution](https://toolbox.sandiahomeowners.org/.auth/login/aad?post_login_redirect_uri=%2Faddresses%2Fgrit) under **Productivity &amp; Reference**.
+
+## Prepare the printer list
+
+1. Load the list. Choose whether to include associated members and whether to use primary addresses only or primary plus secondary addresses. The starting options include associated members and primary addresses only.
+2. Review recipient and destination counts, check incomplete addresses in **Withheld labels**, and confirm the intended audience with the office.
+3. Download the printer CSV for the selected options and send it through the approved private printer handoff.
+
+Toolbox can mark a property **Associated member** through a chain of co-owners. For SHHA coverage, check that the property shares an owner directly with a property that actually pays dues. See [the membership rule and an example](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/understand-inherited-memberships).
+
+## IT administration
+
+The page shares the Addresses &amp; People Advanced grant and read-only website data. It requires the printed GRIT preference, combines exact normalized mailing destinations and withholds incomplete labels. Keep the eligibility rule and export projection aligned. Test all four settings with invented addresses and confirm the standard export is limited to mailing-label fields.
+
+[Private Toolbox maintainer guide](https://github.com/Sandia-Heights-Homeowners-Association/SHHA-toolbox/blob/main/docs/staff-workflows.md) · [IT handover](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/it-infrastructure-and-handover)
+
+## Help and next steps
+
+[GRIT production handoffs](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/grit-internal-production-reference) · [Check the membership rule](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/understand-inherited-memberships) · [All Toolbox guides](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/public-utilities-and-shha-toolbox) · [office staff](mailto:office@sandiahomeowners.org)
+
+# Ask Heidi!
+
+**Who this is for** · Staff, volunteers and committee leads who want help finding a published SHHA procedure.
+
+[Sign in and open Ask Heidi!](https://toolbox.sandiahomeowners.org/.auth/login/aad?post_login_redirect_uri=%2Fask-the-wiki).
+
+## Ask a question or draft a reply
+
+1. Ask one practical question, such as “Where do I find my committee’s SharePoint files?” Choose the role that fits the work if you need a different perspective.
+2. Open the links under **Read more** and check the instructions against the current wiki and the screen you see.
+3. For **Draft a reply**, remove names and other private information, passwords and sign-in codes before pasting an inquiry. Review the draft and send it yourself through your usual email.
+
+## IT administration
+
+The assistant searches the public BookStack mirror in GitHub and sends bounded question context and relevant published text to Azure OpenAI. Role selection affects guidance only. After publishing, verify the public sync, then check source age and page count under Wiki content and usage. Administrators can request a refresh there. Check model access, budget and the last successful import if answers pause.
+
+[Private Toolbox maintainer guide](https://github.com/Sandia-Heights-Homeowners-Association/SHHA-toolbox/blob/main/docs/wiki-assistant.md) · [IT handover](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/it-infrastructure-and-handover)
+
+## Help and next steps
+
+[Quick Links &amp; Directory](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/quick-links-directory) · [Choose a wiki starting point](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/overview) · [All Toolbox guides](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/public-utilities-and-shha-toolbox) · [IT Help](mailto:ithelp@sandiahomeowners.org)
+
+# Permissions Manager
+
+**Who this is for** · Toolbox administrators reviewing approved access.
+
+[Open Permissions Manager](https://toolbox.sandiahomeowners.org/.auth/login/aad?post_login_redirect_uri=%2Faccess) from the **Administration** links.
+
+## Review or change an approved grant
+
+1. Check the named tool and its **Everyone signed in** switch. That audience includes SHHA Microsoft members and invited guests.
+2. For a restricted tool, review the selected people and groups. Use **Choose groups or people** to prepare the approved change.
+3. Review the draft, choose **Save access** and verify with the intended identity. If the page reports a newer revision, reload saved access and review again.
+
+## IT administration
+
+Azure verifies the Microsoft identity. Toolbox checks independently saved grants for its tools and administrator functions. Nested Microsoft groups can confer access, and a rollout default can differ from the saved policy. Keep access state and its audit history in the protected backups. Verify that an authorized account can open the intended page and that an ungranted account is denied access to its downloads and APIs.
+
+[Private Toolbox maintainer guide](https://github.com/Sandia-Heights-Homeowners-Association/SHHA-toolbox/blob/main/docs/staff-workflows.md) · [IT handover](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/it-infrastructure-and-handover)
+
+## Help and next steps
+
+[Microsoft user and group administration](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/sop-new-users-mailboxes-groups) · [All Toolbox guides](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/public-utilities-and-shha-toolbox) · [IT Help](mailto:ithelp@sandiahomeowners.org)
+
+# Operational status
+
+**Who this is for** · Toolbox administrators investigating an outage or confirming operational readiness.
+
+[Open Operational status](https://toolbox.sandiahomeowners.org/.auth/login/aad?post_login_redirect_uri=%2Foperations) and select **Refresh status**.
+
+## Read the status and verify the affected tool
+
+1. Check the relevant panel: calendar and reminders, automatic emails, bulk email or Ask Heidi! Look for the last completed cycle, backlog or source date.
+2. Check **Backups &amp; recovery** for the completed snapshot and, where configured, its off-site readback.
+3. Open the affected tool for the individual record or delivery history. For an unclear email status, use Exchange message trace before approving another send.
+
+## IT administration
+
+This screen reports configuration and recorded results. It does not actively probe Microsoft, the website database or Azure OpenAI. Run the approved integration check independently. App state needs persistent storage and one active scheduler. Keep the current backup inventory and restore procedure in the private runbook. Standard snapshots omit sensitive workspaces, campaign data and credentials.
+
+[Private Toolbox maintainer guide](https://github.com/Sandia-Heights-Homeowners-Association/SHHA-toolbox/blob/main/docs/operations.md) · [IT handover](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/it-infrastructure-and-handover)
+
+## Help and next steps
+
+[Reminder troubleshooting](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/shha-reminders) · [Automatic welcome and group emails](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/automatic-welcome-and-group-emails) · [Bulk Emailer](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/bulk-emailer) · [Ask Heidi!](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/ask-heidi) · [All Toolbox guides](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/public-utilities-and-shha-toolbox) · [IT Help](mailto:ithelp@sandiahomeowners.org)
+
+# Parcel reconciliation archive
+
+**Who this is for** · Office staff, the webmaster and IT maintainers looking for historical parcel decisions.
+
+Start with [County address reconciliation](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/county-address-reconciliation) for a current comparison. The earlier parcel workspace is retained for approved review and is hidden from the tool menu.
+
+## Recover the context of a prior review
+
+1. Open the [archived workspace](https://toolbox.sandiahomeowners.org/.auth/login/aad?post_login_redirect_uri=%2Fparcel-reconciliation) only for authorized historical work.
+2. Check the workspace name, source revision and review date before using its recorded mapping. Use the approved private handoff for any exports.
+3. Compare prior conclusions with the current county and SHHA sources before requesting a property edit.
+
+## IT administration
+
+This independent migration workspace keeps selected fields, reviewed mappings and public lookup snapshots in private persistent storage. It reads the website and exports recommendations for manual review. Its state is excluded from standard operational backups. Follow the private runbook for preservation and confirm approved recovery coverage before retirement.
+
+[Private Toolbox maintainer guide](https://github.com/Sandia-Heights-Homeowners-Association/SHHA-toolbox/blob/main/docs/parcel-reconciliation.md) · [IT handover](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/it-infrastructure-and-handover)
+
+## Help and next steps
+
+[All Toolbox guides](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/public-utilities-and-shha-toolbox) · [office staff](mailto:office@sandiahomeowners.org)
