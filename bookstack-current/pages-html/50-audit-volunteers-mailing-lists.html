@@ -7,7 +7,17 @@
 <li>Use <strong>Groups</strong> to find the relevant committee, Board or chair group. Compare the email address as well as the display name.</li>
 <li>Use <strong>Review Users</strong> for accounts with no groups found or only SHHA-all. Confirm direct invitations, file shares, group coverage and Toolbox grants before any account cleanup.</li>
 <li>Administrators can open <strong>Shared Mailboxes</strong> for Exchange delegate permissions. Check the snapshot date before relying on it.</li>
+<li>Toolbox administrators can use <strong>Licensed Accounts</strong> to check assigned products, purchased seats, rates and renewal dates. A person can appear here even if they have groups and never appear in Review Users.</li>
 <li>For an approved one-time roster email, preview the group and recipients before confirming. Use <strong>Email settings</strong> for automatic notices.</li>
+</ol>
+<h2 id="bkmrk-check-licenses-befor">Check licenses before a purchase or renewal</h2>
+<p id="bkmrk-first-confirm-the-ne"><strong>First confirm the need.</strong> Follow <a href="https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/microsoft-365-licenses-when-to-invite-assign-or-buy">Microsoft 365 licenses — when to invite, assign or buy</a>. Ordinary guest mail and committee file access need no paid seat.</p>
+<ol id="bkmrk-open-licensed-accoun">
+<li>Open <a href="https://toolbox.sandiahomeowners.org/.auth/login/aad?post_login_redirect_uri=%2Fvolunteers-and-mailing-lists%2Flicensed-accounts">Licensed Accounts</a> and select <strong>Refresh</strong>. Check the time and any coverage warning. This view is read-only.</li>
+<li>Under <strong>Accounts</strong>, check the sign-in with Microsoft if names match. Each row represents one account and product. Known free products are hidden by default. Check the exact product, especially for invited people and shared mailboxes.</li>
+<li>Under <strong>Subscriptions</strong>, add purchased seats for the same product across contracts. Subtract assigned seats for that product. A positive result means spare capacity. Zero means all seats are assigned, even if someone no longer needs one.</li>
+<li>Check the billing cycle, renewal and unit price. Subscriptions count all purchased seats, including unused ones. Multiple contracts can have different rates. Microsoft pools assignments, so you may see a range. Confirm the contract in <a href="https://admin.microsoft.com/">Microsoft 365 → Billing → Your products</a>. Treat unavailable prices as unknown.</li>
+<li>Ask IT to review invited users with paid plans, licensed shared mailboxes and inactive accounts. Verify service use and preserve records before releasing a seat. A separate subscription reduction is needed to lower the bill. Check the <a href="https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/microsoft-365-licenses-when-to-invite-assign-or-buy">purchase window</a> promptly.</li>
 </ol>
 <h2 id="bkmrk-it-administration">IT administration</h2>
 <p id="bkmrk-microsoft-365-is-the">Microsoft 365 is the source. This audit reads Microsoft Graph and an independently refreshed Exchange snapshot. Some group types and hidden rosters are outside its coverage. Shared mailbox detail and certain exports require Toolbox administrator access, and roster sending uses the group-email grant. Manage source membership and delegates in Microsoft 365.</p>

@@ -8,7 +8,7 @@ If you are a participant using a personal email (Gmail, Yahoo, etc.), this page 
 
 Send committee-wide messages from your own email account to the committee/group mailing-list address.
 
-When you email that address, your message goes to all current participants.
+The group address is for the whole group. People can receive group mail at an outside address without a paid SHHA license. If someone misses a copy, ask the office to check the exact address, group membership and subscription.
 
 ## Why This Is Useful
 
@@ -28,6 +28,8 @@ When you email that address, your message goes to all current participants.
 - Private one-to-one conversations
 - Sensitive information that should only go to staff or leadership
 - File attachments that belong in SharePoint long term
+
+**For a private subset,** start a new email and enter only verified individual addresses. An expanded list can omit names, and a shared inbox can have several readers. A missing name does not show whether mail was delivered. See [Outlook and license checks](/link/71).
 
 For long-term files, upload to the committee SharePoint Documents library first. Email the committee site address from [Quick Links](/link/3), folder and file name. Follow the [SharePoint screenshot guide](/link/7); do not use Share or Copy link for the external-member handoff.
 

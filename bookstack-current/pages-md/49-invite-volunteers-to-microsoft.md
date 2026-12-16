@@ -4,6 +4,8 @@
 
 [Open Invite Volunteers to Microsoft](https://toolbox.sandiahomeowners.org/.auth/login/aad?post_login_redirect_uri=%2Fvolunteer-invitations) with the volunteer’s exact personal sign-in email and approved committee assignment.
 
+<p class="callout info">**Use this for someone keeping their current email.** No paid seat is needed for mailing lists or ordinary guest file access. If a matching account already exists, verify its sign-in and membership. A volunteer who wants an SHHA mailbox needs a separate SHHA account. [Check the licensing guide](/link/71) before assigning anything.</p>
+
 ## Preview, send and confirm
 
 1. Enter the name and one email address without a plus tag. Check for an existing guest or prior invitation before trying again.

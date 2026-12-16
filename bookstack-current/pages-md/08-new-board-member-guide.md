@@ -4,6 +4,8 @@
 
 **First action:** confirm which email address the office has added to the Board group. You can use personal email with an accepted guest invitation, or request your own SHHA mailbox. Start with [the volunteer quick start](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/quick-start-for-new-volunteers), then open Board documents.
 
+**Board membership alone requires no paid SHHA license.** Use your invited address for group mail and approved files. If you need to open a shared officer inbox, ask the office for an individual SHHA account and mailbox permissions. [Which account needs a license?](/link/71)
+
 ## Short Version
 
 1. Use the [Board SharePoint site](https://shha.sharepoint.com/sites/BOARD/) for meeting packets, pre-reads, and Board working files.
@@ -53,6 +55,8 @@ A helpful agenda request includes:
 - Use **board@sandiahomeowners.org** when the whole Board should receive a message.
 - Use your own account for ordinary email and Microsoft sign-in.
 - If you also hold an officer role, use that role inbox for official role business so the history stays with the office.
+
+<p class="callout warning">**Writing to only some directors?** Start a new message to verified individual addresses. The Board group can include staff and shared addresses. Do not rely on expanding the group and removing names. Check every recipient, including Cc and Bcc, before sending. If a name is missing, ask [IT Help](mailto:ithelp@sandiahomeowners.org) to check the roster and delivery.</p>
 
 ## Quick Help
 

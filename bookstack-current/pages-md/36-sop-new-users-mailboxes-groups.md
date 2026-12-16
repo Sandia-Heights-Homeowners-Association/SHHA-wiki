@@ -1,14 +1,14 @@
 # SOP: New Users, Mailboxes & Groups
 
-This SOP is written for SHHA staff who are comfortable with basic Microsoft admin work and need a reliable step-by-step process for setting up new groups, shared mailboxes, and related addresses.
+**For office staff and IT.** First ask where the person wants to read their email. Use the choice below before opening the Microsoft admin center.
 
-**Any SHHA volunteer who wants their own SHHA email address may have one.** A personal address such as `first.last@sandiahomeowners.org` is available to volunteers as well as staff. Volunteers may also keep using personal email for committee messages and approved SharePoint guest access. Ask office staff for your preferred option; see [account setup and current license costs](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/sop-new-users-mailboxes-groups).
+**Keep a personal, work or school address?** Use [Invite Volunteers](/link/61) or SOP E. No paid license is needed for group messages or ordinary guest access to committee files. Do not assign Exchange to the invited account, even if it says **Member**.
 
-**License cost:** SHHA currently pays about **$7 per month for each licensed account** (November 17, 2026). Set up accounts for actual requests; do not buy extra licenses in anticipation of future volunteers. Check whether a suitable paid license is already available before arranging another purchase.
+**Want a personal SHHA mailbox?** Any volunteer may request one. Use a separate individual SHHA account under SOP D. [Check the license decision guide](/link/71) and current seat availability before buying. Prices vary by product and subscription.
 
 For an email-address request, contact [office staff](mailto:office@sandiahomeowners.org). For setup or access problems, contact [IT Help](mailto:ithelp@sandiahomeowners.org).
 
-**Start here every time:** [admin.microsoft.com](https://admin.microsoft.com)
+**Administrators** · [Microsoft 365 admin center](https://admin.microsoft.com/) · [Audit assigned licenses and subscription costs](/link/62)
 
 ---
 
@@ -88,6 +88,8 @@ If you only need one address that emails the whole task force, do **SOP A** only
 
 **Do not use this for:** ordinary committee chairs, task-force leads, external volunteers, or general committee communication. Use the person's own account and the committee Microsoft Group instead.
 
+<p class="callout info">**License the person who opens the mailbox.** A standard shared mailbox up to 50 GB usually needs no separate seat. Check [storage, archive, hold and other licensing exceptions](/link/71) with IT before buying or removing a license.</p>
+
 **Menu path:** [admin.microsoft.com](https://admin.microsoft.com) → **Teams &amp; groups** → **Shared mailboxes** → **Add a shared mailbox**
 
 ### Step-by-step
@@ -137,16 +139,16 @@ If you only need one address that emails the whole task force, do **SOP A** only
 
 **Use this for:** any volunteer requesting an SHHA email address, and staff who need a personal SHHA account (`first.last@sandiahomeowners.org`).
 
-**Menu path:** [admin.microsoft.com](https://admin.microsoft.com) → **Users** → **Active users** → **Add a user**
+**Check first** · [Microsoft 365 admin center](https://admin.microsoft.com/) → **Users → Active users**
 
 ### Step-by-step
 
 1. Confirm the person wants their own SHHA email address. Volunteers are eligible; being staff or an officer is not a requirement.
-2. Check existing users for an account belonging to this person, then check whether a suitable paid license is already available. Ask the authorized license purchaser to arrange a license only if this request needs one. Do not purchase spare licenses.
-3. Go to **Users → Active users → Add a user**. Enter the person's name and `first.last@sandiahomeowners.org` username.
-4. Generate a temporary password and require a password change at first sign-in. Provide the temporary password through a separate approved channel from the username and welcome instructions.
-5. Assign the appropriate license and finish creating the user. Ordinary email users do not need an administrator role.
-6. Add the account to the approved committee groups. Grant shared-mailbox permissions only when the person holds one of the six designated officer roles.
+2. Find the person by name and compare sign-in addresses. Reuse an existing individual SHHA account. **Stop if the selected account is an invitation or contains `#EXT#`.** Assigning Exchange there can divert outside mail to a mailbox the person cannot open.
+3. Check **Billing → Licenses** for a suitable available seat. If none is free, ask the authorized purchaser to [check the subscription and cost](/link/71). Buy only what the approved request needs.
+4. If the individual SHHA account does not exist, select **Users → Active users → Add a user** and enter the person’s `first.last@sandiahomeowners.org` username. Require a password change at first sign-in. Deliver the temporary password through a separate approved channel.
+5. Assign the required plan to the individual SHHA sign-in. Verify it under **Licenses and apps**. For an existing account that already has the required service, skip the assignment. Ordinary mailbox access requires no administrator role.
+6. Confirm which address should receive group mail. Check the approved memberships and avoid duplicate copies. Grant shared role mailbox permissions only for an authorized officer.
 7. Have the person sign in to Outlook, receive and send a test message, and open their committee Documents library. Verify the intended account is in use.
 8. Send the licensed-user welcome message from the Office Onboarding Email Templates and link the Volunteer with SHHA Email guide.
 
@@ -155,6 +157,8 @@ If you only need one address that emails the whole task force, do **SOP A** only
 ## SOP E: Add an External Guest (Volunteer)
 
 **For office staff and IT setting up a volunteer who will use personal email.** The Microsoft invitation lets the person sign in as an SHHA guest. The committee group gives that guest access to its documents and mailing list. Complete both steps.
+
+<p class="callout info">**No license purchase for this task.** Use the [Toolbox invitation procedure](/link/61) or the Microsoft steps below. If a matching external account already says Member, ask IT to check it before changing anything. [See how to distinguish account types](/link/71).</p>
 
 Confirm the volunteer’s exact personal email address and approved committee. Use the [committee mailing address in Quick Links](/link/3) to identify the right group.
 

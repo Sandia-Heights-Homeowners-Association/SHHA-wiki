@@ -2,7 +2,7 @@
 
 *Operational reference for office staff, IT admin, and future volunteers — mailing lists, shared mailboxes, licensing, SOPs, and governance.*
 
-**Any SHHA volunteer who wants their own SHHA email address may have one.** A personal address such as `first.last@sandiahomeowners.org` is available to volunteers as well as staff. Volunteers may also keep using personal email for committee messages and approved SharePoint guest access. Ask office staff for your preferred option; see [account setup and current license costs](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/sop-new-users-mailboxes-groups).
+**Any SHHA volunteer who wants their own SHHA email address may have one.** A personal address such as `first.last@sandiahomeowners.org` is available to volunteers as well as staff. Volunteers may also keep using personal email for committee messages and approved SharePoint guest access. Ask office staff for your preferred option. See [when you need a license](/link/71) and [how staff set up accounts](/link/27).
 
 For an email-address request, contact [office staff](mailto:office@sandiahomeowners.org). For setup or access problems, contact [IT Help](mailto:ithelp@sandiahomeowners.org).
 
@@ -19,7 +19,7 @@ SHHA uses two different patterns for email collaboration:
 <a id="bkmrk--3"></a>## Design Principles
 
 - **Role continuity over individual ownership** — email addresses stay constant when people rotate in/out.
-- **Least cost for volunteers** — external volunteers do not require paid M365 licenses.
+- **Guest access** — committee email and ordinary SharePoint guest access need no paid SHHA license.
 - **Membership awareness** — Toolbox’s Automatic emailer reports detected changes according to timing and delivery settings; verify membership in Microsoft 365.
 - **Institutional archive** — `admin@` is included in all groups as a permanent archive recipient.
  
@@ -77,7 +77,9 @@ SHHA Toolbox’s Automatic emailer observes Microsoft 365 groups automatically. 
 
 <a id="bkmrk--13"></a>## Licensing and External Volunteers
 
- <table id="bkmrk-user-typelicense-nee"> <thead><tr><th>User type</th><th>License needed?</th><th>Capabilities</th></tr></thead> <tbody> <tr><td>External volunteers</td><td>**No**</td><td>Group email delivery, SharePoint guest access</td></tr> <tr><td>Licensed volunteer, officer or staff member</td><td>Yes (paid M365)</td><td>Own SHHA mailbox; approved shared-mailbox access where applicable. Administrator rights require separate authorization.</td></tr> </tbody> </table>
+ <table id="bkmrk-user-typelicense-nee"> <thead><tr><th>User type</th><th>License needed?</th><th>Capabilities</th></tr></thead> <tbody> <tr><td>External volunteers</td><td>**No**</td><td>Group email delivery, SharePoint guest access</td></tr> <tr><td>Licensed volunteer, officer or staff member</td><td>Yes (paid M365)</td><td>Own SHHA mailbox; approved shared-mailbox access where applicable. Administrator rights require separate authorization.</td></tr> <tr><td>Shared role mailbox</td><td>Usually no separate seat</td><td>Each delegate needs a licensed SHHA mailbox. Check size, archiving, holds and advanced features with IT.</td></tr> </tbody> </table>
+
+**Check the sign-in address.** An invited account can say Member and still use an external sign-in. A license will not fix a missing Outlook name or add someone to a list. See [which account to license](/link/71) before making a change.
 
 ---
 
@@ -113,7 +115,8 @@ SHHA Toolbox’s Automatic emailer observes Microsoft 365 groups automatically. 
 2. Remove outgoing person's mailbox permissions.
 3. Grant incoming person's mailbox permissions.
 4. Validate that incoming person can open the shared mailbox from their own account.
-5. Keep address and historical content in place for continuity.
+5. Review the outgoing person’s continuing need for their own license with IT. Preserve files, email, calendars and other responsibilities before releasing any seat.
+6. Keep address and historical content in place for continuity.
  
 ---
 

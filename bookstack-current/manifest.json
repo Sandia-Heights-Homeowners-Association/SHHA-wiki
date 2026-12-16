@@ -4,7 +4,7 @@
   "book_name": "SHHA IT Help Guide",
   "book_path": "/books/shha-it-help-guide",
   "visibility": "anonymous-public",
-  "content_sha256": "ba0a3eb3793a774ee615bed3d4c569f3dc3959378552c447eec084d1f7bf500f",
+  "content_sha256": "ed4d96f1543ba1206e5a8e151bb12d9295b3b87fabc5441c55c51d5e125e5ddb",
   "chapters": 10,
   "pages": [
     {
@@ -388,14 +388,24 @@
       "html": "bookstack-current/pages-html/38-add-a-csc-acc-or-it-website-volunteer.html"
     },
     {
+      "id": 71,
+      "name": "Microsoft 365 licenses — when to invite, assign or buy",
+      "slug": "microsoft-365-licenses-when-to-invite-assign-or-buy",
+      "chapter": "IT administration",
+      "priority": 9,
+      "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/microsoft-365-licenses-when-to-invite-assign-or-buy",
+      "markdown": "bookstack-current/pages-md/39-microsoft-365-licenses-when-to-invite-assign-or-buy.md",
+      "html": "bookstack-current/pages-html/39-microsoft-365-licenses-when-to-invite-assign-or-buy.html"
+    },
+    {
       "id": 52,
       "name": "Statistics Dashboard",
       "slug": "statistics-dashboard",
       "chapter": "SHHA Toolbox guides",
       "priority": 1,
       "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/statistics-dashboard",
-      "markdown": "bookstack-current/pages-md/39-statistics-dashboard.md",
-      "html": "bookstack-current/pages-html/39-statistics-dashboard.html"
+      "markdown": "bookstack-current/pages-md/40-statistics-dashboard.md",
+      "html": "bookstack-current/pages-html/40-statistics-dashboard.html"
     },
     {
       "id": 53,
@@ -404,8 +414,8 @@
       "chapter": "SHHA Toolbox guides",
       "priority": 2,
       "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/shha-wiki",
-      "markdown": "bookstack-current/pages-md/40-shha-wiki.md",
-      "html": "bookstack-current/pages-html/40-shha-wiki.html"
+      "markdown": "bookstack-current/pages-md/41-shha-wiki.md",
+      "html": "bookstack-current/pages-html/41-shha-wiki.html"
     },
     {
       "id": 54,
@@ -414,8 +424,8 @@
       "chapter": "SHHA Toolbox guides",
       "priority": 3,
       "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/neighborhood-map",
-      "markdown": "bookstack-current/pages-md/41-neighborhood-map.md",
-      "html": "bookstack-current/pages-html/41-neighborhood-map.html"
+      "markdown": "bookstack-current/pages-md/42-neighborhood-map.md",
+      "html": "bookstack-current/pages-html/42-neighborhood-map.html"
     },
     {
       "id": 55,
@@ -424,8 +434,8 @@
       "chapter": "SHHA Toolbox guides",
       "priority": 4,
       "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/acc-design-guidelines-search",
-      "markdown": "bookstack-current/pages-md/42-acc-design-guidelines-search.md",
-      "html": "bookstack-current/pages-html/42-acc-design-guidelines-search.html"
+      "markdown": "bookstack-current/pages-md/43-acc-design-guidelines-search.md",
+      "html": "bookstack-current/pages-html/43-acc-design-guidelines-search.html"
     },
     {
       "id": 56,
@@ -434,8 +444,8 @@
       "chapter": "SHHA Toolbox guides",
       "priority": 5,
       "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/covenants-search",
-      "markdown": "bookstack-current/pages-md/43-covenants-search.md",
-      "html": "bookstack-current/pages-html/43-covenants-search.html"
+      "markdown": "bookstack-current/pages-md/44-covenants-search.md",
+      "html": "bookstack-current/pages-html/44-covenants-search.html"
     },
     {
       "id": 57,
@@ -444,8 +454,8 @@
       "chapter": "SHHA Toolbox guides",
       "priority": 6,
       "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/addresses-people",
-      "markdown": "bookstack-current/pages-md/44-addresses-people.md",
-      "html": "bookstack-current/pages-html/44-addresses-people.html"
+      "markdown": "bookstack-current/pages-md/45-addresses-people.md",
+      "html": "bookstack-current/pages-html/45-addresses-people.html"
     },
     {
       "id": 58,
@@ -454,8 +464,8 @@
       "chapter": "SHHA Toolbox guides",
       "priority": 7,
       "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/database-health",
-      "markdown": "bookstack-current/pages-md/45-database-health.md",
-      "html": "bookstack-current/pages-html/45-database-health.html"
+      "markdown": "bookstack-current/pages-md/46-database-health.md",
+      "html": "bookstack-current/pages-html/46-database-health.html"
     },
     {
       "id": 59,
@@ -464,8 +474,8 @@
       "chapter": "SHHA Toolbox guides",
       "priority": 8,
       "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/shs-billing-reconciliation",
-      "markdown": "bookstack-current/pages-md/46-shs-billing-reconciliation.md",
-      "html": "bookstack-current/pages-html/46-shs-billing-reconciliation.html"
+      "markdown": "bookstack-current/pages-md/47-shs-billing-reconciliation.md",
+      "html": "bookstack-current/pages-html/47-shs-billing-reconciliation.html"
     },
     {
       "id": 60,
@@ -474,8 +484,8 @@
       "chapter": "SHHA Toolbox guides",
       "priority": 9,
       "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/county-address-reconciliation",
-      "markdown": "bookstack-current/pages-md/47-county-address-reconciliation.md",
-      "html": "bookstack-current/pages-html/47-county-address-reconciliation.html"
+      "markdown": "bookstack-current/pages-md/48-county-address-reconciliation.md",
+      "html": "bookstack-current/pages-html/48-county-address-reconciliation.html"
     },
     {
       "id": 61,
@@ -484,8 +494,8 @@
       "chapter": "SHHA Toolbox guides",
       "priority": 10,
       "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/invite-volunteers-to-microsoft",
-      "markdown": "bookstack-current/pages-md/48-invite-volunteers-to-microsoft.md",
-      "html": "bookstack-current/pages-html/48-invite-volunteers-to-microsoft.html"
+      "markdown": "bookstack-current/pages-md/49-invite-volunteers-to-microsoft.md",
+      "html": "bookstack-current/pages-html/49-invite-volunteers-to-microsoft.html"
     },
     {
       "id": 62,
@@ -494,8 +504,8 @@
       "chapter": "SHHA Toolbox guides",
       "priority": 11,
       "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/audit-volunteers-mailing-lists",
-      "markdown": "bookstack-current/pages-md/49-audit-volunteers-mailing-lists.md",
-      "html": "bookstack-current/pages-html/49-audit-volunteers-mailing-lists.html"
+      "markdown": "bookstack-current/pages-md/50-audit-volunteers-mailing-lists.md",
+      "html": "bookstack-current/pages-html/50-audit-volunteers-mailing-lists.html"
     },
     {
       "id": 63,
@@ -504,8 +514,8 @@
       "chapter": "SHHA Toolbox guides",
       "priority": 12,
       "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/automatic-welcome-and-group-emails",
-      "markdown": "bookstack-current/pages-md/50-automatic-welcome-and-group-emails.md",
-      "html": "bookstack-current/pages-html/50-automatic-welcome-and-group-emails.html"
+      "markdown": "bookstack-current/pages-md/51-automatic-welcome-and-group-emails.md",
+      "html": "bookstack-current/pages-html/51-automatic-welcome-and-group-emails.html"
     },
     {
       "id": 64,
@@ -514,8 +524,8 @@
       "chapter": "SHHA Toolbox guides",
       "priority": 13,
       "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/printed-directory",
-      "markdown": "bookstack-current/pages-md/51-printed-directory.md",
-      "html": "bookstack-current/pages-html/51-printed-directory.html"
+      "markdown": "bookstack-current/pages-md/52-printed-directory.md",
+      "html": "bookstack-current/pages-html/52-printed-directory.html"
     },
     {
       "id": 65,
@@ -524,8 +534,8 @@
       "chapter": "SHHA Toolbox guides",
       "priority": 14,
       "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/bulk-emailer",
-      "markdown": "bookstack-current/pages-md/52-bulk-emailer.md",
-      "html": "bookstack-current/pages-html/52-bulk-emailer.html"
+      "markdown": "bookstack-current/pages-md/53-bulk-emailer.md",
+      "html": "bookstack-current/pages-html/53-bulk-emailer.html"
     },
     {
       "id": 66,
@@ -534,8 +544,8 @@
       "chapter": "SHHA Toolbox guides",
       "priority": 15,
       "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/grit-distribution",
-      "markdown": "bookstack-current/pages-md/53-grit-distribution.md",
-      "html": "bookstack-current/pages-html/53-grit-distribution.html"
+      "markdown": "bookstack-current/pages-md/54-grit-distribution.md",
+      "html": "bookstack-current/pages-html/54-grit-distribution.html"
     },
     {
       "id": 67,
@@ -544,8 +554,8 @@
       "chapter": "SHHA Toolbox guides",
       "priority": 16,
       "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/ask-heidi",
-      "markdown": "bookstack-current/pages-md/54-ask-heidi.md",
-      "html": "bookstack-current/pages-html/54-ask-heidi.html"
+      "markdown": "bookstack-current/pages-md/55-ask-heidi.md",
+      "html": "bookstack-current/pages-html/55-ask-heidi.html"
     },
     {
       "id": 68,
@@ -554,8 +564,8 @@
       "chapter": "SHHA Toolbox guides",
       "priority": 17,
       "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/permissions-manager",
-      "markdown": "bookstack-current/pages-md/55-permissions-manager.md",
-      "html": "bookstack-current/pages-html/55-permissions-manager.html"
+      "markdown": "bookstack-current/pages-md/56-permissions-manager.md",
+      "html": "bookstack-current/pages-html/56-permissions-manager.html"
     },
     {
       "id": 69,
@@ -564,8 +574,8 @@
       "chapter": "SHHA Toolbox guides",
       "priority": 18,
       "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/operational-status",
-      "markdown": "bookstack-current/pages-md/56-operational-status.md",
-      "html": "bookstack-current/pages-html/56-operational-status.html"
+      "markdown": "bookstack-current/pages-md/57-operational-status.md",
+      "html": "bookstack-current/pages-html/57-operational-status.html"
     },
     {
       "id": 70,
@@ -574,9 +584,9 @@
       "chapter": "SHHA Toolbox guides",
       "priority": 19,
       "url": "https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/parcel-reconciliation-archive",
-      "markdown": "bookstack-current/pages-md/57-parcel-reconciliation-archive.md",
-      "html": "bookstack-current/pages-html/57-parcel-reconciliation-archive.html"
+      "markdown": "bookstack-current/pages-md/58-parcel-reconciliation-archive.md",
+      "html": "bookstack-current/pages-html/58-parcel-reconciliation-archive.html"
     }
   ],
-  "exported_at": "2026-12-10T17:30:55+00:00"
+  "exported_at": "2026-12-16T17:52:54+00:00"
 }

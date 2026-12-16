@@ -4,9 +4,11 @@
 
 When ownership is unchanged, add tenants and other residents manually. Follow [Add a resident or tenant manually](https://wiki.sandiahomeowners.org/link/41); do not use New Occupancy for those additions.
 
-**Any SHHA volunteer who wants their own SHHA email address may have one.** A personal address such as `first.last@sandiahomeowners.org` is available to volunteers as well as staff. Volunteers may also keep using personal email for committee messages and approved SharePoint guest access. Ask office staff for your preferred option; see [account setup and current license costs](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/sop-new-users-mailboxes-groups).
+**Any SHHA volunteer who wants their own SHHA email address may have one.** A personal address such as `first.last@sandiahomeowners.org` is available to volunteers as well as staff. Volunteers may also keep using personal email for committee messages and approved SharePoint guest access. Ask office staff for your preferred option. See [when you need a license](/link/71) and [how staff set up accounts](/link/27).
 
 For an email-address request, contact [office staff](mailto:office@sandiahomeowners.org). For setup or access problems, contact [IT Help](mailto:ithelp@sandiahomeowners.org).
+
+<p class="callout warning">**Before you assign or buy a license** · For an outside address, use [Invite Volunteers](/link/61). For a requested SHHA inbox, license the person’s separate SHHA sign-in. [Choose the right account and check for an available seat](/link/71).</p>
 
 For the lobby display, use the [front office calendar guide](/link/38). For tram pass printing or refunds, use the [kiosk guide](/link/39).
 
@@ -44,6 +46,7 @@ For membership coverage and welcoming work, open [Resident services and membersh
 - Review committee membership updates from chairs.
 - Confirm Board reminder workflow is sending as expected.
 - Verify role mailbox access for current officers/chairs.
+- Ask an administrator to [review Licensed Accounts](/link/62) for unused seats, renewals, shared mailboxes and paid licenses on external accounts. Report a mistaken purchase to the purchaser immediately because the reduction window can close within seven days.
 - Record unresolved access issues with the account, group or site, exact error, and last successful test. Then check the relevant Microsoft 365 setting before handing the issue to the next person listed in the ownership table.
 
 ---
@@ -85,7 +88,7 @@ If only a folder was shared with you, use **Add shared folder or mailbox** in Ou
 
 ## Staff Reminders
 
-- Most volunteers do not need paid licenses.
+- A missing name in Outlook is a reason to check the group, account and address book. Leave licenses unchanged while IT checks delivery.
 - For committee files, send the committee site address, folder and file name. Follow the [SharePoint guide](https://wiki.sandiahomeowners.org/link/7) rather than Share or Copy link.
 - Committee files belong in the committee SharePoint Documents library. A copied link does not replace approved access permissions.
 

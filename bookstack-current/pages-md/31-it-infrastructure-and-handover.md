@@ -49,6 +49,8 @@ InMotion provides the authoritative DNS zone for `sandiahomeowners.org` at this 
 
 The toolbox uses Azure App Service Authentication and its independent group/user grants. Saved Toolbox grants control tool and resident-data access. Some tools are available to all verified SHHA members and invited guests. See [Permissions Manager](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/permissions-manager) for the saved policy and controls. Invited guests can use their own personal email identity in the SHHA tenant without an SHHA email suffix.
 
+**Microsoft licenses and renewals.** Start with [when to invite, assign or buy](/link/71). Compare the [Licensed Accounts](/link/62) inventory with Microsoft Billing. Review external identities, shared mailboxes and automated services before releasing any seat. Keep account details and purchase records private.
+
 BookStack uses its own native OIDC registration and page/role permissions. Do not apply toolbox authentication rules to the wiki: public reading must remain available while edits stay attributed to signed-in people. The GRIT editor uses its own protected editorial access rather than toolbox Microsoft grants.
 
 Retain the existing shared Entra application used by the toolbox and Microsoft Graph when retiring legacy reminder code; an older application name is not evidence it can be deleted. Keep the master calendar/sender `admin@sandiahomeowners.org`. SHHA display and reminder timezone is `America/Denver`.

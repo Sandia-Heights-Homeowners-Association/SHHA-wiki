@@ -139,7 +139,7 @@ Find answers in the public wiki or get a draft reply for a common SHHA question.
 ### Microsoft 365 and communications
 
 - **[Invite Volunteers to Microsoft](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/invite-volunteers-to-microsoft)** — Invite an external volunteer to use their own email for SHHA Microsoft access.
-- **[Audit Volunteers &amp; Mailing Lists](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/audit-volunteers-mailing-lists)** — Review Microsoft group rosters, accounts and shared mailbox delegates.
+- **[Audit Volunteers &amp; Mailing Lists](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/audit-volunteers-mailing-lists)** — Review Microsoft group rosters, accounts and shared mailbox delegates. Administrators can compare paid seats and subscriptions. [When does someone need a license?](/link/71)
 - **[Calendar-Based Email Reminders](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/shha-reminders)** — Review, activate and troubleshoot scheduled or one-time reminder emails.
 
 ### Productivity and reference
@@ -175,7 +175,7 @@ New to the wiki or joining SHHA as a volunteer? [Choose your starting point](htt
 
 **Who this is for:** anyone using SHHA IT services, from first-time volunteers to the next IT administrator. Choose your route below. You can read this wiki without signing in; editing uses your approved Microsoft identity.
 
-**Any SHHA volunteer who wants their own SHHA email address may have one.** A personal address such as `first.last@sandiahomeowners.org` is available to volunteers as well as staff. Volunteers may also keep using personal email for committee messages and approved SharePoint guest access. Ask office staff for your preferred option; see [account setup and current license costs](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/sop-new-users-mailboxes-groups).
+**Any SHHA volunteer who wants their own SHHA email address may have one.** A personal address such as `first.last@sandiahomeowners.org` is available to volunteers as well as staff. Volunteers may also keep using personal email for committee messages and approved SharePoint guest access. Ask office staff for your preferred option. See [when you need a license](/link/71) and [how staff set up accounts](/link/27).
 
 For an email-address request, contact [office staff](mailto:office@sandiahomeowners.org). For setup or access problems, contact [IT Help](mailto:ithelp@sandiahomeowners.org).
 
@@ -299,7 +299,7 @@ Already received an invitation? Start at [Welcome to SHHA](https://wiki.sandiaho
 
 ## Choose your email address
 
-**Any SHHA volunteer who wants their own SHHA email address may have one.** A personal address such as `first.last@sandiahomeowners.org` is available to volunteers as well as staff. Volunteers may also keep using personal email for committee messages and approved SharePoint guest access. Ask office staff for your preferred option; see [account setup and current license costs](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/sop-new-users-mailboxes-groups).
+**Any SHHA volunteer who wants their own SHHA email address may have one.** A personal address such as `first.last@sandiahomeowners.org` is available to volunteers as well as staff. Volunteers may also keep using personal email for committee messages and approved SharePoint guest access. Ask office staff for your preferred option. See [when you need a license](/link/71) and [how staff set up accounts](/link/27).
 
 1. **Keep personal email:** ask office staff to invite that address and add your approved committee memberships. Follow [the invitation guide](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/volunteer-without-shha-email) and accept the invitation using that address.
 2. **Request SHHA email:** ask office staff for a personal SHHA mailbox. After setup, follow [the SHHA account guide](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/volunteer-with-shha-email) and sign in with your own address.
@@ -371,7 +371,7 @@ For volunteers and Board members. Choose the guide for the account you use: [per
 
 This page is for volunteers who participate using a personal email address. You usually do **not** need a paid Microsoft license.
 
-**Any SHHA volunteer who wants their own SHHA email address may have one.** A personal address such as `first.last@sandiahomeowners.org` is available to volunteers as well as staff. Volunteers may also keep using personal email for committee messages and approved SharePoint guest access. Ask office staff for your preferred option; see [account setup and current license costs](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/sop-new-users-mailboxes-groups).
+**Any SHHA volunteer who wants their own SHHA email address may have one.** A personal address such as `first.last@sandiahomeowners.org` is available to volunteers as well as staff. Volunteers may also keep using personal email for committee messages and approved SharePoint guest access. Ask office staff for your preferred option. See [when you need a license](/link/71) and [how staff set up accounts](/link/27).
 
 For an email-address request, contact [office staff](mailto:office@sandiahomeowners.org). For setup or access problems, contact [IT Help](mailto:ithelp@sandiahomeowners.org).
 
@@ -448,7 +448,7 @@ Contact <ITHelp@sandiahomeowners.org> if you cannot access files or receive comm
 
 *This page is for volunteers who already have an SHHA mailbox and may also have role-based inbox access.*
 
-**Any SHHA volunteer who wants their own SHHA email address may have one.** A personal address such as `first.last@sandiahomeowners.org` is available to volunteers as well as staff. Volunteers may also keep using personal email for committee messages and approved SharePoint guest access. Ask office staff for your preferred option; see [account setup and current license costs](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/sop-new-users-mailboxes-groups).
+**Any SHHA volunteer who wants their own SHHA email address may have one.** A personal address such as `first.last@sandiahomeowners.org` is available to volunteers as well as staff. Volunteers may also keep using personal email for committee messages and approved SharePoint guest access. Ask office staff for your preferred option. See [when you need a license](/link/71) and [how staff set up accounts](/link/27).
 
 For an email-address request, contact [office staff](mailto:office@sandiahomeowners.org). For setup or access problems, contact [IT Help](mailto:ithelp@sandiahomeowners.org).
 
@@ -530,6 +530,8 @@ Avoid one-off attachments for files that should remain in committee records.
 
 **First action:** confirm which email address the office has added to the Board group. You can use personal email with an accepted guest invitation, or request your own SHHA mailbox. Start with [the volunteer quick start](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/quick-start-for-new-volunteers), then open Board documents.
 
+**Board membership alone requires no paid SHHA license.** Use your invited address for group mail and approved files. If you need to open a shared officer inbox, ask the office for an individual SHHA account and mailbox permissions. [Which account needs a license?](/link/71)
+
 ## Short Version
 
 1. Use the [Board SharePoint site](https://shha.sharepoint.com/sites/BOARD/) for meeting packets, pre-reads, and Board working files.
@@ -580,6 +582,8 @@ A helpful agenda request includes:
 - Use your own account for ordinary email and Microsoft sign-in.
 - If you also hold an officer role, use that role inbox for official role business so the history stays with the office.
 
+<p class="callout warning">**Writing to only some directors?** Start a new message to verified individual addresses. The Board group can include staff and shared addresses. Do not rely on expanding the group and removing names. Check every recipient, including Cc and Bcc, before sending. If a name is missing, ask [IT Help](mailto:ithelp@sandiahomeowners.org) to check the roster and delivery.</p>
+
 ## Quick Help
 
 - **Access denied?** Make sure you accepted the Microsoft invitation, then contact ITHelp if it still fails.
@@ -606,7 +610,7 @@ If you are a participant using a personal email (Gmail, Yahoo, etc.), this page 
 
 Send committee-wide messages from your own email account to the committee/group mailing-list address.
 
-When you email that address, your message goes to all current participants.
+The group address is for the whole group. People can receive group mail at an outside address without a paid SHHA license. If someone misses a copy, ask the office to check the exact address, group membership and subscription.
 
 ## Why This Is Useful
 
@@ -626,6 +630,8 @@ When you email that address, your message goes to all current participants.
 - Private one-to-one conversations
 - Sensitive information that should only go to staff or leadership
 - File attachments that belong in SharePoint long term
+
+**For a private subset,** start a new email and enter only verified individual addresses. An expanded list can omit names, and a shared inbox can have several readers. A missing name does not show whether mail was delivered. See [Outlook and license checks](/link/71).
 
 For long-term files, upload to the committee SharePoint Documents library first. Email the committee site address from [Quick Links](/link/3), folder and file name. Follow the [SharePoint screenshot guide](/link/7); do not use Share or Copy link for the external-member handoff.
 
@@ -1480,9 +1486,11 @@ For office staff and operations support volunteers. Start with the [Staff guide]
 
 When ownership is unchanged, add tenants and other residents manually. Follow [Add a resident or tenant manually](https://wiki.sandiahomeowners.org/link/41); do not use New Occupancy for those additions.
 
-**Any SHHA volunteer who wants their own SHHA email address may have one.** A personal address such as `first.last@sandiahomeowners.org` is available to volunteers as well as staff. Volunteers may also keep using personal email for committee messages and approved SharePoint guest access. Ask office staff for your preferred option; see [account setup and current license costs](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/sop-new-users-mailboxes-groups).
+**Any SHHA volunteer who wants their own SHHA email address may have one.** A personal address such as `first.last@sandiahomeowners.org` is available to volunteers as well as staff. Volunteers may also keep using personal email for committee messages and approved SharePoint guest access. Ask office staff for your preferred option. See [when you need a license](/link/71) and [how staff set up accounts](/link/27).
 
 For an email-address request, contact [office staff](mailto:office@sandiahomeowners.org). For setup or access problems, contact [IT Help](mailto:ithelp@sandiahomeowners.org).
+
+<p class="callout warning">**Before you assign or buy a license** · For an outside address, use [Invite Volunteers](/link/61). For a requested SHHA inbox, license the person’s separate SHHA sign-in. [Choose the right account and check for an available seat](/link/71).</p>
 
 For the lobby display, use the [front office calendar guide](/link/38). For tram pass printing or refunds, use the [kiosk guide](/link/39).
 
@@ -1520,6 +1528,7 @@ For membership coverage and welcoming work, open [Resident services and membersh
 - Review committee membership updates from chairs.
 - Confirm Board reminder workflow is sending as expected.
 - Verify role mailbox access for current officers/chairs.
+- Ask an administrator to [review Licensed Accounts](/link/62) for unused seats, renewals, shared mailboxes and paid licenses on external accounts. Report a mistaken purchase to the purchaser immediately because the reduction window can close within seven days.
 - Record unresolved access issues with the account, group or site, exact error, and last successful test. Then check the relevant Microsoft 365 setting before handing the issue to the next person listed in the ownership table.
 
 ---
@@ -1561,7 +1570,7 @@ If only a folder was shared with you, use **Add shared folder or mailbox** in Ou
 
 ## Staff Reminders
 
-- Most volunteers do not need paid licenses.
+- A missing name in Outlook is a reason to check the group, account and address book. Leave licenses unchanged while IT checks delivery.
 - For committee files, send the committee site address, folder and file name. Follow the [SharePoint guide](https://wiki.sandiahomeowners.org/link/7) rather than Share or Copy link.
 - Committee files belong in the committee SharePoint Documents library. A copied link does not replace approved access permissions.
 
@@ -1677,7 +1686,7 @@ Need help? Contact <office@sandiahomeowners.org> for resident records and member
 
 **Purpose:** Copy-and-send welcome emails from SHHA Office or IT Help **to the newly onboarded employee, volunteer, or committee members**.
 
-The licensed-user template applies to volunteers as well as staff. Any SHHA volunteer may request an SHHA email address; see [account setup and license costs](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/sop-new-users-mailboxes-groups) before arranging the account.
+**Choose the message by sign-in.** Send the licensed-user template only after the person has a separate SHHA mailbox. For a volunteer keeping an existing email address, use the guest invitation. Any volunteer may request an SHHA mailbox. [Check which account needs a license](/link/71) before setup.
 
 Choose the matching scenario, replace every item in square brackets, delete lines that do not apply, and send the completed message to the new users. These are not internal setup notifications; they tell the recipients that setup is complete and explain what they should do next.
 
@@ -2537,7 +2546,7 @@ For an email-address request, contact [office staff](mailto:office@sandiahomeown
 
 *Answers for SHHA volunteers, officers, and committee members. Find your question in the sidebar or scroll through the sections below.*
 
-**Any SHHA volunteer who wants their own SHHA email address may have one.** A personal address such as `first.last@sandiahomeowners.org` is available to volunteers as well as staff. Volunteers may also keep using personal email for committee messages and approved SharePoint guest access. Ask office staff for your preferred option; see [account setup and current license costs](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/sop-new-users-mailboxes-groups).
+**Any SHHA volunteer who wants their own SHHA email address may have one.** A personal address such as `first.last@sandiahomeowners.org` is available to volunteers as well as staff. Volunteers may also keep using personal email for committee messages and approved SharePoint guest access. Ask office staff for your preferred option. See [when you need a license](/link/71) and [how staff set up accounts](/link/27).
 
 For an email-address request, contact [office staff](mailto:office@sandiahomeowners.org). For setup or access problems, contact [IT Help](mailto:ithelp@sandiahomeowners.org).
 
@@ -2561,7 +2570,7 @@ If you cannot find the invitation email or the link has expired, contact **ITHel
 
 <a id="bkmrk--3"></a>## Do I need a paid Microsoft license?
 
-**Usually no.** Most SHHA volunteers are added as **external guest users** in Microsoft 365. Guest access is free.
+**No paid SHHA license is needed for ordinary group mail or committee file access.** You can use the personal, work or school account that SHHA invited.
 
 As a guest you can:
 
@@ -2569,7 +2578,7 @@ As a guest you can:
 - Open and edit documents shared with you on SharePoint
 - View files in your web browser without installing any software
  
-A volunteer may also request a personal SHHA email address. Each SHHA mailbox needs an appropriate paid license, including an officer’s personal account used to open a shared role mailbox. An email license does not grant administrator rights.
+**Want your own SHHA inbox?** Ask the office for a separate SHHA account. SHHA licenses that account. An officer uses their own licensed SHHA sign-in to open a shared mailbox. The shared mailbox usually needs no separate license. A license alone grants neither administrator rights nor access to someone else’s inbox. [Check which account needs a license](/link/71).
 
 <div id="bkmrk-microsoft-help%3A-what">**Microsoft help:** [What is guest access in Microsoft 365 Groups?](https://support.microsoft.com/en-us/office/adding-guests-to-microsoft-365-groups-bfc7a840-868f-4fd6-a390-f347bf51aff6)</div>---
 
@@ -2961,6 +2970,8 @@ InMotion provides the authoritative DNS zone for `sandiahomeowners.org` at this 
 
 The toolbox uses Azure App Service Authentication and its independent group/user grants. Saved Toolbox grants control tool and resident-data access. Some tools are available to all verified SHHA members and invited guests. See [Permissions Manager](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/permissions-manager) for the saved policy and controls. Invited guests can use their own personal email identity in the SHHA tenant without an SHHA email suffix.
 
+**Microsoft licenses and renewals.** Start with [when to invite, assign or buy](/link/71). Compare the [Licensed Accounts](/link/62) inventory with Microsoft Billing. Review external identities, shared mailboxes and automated services before releasing any seat. Keep account details and purchase records private.
+
 BookStack uses its own native OIDC registration and page/role permissions. Do not apply toolbox authentication rules to the wiki: public reading must remain available while edits stay attributed to signed-in people. The GRIT editor uses its own protected editorial access rather than toolbox Microsoft grants.
 
 Retain the existing shared Entra application used by the toolbox and Microsoft Graph when retiring legacy reminder code; an older application name is not evidence it can be deleted. Keep the master calendar/sender `admin@sandiahomeowners.org`. SHHA display and reminder timezone is `America/Denver`.
@@ -3054,13 +3065,13 @@ SHHA uses four distinct patterns for email addresses in Microsoft 365. Before re
 
 Shared-mailbox licensing details: [Microsoft shared mailbox guidance](https://learn.microsoft.com/en-us/microsoft-365/admin/email/about-shared-mailboxes?view=o365-worldwide).
 
-**Any SHHA volunteer who wants their own SHHA email address may have one.** A personal address such as `first.last@sandiahomeowners.org` is available to volunteers as well as staff. Volunteers may also keep using personal email for committee messages and approved SharePoint guest access. Ask office staff for your preferred option; see [account setup and current license costs](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/sop-new-users-mailboxes-groups).
+**Any SHHA volunteer who wants their own SHHA email address may have one.** A personal address such as `first.last@sandiahomeowners.org` is available to volunteers as well as staff. Volunteers may also keep using personal email for committee messages and approved SharePoint guest access. Ask office staff for your preferred option. See [when you need a license](/link/71) and [how staff set up accounts](/link/27).
 
 For an email-address request, contact [office staff](mailto:office@sandiahomeowners.org). For setup or access problems, contact [IT Help](mailto:ithelp@sandiahomeowners.org).
 
 ## The Four Patterns at a Glance
 
-<table id="bkmrk-patternwhat-it-isexa"><thead><tr><th>Pattern</th><th>What it is</th><th>Example</th><th>When to use it</th></tr></thead><tbody><tr><td>**Personal mailbox**; `first.last@sandiahomeowners.org`</td><td>A licensed M365 account owned by one person. Has its own login, calendar, OneDrive, etc.</td><td>`anna.smith@sandiahomeowners.org`</td><td>Any volunteer who requests an SHHA email address, plus staff needing an account. Requires a paid license; an email account does not grant administrator rights.</td></tr><tr><td>**Shared mailbox**; `role@sandiahomeowners.org`</td><td>A mailbox tied to a *position*, not a person. Multiple licensed users can open it from their own account. Retains full email history across holders.</td><td>`president@sandiahomeowners.org`; `cscchair@sandiahomeowners.org`</td><td>Only one of SHHA's six officer roles: President, Vice President, Secretary, Treasurer, ACC Chair, or CSC Chair. Each officer receives Full Access and Send As through the officer's own licensed account.</td></tr><tr><td>**Mailing list (Microsoft Group)**; `committee@sandiahomeowners.org`</td><td>A Microsoft 365 group with a committee email address and connected collaboration resources. Configured inbox delivery sends copies to members, including invited guests. It is different from an Exchange distribution list.</td><td>`csc@sandiahomeowners.org`; `shha-all@sandiahomeowners.org`</td><td>Any group of people who need to receive the same email. Most committees have one. **No license cost** for external members.</td></tr><tr><td>**Alias**; *(additional address on an existing mailbox or group)*</td><td>An extra email address that delivers to an existing mailbox or group. Not a separate mailbox — just an alternative address for the same destination.</td><td>`wildfire@sandiahomeowners.org` → delivers to the ESC group or a specific shared mailbox</td><td>One-off or special-purpose addresses (task forces, events, topical inboxes) where you do **not** need a separate mailbox with its own history. Use when you want a memorable address that maps to something that already exists.</td></tr></tbody></table>
+<table id="bkmrk-patternwhat-it-isexa"><thead><tr><th>Pattern</th><th>What it is</th><th>Example</th><th>When to use it</th></tr></thead><tbody><tr><td>**Personal mailbox**; `first.last@sandiahomeowners.org`</td><td>A licensed M365 account owned by one person. Has its own login, calendar, OneDrive, etc.</td><td>`anna.smith@sandiahomeowners.org`</td><td>Any volunteer who requests an SHHA email address, plus staff needing an account. Requires a paid license; an email account does not grant administrator rights.</td></tr><tr><td>**Shared mailbox**; `role@sandiahomeowners.org`</td><td>A mailbox tied to a *position*, not a person. Multiple licensed users can open it from their own account. Retains full email history across holders.</td><td>`president@sandiahomeowners.org`; `cscchair@sandiahomeowners.org`</td><td>Only one of SHHA's six officer roles: President, Vice President, Secretary, Treasurer, ACC Chair, or CSC Chair. Each officer receives Full Access and Send As through the officer's own licensed account.</td></tr><tr><td>**Mailing list (Microsoft Group)**; `committee@sandiahomeowners.org`</td><td>A Microsoft 365 group with a committee email address and connected collaboration resources. Configured inbox delivery sends copies to members, including invited guests. It is different from an Exchange distribution list.</td><td>`csc@sandiahomeowners.org`; `shha-all@sandiahomeowners.org`</td><td>Use a group for committee mail. External participants can receive group messages without a paid SHHA seat.</td></tr><tr><td>**Alias**; *(additional address on an existing mailbox or group)*</td><td>An extra email address that delivers to an existing mailbox or group. Not a separate mailbox — just an alternative address for the same destination.</td><td>`wildfire@sandiahomeowners.org` → delivers to the ESC group or a specific shared mailbox</td><td>One-off or special-purpose addresses (task forces, events, topical inboxes) where you do **not** need a separate mailbox with its own history. Use when you want a memorable address that maps to something that already exists.</td></tr></tbody></table>
 
 ## Which Pattern Do I Need?
 
@@ -3083,7 +3094,7 @@ Walk through these questions when planning a new email address:
 
 For a committee or task force, the normal setup is:
 
-<table id="bkmrk-whatpatternexample-f"><thead><tr><th>What</th><th>Pattern</th><th>Typical result</th></tr></thead><tbody><tr><td>Committee mailing list</td><td>Microsoft Group</td><td>One address that reaches all current members, including external volunteers</td></tr><tr><td>Committee documents</td><td>SharePoint site</td><td>One group-owned Documents library for the committee record</td></tr><tr><td>Friendly alias (optional)</td><td>Alias on the group</td><td>An additional memorable address that routes to the group</td></tr><tr><td>Officer role inbox (only when applicable)</td><td>Shared mailbox</td><td>One of the six officer addresses; never a general chair or task-force mailbox</td></tr></tbody></table>
+<table id="bkmrk-whatpatternexample-f"><thead><tr><th>What</th><th>Pattern</th><th>Typical result</th></tr></thead><tbody><tr><td>Committee mailing list</td><td>Microsoft Group</td><td>One address for the group. Check subscriptions separately if someone misses a copy.</td></tr><tr><td>Committee documents</td><td>SharePoint site</td><td>One group-owned Documents library for the committee record</td></tr><tr><td>Friendly alias (optional)</td><td>Alias on the group</td><td>An additional memorable address that routes to the group</td></tr><tr><td>Officer role inbox (only when applicable)</td><td>Shared mailbox</td><td>One of the six officer addresses; never a general chair or task-force mailbox</td></tr></tbody></table>
 
 You generally do **not** need to create personal mailboxes for volunteers. External volunteers receive group email at their personal addresses (Gmail, Yahoo, etc.) and use SharePoint in a browser.
 
@@ -3093,7 +3104,9 @@ Every mailing list (Microsoft Group) **must** include `admin@sandiahomeowners.or
 
 ## Cost Summary
 
-<table id="bkmrk-patternlicense-cost-"><thead><tr><th>Pattern</th><th>License cost</th></tr></thead><tbody><tr><td>Personal mailbox</td><td>Requires a paid M365 license</td></tr><tr><td>Shared mailbox</td><td>Usually no separate mailbox license up to 50 GB. Delegates need licensed Exchange Online mailboxes; archiving, hold and advanced features can require additional licenses.</td></tr><tr><td>Mailing list (Group)</td><td>Free</td></tr><tr><td>Alias</td><td>Free (added to an existing mailbox or group)</td></tr></tbody></table>
+<table id="bkmrk-patternlicense-cost-"><thead><tr><th>Pattern</th><th>License cost</th></tr></thead><tbody><tr><td>Personal mailbox</td><td>Requires a paid M365 license</td></tr><tr><td>Shared mailbox</td><td>Usually no separate mailbox license up to 50 GB. Each person opening it needs their own licensed Exchange mailbox. Archiving, holds and advanced features may require additional licenses.</td></tr><tr><td>Mailing list (Group)</td><td>Free</td></tr><tr><td>Alias</td><td>Free (added to an existing mailbox or group)</td></tr></tbody></table>
+
+[Check which account to license](/link/71) before purchasing. Use an assigned plan only on the intended account. An address book problem requires a separate check.
 
 ## Where to Go Next
 
@@ -3106,7 +3119,7 @@ Every mailing list (Microsoft Group) **must** include `admin@sandiahomeowners.or
 
 *Operational reference for office staff, IT admin, and future volunteers — mailing lists, shared mailboxes, licensing, SOPs, and governance.*
 
-**Any SHHA volunteer who wants their own SHHA email address may have one.** A personal address such as `first.last@sandiahomeowners.org` is available to volunteers as well as staff. Volunteers may also keep using personal email for committee messages and approved SharePoint guest access. Ask office staff for your preferred option; see [account setup and current license costs](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/sop-new-users-mailboxes-groups).
+**Any SHHA volunteer who wants their own SHHA email address may have one.** A personal address such as `first.last@sandiahomeowners.org` is available to volunteers as well as staff. Volunteers may also keep using personal email for committee messages and approved SharePoint guest access. Ask office staff for your preferred option. See [when you need a license](/link/71) and [how staff set up accounts](/link/27).
 
 For an email-address request, contact [office staff](mailto:office@sandiahomeowners.org). For setup or access problems, contact [IT Help](mailto:ithelp@sandiahomeowners.org).
 
@@ -3123,7 +3136,7 @@ SHHA uses two different patterns for email collaboration:
 <a id="bkmrk--3"></a>## Design Principles
 
 - **Role continuity over individual ownership** — email addresses stay constant when people rotate in/out.
-- **Least cost for volunteers** — external volunteers do not require paid M365 licenses.
+- **Guest access** — committee email and ordinary SharePoint guest access need no paid SHHA license.
 - **Membership awareness** — Toolbox’s Automatic emailer reports detected changes according to timing and delivery settings; verify membership in Microsoft 365.
 - **Institutional archive** — `admin@` is included in all groups as a permanent archive recipient.
  
@@ -3181,7 +3194,9 @@ SHHA Toolbox’s Automatic emailer observes Microsoft 365 groups automatically. 
 
 <a id="bkmrk--13"></a>## Licensing and External Volunteers
 
- <table id="bkmrk-user-typelicense-nee"> <thead><tr><th>User type</th><th>License needed?</th><th>Capabilities</th></tr></thead> <tbody> <tr><td>External volunteers</td><td>**No**</td><td>Group email delivery, SharePoint guest access</td></tr> <tr><td>Licensed volunteer, officer or staff member</td><td>Yes (paid M365)</td><td>Own SHHA mailbox; approved shared-mailbox access where applicable. Administrator rights require separate authorization.</td></tr> </tbody> </table>
+ <table id="bkmrk-user-typelicense-nee"> <thead><tr><th>User type</th><th>License needed?</th><th>Capabilities</th></tr></thead> <tbody> <tr><td>External volunteers</td><td>**No**</td><td>Group email delivery, SharePoint guest access</td></tr> <tr><td>Licensed volunteer, officer or staff member</td><td>Yes (paid M365)</td><td>Own SHHA mailbox; approved shared-mailbox access where applicable. Administrator rights require separate authorization.</td></tr> <tr><td>Shared role mailbox</td><td>Usually no separate seat</td><td>Each delegate needs a licensed SHHA mailbox. Check size, archiving, holds and advanced features with IT.</td></tr> </tbody> </table>
+
+**Check the sign-in address.** An invited account can say Member and still use an external sign-in. A license will not fix a missing Outlook name or add someone to a list. See [which account to license](/link/71) before making a change.
 
 ---
 
@@ -3217,7 +3232,8 @@ SHHA Toolbox’s Automatic emailer observes Microsoft 365 groups automatically. 
 2. Remove outgoing person's mailbox permissions.
 3. Grant incoming person's mailbox permissions.
 4. Validate that incoming person can open the shared mailbox from their own account.
-5. Keep address and historical content in place for continuity.
+5. Review the outgoing person’s continuing need for their own license with IT. Preserve files, email, calendars and other responsibilities before releasing any seat.
+6. Keep address and historical content in place for continuity.
  
 ---
 
@@ -3301,15 +3317,15 @@ Maintain a simple inventory table (in the wiki or internal operations file) with
 
 # SOP: New Users, Mailboxes & Groups
 
-This SOP is written for SHHA staff who are comfortable with basic Microsoft admin work and need a reliable step-by-step process for setting up new groups, shared mailboxes, and related addresses.
+**For office staff and IT.** First ask where the person wants to read their email. Use the choice below before opening the Microsoft admin center.
 
-**Any SHHA volunteer who wants their own SHHA email address may have one.** A personal address such as `first.last@sandiahomeowners.org` is available to volunteers as well as staff. Volunteers may also keep using personal email for committee messages and approved SharePoint guest access. Ask office staff for your preferred option; see [account setup and current license costs](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/sop-new-users-mailboxes-groups).
+**Keep a personal, work or school address?** Use [Invite Volunteers](/link/61) or SOP E. No paid license is needed for group messages or ordinary guest access to committee files. Do not assign Exchange to the invited account, even if it says **Member**.
 
-**License cost:** SHHA currently pays about **$7 per month for each licensed account** (November 17, 2026). Set up accounts for actual requests; do not buy extra licenses in anticipation of future volunteers. Check whether a suitable paid license is already available before arranging another purchase.
+**Want a personal SHHA mailbox?** Any volunteer may request one. Use a separate individual SHHA account under SOP D. [Check the license decision guide](/link/71) and current seat availability before buying. Prices vary by product and subscription.
 
 For an email-address request, contact [office staff](mailto:office@sandiahomeowners.org). For setup or access problems, contact [IT Help](mailto:ithelp@sandiahomeowners.org).
 
-**Start here every time:** [admin.microsoft.com](https://admin.microsoft.com)
+**Administrators** · [Microsoft 365 admin center](https://admin.microsoft.com/) · [Audit assigned licenses and subscription costs](/link/62)
 
 ---
 
@@ -3389,6 +3405,8 @@ If you only need one address that emails the whole task force, do **SOP A** only
 
 **Do not use this for:** ordinary committee chairs, task-force leads, external volunteers, or general committee communication. Use the person's own account and the committee Microsoft Group instead.
 
+<p class="callout info">**License the person who opens the mailbox.** A standard shared mailbox up to 50 GB usually needs no separate seat. Check [storage, archive, hold and other licensing exceptions](/link/71) with IT before buying or removing a license.</p>
+
 **Menu path:** [admin.microsoft.com](https://admin.microsoft.com) → **Teams &amp; groups** → **Shared mailboxes** → **Add a shared mailbox**
 
 ### Step-by-step
@@ -3438,16 +3456,16 @@ If you only need one address that emails the whole task force, do **SOP A** only
 
 **Use this for:** any volunteer requesting an SHHA email address, and staff who need a personal SHHA account (`first.last@sandiahomeowners.org`).
 
-**Menu path:** [admin.microsoft.com](https://admin.microsoft.com) → **Users** → **Active users** → **Add a user**
+**Check first** · [Microsoft 365 admin center](https://admin.microsoft.com/) → **Users → Active users**
 
 ### Step-by-step
 
 1. Confirm the person wants their own SHHA email address. Volunteers are eligible; being staff or an officer is not a requirement.
-2. Check existing users for an account belonging to this person, then check whether a suitable paid license is already available. Ask the authorized license purchaser to arrange a license only if this request needs one. Do not purchase spare licenses.
-3. Go to **Users → Active users → Add a user**. Enter the person's name and `first.last@sandiahomeowners.org` username.
-4. Generate a temporary password and require a password change at first sign-in. Provide the temporary password through a separate approved channel from the username and welcome instructions.
-5. Assign the appropriate license and finish creating the user. Ordinary email users do not need an administrator role.
-6. Add the account to the approved committee groups. Grant shared-mailbox permissions only when the person holds one of the six designated officer roles.
+2. Find the person by name and compare sign-in addresses. Reuse an existing individual SHHA account. **Stop if the selected account is an invitation or contains `#EXT#`.** Assigning Exchange there can divert outside mail to a mailbox the person cannot open.
+3. Check **Billing → Licenses** for a suitable available seat. If none is free, ask the authorized purchaser to [check the subscription and cost](/link/71). Buy only what the approved request needs.
+4. If the individual SHHA account does not exist, select **Users → Active users → Add a user** and enter the person’s `first.last@sandiahomeowners.org` username. Require a password change at first sign-in. Deliver the temporary password through a separate approved channel.
+5. Assign the required plan to the individual SHHA sign-in. Verify it under **Licenses and apps**. For an existing account that already has the required service, skip the assignment. Ordinary mailbox access requires no administrator role.
+6. Confirm which address should receive group mail. Check the approved memberships and avoid duplicate copies. Grant shared role mailbox permissions only for an authorized officer.
 7. Have the person sign in to Outlook, receive and send a test message, and open their committee Documents library. Verify the intended account is in use.
 8. Send the licensed-user welcome message from the Office Onboarding Email Templates and link the Volunteer with SHHA Email guide.
 
@@ -3456,6 +3474,8 @@ If you only need one address that emails the whole task force, do **SOP A** only
 ## SOP E: Add an External Guest (Volunteer)
 
 **For office staff and IT setting up a volunteer who will use personal email.** The Microsoft invitation lets the person sign in as an SHHA guest. The committee group gives that guest access to its documents and mailing list. Complete both steps.
+
+<p class="callout info">**No license purchase for this task.** Use the [Toolbox invitation procedure](/link/61) or the Microsoft steps below. If a matching external account already says Member, ask IT to check it before changing anything. [See how to distinguish account types](/link/71).</p>
 
 Confirm the volunteer’s exact personal email address and approved committee. Use the [committee mailing address in Quick Links](/link/3) to identify the right group.
 
@@ -3716,6 +3736,57 @@ This is a backend login. A resident account under Users, a committee mailing-lis
 
 Need help? Contact <office@sandiahomeowners.org> for resident records and membership, or [IT Help](mailto:ithelp@sandiahomeowners.org) for technical access. Return to [the Staff guide](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/staff).
 
+# Microsoft 365 licenses — when to invite, assign or buy
+
+**For office staff and IT.** Ask the person, “Do you want to keep using your current email, or do you want a personal SHHA inbox?” Any volunteer may request a personal SHHA mailbox. Use their answer to choose the account. A **seat** is one license for one account.
+
+<p class="callout warning">**Keeping an outside address?** Invite that address as a guest. Do not assign a paid license to it for Board mail, ordinary committee file access or a missing name in Outlook. If Microsoft offers to buy a license during setup, stop and check the account first.</p>
+
+## Which account needs a license?
+
+<table id="bkmrk-requestwhat-staff-sh"><thead><tr><th>Request</th><th>What staff should do</th></tr></thead><tbody><tr><td>“Send Board or committee mail to my existing inbox.”</td><td>**No paid seat.** Find the person’s existing guest record or [invite them](/link/61). Add the correct address to the approved group and confirm receipt.</td></tr><tr><td>“I need committee files or a Toolbox page.”</td><td>**No paid seat for ordinary guest access.** Check invitation acceptance, the account used to sign in, and the site, group or tool permissions.</td></tr><tr><td>“I want my own SHHA email and calendar.”</td><td>**License the person’s SHHA account.** Find or create their individual **@sandiahomeowners.org** sign-in. Follow [SOP D for personal accounts](/link/27#bkmrk-sop-d%3A-add-a-new-lic). Keep their external invitation separate.</td></tr><tr><td>“I need to open or send from an officer inbox.”</td><td>**License the person.** Give their own SHHA account the approved mailbox permissions. The shared inbox usually needs no separate seat. See [SOP B for shared mailboxes](/link/27#bkmrk-sop-b%3A-create-a-shar).</td></tr><tr><td>“We need a committee address, chair address or alias.”</td><td>**No extra seat for a mailing list or alias.** Check which kind of address it is in [Email building blocks](/link/26). A title alone does not require a license.</td></tr></tbody></table>
+
+**Example.** A new chair wants committee mail at an existing work address. Reuse or invite that address and check the committee and chair groups. If the chair later requests a personal SHHA mailbox, arrange a separate SHHA sign-in. Ask which address should receive group mail and check for duplicate copies.
+
+## Check the identity before assigning anything
+
+**SHHA licenses apply to records in SHHA’s Microsoft directory.** They do not upgrade anyone’s Gmail, workplace or university inbox. A person can have two records with the same name. In the [Microsoft Entra admin center](https://entra.microsoft.com/), open **Users → All users**. Compare the sign-in name, invitation details and email address. A sign-in name containing `#EXT#` is a strong clue that this is an invited identity.
+
+- **Guest or Member** describes a directory relationship. An external person can be marked Member. This label alone tells you neither who hosts the inbox nor whether the person needs a license.
+- **Group member** means the account belongs to a particular list. Group subscription controls inbox copies. A license does not add someone to a group, grant administrator rights or make a hidden name appear.
+- **Mailbox** means Exchange stores mail. A mail user can instead have an outside delivery address. Licensing an invited identity can create an SHHA mailbox that catches mail intended for the outside inbox. Microsoft documents [Exchange sign-in limits for external users](https://learn.microsoft.com/en-us/entra/architecture/multi-tenant-common-considerations).
+
+If an outside account was licensed by mistake, contact the purchaser today to check the reduction deadline. Leave the mailbox intact and ask [IT Help](mailto:ithelp@sandiahomeowners.org) to confirm the destination. Do not change Guest to Member, create a duplicate or buy a license to fix delivery.
+
+## Use an existing seat before buying one
+
+**Buying** increases the number of seats SHHA pays for. **Assigning** uses one of those seats for a specific account. Giving access to a file, group or inbox is a separate step.
+
+1. **Choose the service.** Business Basic covers a personal Exchange mailbox, web and mobile Office apps, OneDrive and SharePoint. Check whether the plan includes Teams. Business Standard adds installed desktop Office apps. Business Premium adds security and device management. Ask IT about specialized services or full Teams membership for an external user. [Compare Microsoft plans](https://www.microsoft.com/en-us/microsoft-365/business/microsoft-365-plans-and-pricing).
+2. **Check existing assignments.** In the [Microsoft 365 admin center](https://admin.microsoft.com/), open **Users → Active users**, select the exact SHHA sign-in and review **Licenses and apps**. If the service is already included, troubleshoot access first.
+3. **Check available seats.** Open **Billing → Licenses**. Compare purchased and assigned quantities for the same product. For example, 10 purchased and 9 assigned leaves one available. A free Power Automate license cannot fill a Business Basic request.
+4. **If a suitable seat is available,** the authorized administrator can [assign it](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/assign-licenses-to-users?view=o365-worldwide) to the verified SHHA account. If none is available, have the authorized purchaser check **Billing → Your products** for the correct subscription, price, commitment, renewal and amount due today. Buy only the approved number needed now. A monthly payment can cover an annual commitment.
+5. **Verify the result.** Check the assignment and remaining seats. If you used an existing seat, the purchased quantity should be unchanged. Have the person sign in with the intended account and test the requested service. Record the reason, account, product and renewal privately. Keep names, invoices and account details off this public wiki.
+
+## Review existing licenses and stop unnecessary charges
+
+Use [Audit Volunteers &amp; Mailing Lists → Licensed Accounts](/link/62) to compare assignments with subscriptions. Review paid seats on invited accounts, shared mailboxes, accounts that appear inactive and people who changed roles. A quiet sign-in history alone does not prove a seat is unused.
+
+- **Shared mailbox.** Check size, archive, holds, compliance features, forwarding, delegates and any other service using the account. A standard shared mailbox up to 50 GB usually needs no separate license. Each delegate needs their own licensed Exchange mailbox. Larger mailboxes and some advanced features require additional licensing. [Check Microsoft’s exceptions](https://learn.microsoft.com/en-us/microsoft-365/admin/email/about-shared-mailboxes?view=o365-worldwide).
+- **Wrong account or departing user.** Before removing anything, ask IT to preserve needed mail and files, transfer ownership and check calendars, automations and mail routing. Removing an Exchange license can [disconnect the mailbox immediately](https://learn.microsoft.com/en-us/troubleshoot/exchange/user-and-shared-mailboxes/no-soft-deleted-mailbox-after-license-removal). If mail went into the wrong inbox, arrange recovery and verify external delivery before closing the issue.
+
+<p class="callout warning">**Unassigning frees a seat. Billing continues.** After an approved release, reuse the seat or ask the purchaser to reduce the subscription quantity. Check the effective date and the next invoice. For example, removing one assignment from a ten-seat plan leaves ten seats on the bill until the purchased quantity changes.</p>
+
+**Act promptly after a mistaken purchase.** Under a Microsoft Customer Agreement, Microsoft generally allows seven days after purchase or renewal to reduce seats. Seats added midterm have their own seven-day window for the added quantity. Check **Billing → Your products → select the subscription → Remove licenses** for eligibility and timing. Outside the window, the reduction may wait until renewal. [Microsoft purchase and reduction rules](https://learn.microsoft.com/en-us/microsoft-365/commerce/licenses/buy-licenses?view=o365-worldwide).
+
+## Someone is missing when Outlook expands a group
+
+Compare the exact group address and [roster](/link/62) with Outlook on the web. Ask IT to check membership, subscription, address list visibility, recipient type and message trace separately. A local mailbox delivery and an external send can both say “Delivered.” Confirm which inbox received the message.
+
+For a confidential subset, start a new message with verified individual recipients. Leave out the group address and any shared inbox whose readers you have not checked. See the [committee email guide](/link/4).
+
+[Request a personal SHHA address](mailto:office@sandiahomeowners.org) · [Ask IT Help about an account or delivery problem](mailto:ithelp@sandiahomeowners.org)
+
 # SHHA Toolbox guides
 
 For anyone using or maintaining an SHHA tool. Start with the [Toolbox guide](https://wiki.sandiahomeowners.org/link/34) to choose a task. Each page gives the everyday steps and the information IT needs to maintain the tool.
@@ -3934,6 +4005,8 @@ The comparison pairs a retained county address baseline with a read-only SHHA pr
 
 [Open Invite Volunteers to Microsoft](https://toolbox.sandiahomeowners.org/.auth/login/aad?post_login_redirect_uri=%2Fvolunteer-invitations) with the volunteer’s exact personal sign-in email and approved committee assignment.
 
+<p class="callout info">**Use this for someone keeping their current email.** No paid seat is needed for mailing lists or ordinary guest file access. If a matching account already exists, verify its sign-in and membership. A volunteer who wants an SHHA mailbox needs a separate SHHA account. [Check the licensing guide](/link/71) before assigning anything.</p>
+
 ## Preview, send and confirm
 
 1. Enter the name and one email address without a plus tag. Check for an existing guest or prior invitation before trying again.
@@ -3964,7 +4037,18 @@ Microsoft Entra owns guest accounts. Toolbox creates the guest and sends the Off
 1. Use **Groups** to find the relevant committee, Board or chair group. Compare the email address as well as the display name.
 2. Use **Review Users** for accounts with no groups found or only SHHA-all. Confirm direct invitations, file shares, group coverage and Toolbox grants before any account cleanup.
 3. Administrators can open **Shared Mailboxes** for Exchange delegate permissions. Check the snapshot date before relying on it.
-4. For an approved one-time roster email, preview the group and recipients before confirming. Use **Email settings** for automatic notices.
+4. Toolbox administrators can use **Licensed Accounts** to check assigned products, purchased seats, rates and renewal dates. A person can appear here even if they have groups and never appear in Review Users.
+5. For an approved one-time roster email, preview the group and recipients before confirming. Use **Email settings** for automatic notices.
+
+## Check licenses before a purchase or renewal
+
+**First confirm the need.** Follow [Microsoft 365 licenses — when to invite, assign or buy](/link/71). Ordinary guest mail and committee file access need no paid seat.
+
+1. Open [Licensed Accounts](https://toolbox.sandiahomeowners.org/.auth/login/aad?post_login_redirect_uri=%2Fvolunteers-and-mailing-lists%2Flicensed-accounts) and select **Refresh**. Check the time and any coverage warning. This view is read-only.
+2. Under **Accounts**, check the sign-in with Microsoft if names match. Each row represents one account and product. Known free products are hidden by default. Check the exact product, especially for invited people and shared mailboxes.
+3. Under **Subscriptions**, add purchased seats for the same product across contracts. Subtract assigned seats for that product. A positive result means spare capacity. Zero means all seats are assigned, even if someone no longer needs one.
+4. Check the billing cycle, renewal and unit price. Subscriptions count all purchased seats, including unused ones. Multiple contracts can have different rates. Microsoft pools assignments, so you may see a range. Confirm the contract in [Microsoft 365 → Billing → Your products](https://admin.microsoft.com/). Treat unavailable prices as unknown.
+5. Ask IT to review invited users with paid plans, licensed shared mailboxes and inactive accounts. Verify service use and preserve records before releasing a seat. A separate subscription reduction is needed to lower the bill. Check the [purchase window](/link/71) promptly.
 
 ## IT administration
 

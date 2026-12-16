@@ -38,7 +38,7 @@ Find answers in the public wiki or get a draft reply for a common SHHA question.
 ### Microsoft 365 and communications
 
 - **[Invite Volunteers to Microsoft](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/invite-volunteers-to-microsoft)** — Invite an external volunteer to use their own email for SHHA Microsoft access.
-- **[Audit Volunteers &amp; Mailing Lists](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/audit-volunteers-mailing-lists)** — Review Microsoft group rosters, accounts and shared mailbox delegates.
+- **[Audit Volunteers &amp; Mailing Lists](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/audit-volunteers-mailing-lists)** — Review Microsoft group rosters, accounts and shared mailbox delegates. Administrators can compare paid seats and subscriptions. [When does someone need a license?](/link/71)
 - **[Calendar-Based Email Reminders](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/shha-reminders)** — Review, activate and troubleshoot scheduled or one-time reminder emails.
 
 ### Productivity and reference

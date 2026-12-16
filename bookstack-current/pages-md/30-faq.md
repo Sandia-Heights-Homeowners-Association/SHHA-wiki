@@ -2,7 +2,7 @@
 
 *Answers for SHHA volunteers, officers, and committee members. Find your question in the sidebar or scroll through the sections below.*
 
-**Any SHHA volunteer who wants their own SHHA email address may have one.** A personal address such as `first.last@sandiahomeowners.org` is available to volunteers as well as staff. Volunteers may also keep using personal email for committee messages and approved SharePoint guest access. Ask office staff for your preferred option; see [account setup and current license costs](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/sop-new-users-mailboxes-groups).
+**Any SHHA volunteer who wants their own SHHA email address may have one.** A personal address such as `first.last@sandiahomeowners.org` is available to volunteers as well as staff. Volunteers may also keep using personal email for committee messages and approved SharePoint guest access. Ask office staff for your preferred option. See [when you need a license](/link/71) and [how staff set up accounts](/link/27).
 
 For an email-address request, contact [office staff](mailto:office@sandiahomeowners.org). For setup or access problems, contact [IT Help](mailto:ithelp@sandiahomeowners.org).
 
@@ -26,7 +26,7 @@ If you cannot find the invitation email or the link has expired, contact **ITHel
 
 <a id="bkmrk--3"></a>## Do I need a paid Microsoft license?
 
-**Usually no.** Most SHHA volunteers are added as **external guest users** in Microsoft 365. Guest access is free.
+**No paid SHHA license is needed for ordinary group mail or committee file access.** You can use the personal, work or school account that SHHA invited.
 
 As a guest you can:
 
@@ -34,7 +34,7 @@ As a guest you can:
 - Open and edit documents shared with you on SharePoint
 - View files in your web browser without installing any software
  
-A volunteer may also request a personal SHHA email address. Each SHHA mailbox needs an appropriate paid license, including an officer’s personal account used to open a shared role mailbox. An email license does not grant administrator rights.
+**Want your own SHHA inbox?** Ask the office for a separate SHHA account. SHHA licenses that account. An officer uses their own licensed SHHA sign-in to open a shared mailbox. The shared mailbox usually needs no separate license. A license alone grants neither administrator rights nor access to someone else’s inbox. [Check which account needs a license](/link/71).
 
 <div id="bkmrk-microsoft-help%3A-what">**Microsoft help:** [What is guest access in Microsoft 365 Groups?](https://support.microsoft.com/en-us/office/adding-guests-to-microsoft-365-groups-bfc7a840-868f-4fd6-a390-f347bf51aff6)</div>---
 

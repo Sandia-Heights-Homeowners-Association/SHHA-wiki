@@ -2,7 +2,7 @@
 
 **Purpose:** Copy-and-send welcome emails from SHHA Office or IT Help **to the newly onboarded employee, volunteer, or committee members**.
 
-The licensed-user template applies to volunteers as well as staff. Any SHHA volunteer may request an SHHA email address; see [account setup and license costs](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/sop-new-users-mailboxes-groups) before arranging the account.
+**Choose the message by sign-in.** Send the licensed-user template only after the person has a separate SHHA mailbox. For a volunteer keeping an existing email address, use the guest invitation. Any volunteer may request an SHHA mailbox. [Check which account needs a license](/link/71) before setup.
 
 Choose the matching scenario, replace every item in square brackets, delete lines that do not apply, and send the completed message to the new users. These are not internal setup notifications; they tell the recipients that setup is complete and explain what they should do next.
 
