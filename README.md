@@ -132,10 +132,14 @@ python3 scripts/sync_public_bookstack.py
 git diff --stat -- bookstack-current
 ```
 
-If this computer still caches the DigitalOcean address, add:
+The scheduled export follows [the public wiki](https://wiki.sandiahomeowners.org)
+through DNS. During a hosting change, wait for DNS to update before refreshing
+the mirror. To test a specific Azure app separately, first confirm it has a
+valid certificate for the public wiki address. Replace `APP_HOSTNAME` with
+that app's Azure default hostname and export to a temporary folder.
 
 ```sh
-python3 scripts/sync_public_bookstack.py --connect-host shha-wiki-fsgyhpgtg6gzc5aw.westus3-01.azurewebsites.net
+python3 scripts/sync_public_bookstack.py --connect-host APP_HOSTNAME --output "$(mktemp -d)/bookstack-current"
 ```
 
 That override retains the production Host header, TLS SNI and normal certificate

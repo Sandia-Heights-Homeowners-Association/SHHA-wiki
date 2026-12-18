@@ -27,8 +27,6 @@ jobs:
       - name: Test exporter offline
         run: python -m unittest discover -s tests -v
       - name: Export anonymous public content
-        env:
-          BOOKSTACK_CONNECT_HOST: shha-wiki-fsgyhpgtg6gzc5aw.westus3-01.azurewebsites.net
         run: python scripts/sync_public_bookstack.py
       - name: Commit only the content mirror
         run: |
