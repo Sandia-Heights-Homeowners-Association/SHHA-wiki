@@ -8,9 +8,34 @@
 
 <a id="bkmrk--1"></a>## Monthly Steps
 
+**Starting fresh?** Save a new InDesign document in the month folder and follow [Install and run GRIT Import Text](#bkmrk-grit-import-text) below.
+
+**Using a template?** Prepare your copy first.
+
 - Copy the template into the month folder.
 - Rename the file for the current month.
  
+## Install and run GRIT Import Text in InDesign
+
+Use **GRIT Import Text** to bring articles, tables and captions into your issue. Place ads and photos by hand. If you already see the script under **Window → Utilities → Scripts → User**, skip to [Import the issue](#bkmrk-grit-run-text).
+
+### Install the script once
+
+1. Download `GRIT Import Text.idjs` from the editor’s shared issue folder. If you received a ZIP file, unzip it first.
+2. In InDesign, choose **Window → Utilities → Scripts**.
+3. Right-click the **User** folder in the Scripts panel. Choose **Reveal in Explorer** on Windows or **Reveal in Finder** on Mac.
+4. Open **Scripts Panel** if you see that folder. Copy `GRIT Import Text.idjs` there. Leave the newsletter’s `.md` file in your issue folder.
+5. Return to InDesign and expand **User**. You should see **GRIT Import Text**.
+
+### Import the issue
+
+1. Open your issue document. If you’re starting fresh, choose **Window → Styles → Paragraph Styles**. In the panel menu, choose **Load All Text Styles**. Select the editor’s styles file (for example, `GRIT-2027-renamed_styles.indd`), select the GRIT paragraph and character styles, and click **OK**. This brings in the styles without copying any pages.
+2. In your issue, select a **blank page** and a visible, unlocked layer.
+3. In **Window → Utilities → Scripts**, expand **User** and double-click **GRIT Import Text**.
+4. Choose the issue’s Markdown file (for example, `GRIT-2027-01.md`). The formatted articles appear in one new text frame.
+
+**See a red plus on the frame?** More text is waiting. Click the red plus, then draw the next text frame where you want the story to continue. Repeat as needed. Running the script again would duplicate the articles.
+
 ---
 
 <a id="bkmrk--3"></a>## Monthly Settings
