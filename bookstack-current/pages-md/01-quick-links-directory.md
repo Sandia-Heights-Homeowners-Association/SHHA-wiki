@@ -1,14 +1,12 @@
 # Quick Links & Directory
 
-## Public tools
+**New to volunteering at SHHA?** This page is your one-stop reference for committee files, email and contacts.
 
-**[Open the SHHA Toolbox](https://toolbox.sandiahomeowners.org/)**
+[How to accept your invitation](/link/49) · [Email IT Help](mailto:ithelp@sandiahomeowners.org)
 
-**New volunteer?** [Accept your invitation](/link/49) and open your committee’s files below. Need help? [Email IT Help](mailto:ithelp@sandiahomeowners.org).
+## <span aria-hidden="true">🧰</span> [SHHA Toolbox](https://toolbox.sandiahomeowners.org/)
 
-## How to sign in to SHHA email
-
-**For @sandiahomeowners.org accounts only.** [Open Outlook](https://outlook.office.com/) and sign in with your full SHHA email address and password.
+The Toolbox brings SHHA’s online tools together. Anyone can explore the neighborhood map, check membership totals or submit a story to the GRIT.
 
 ## SharePoint Sites (Committee Document Libraries)
 
@@ -19,6 +17,15 @@ Open your committee’s site and select **Documents** to find meeting minutes an
 See [how to open and upload files](/link/7) or [where to save them](/books/shha-it-help-guide/page/sharepoint-folder-organization). For your own work files, open [OneDrive](https://onedrive.com).
 
 Sending a file to a volunteer who uses personal email? Send the site address above, folder and file name. **Do not use the file’s Share or Copy link button.**
+
+## How to sign in to SHHA email
+
+For volunteers and staff with an **@sandiahomeowners.org** mailbox.
+
+**Already set up in the Outlook app?** Open the app on your phone or computer and select your SHHA inbox. You can skip the browser sign-in.
+
+**[Open Outlook in your browser](https://outlook.office.com/)**  
+If prompted, sign in with your full SHHA email address and password.
 
 ## Committee and group mailing lists
 
