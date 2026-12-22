@@ -12,6 +12,11 @@ For anyone looking for a link, committee address or SHHA tool. Open the [directo
 
 [How to accept your invitation](/link/49) · [Email IT Help](mailto:ithelp@sandiahomeowners.org)
 
+**On this page**
+
+[Toolbox](#bkmrk-shha-apps) · [SharePoint sites](#bkmrk-sharepoint-sites-%28co) · [SHHA email](#bkmrk-login-links) · [Mailing lists](#bkmrk-mailing-lists-%28commi) · [Officer inboxes](#bkmrk-officer-inboxes-sha)  
+[Other contacts](#bkmrk-other-shha-email-add) · [Forms &amp; RSVPs](#bkmrk-forms-surveys-and-rs) · [Residents &amp; membership](#bkmrk-resident-accounts-an) · [Admin links](#bkmrk-admin-links) · [Ask Heidi](#bkmrk-ask-heidi)
+
 ## <span aria-hidden="true">🧰</span> [SHHA Toolbox](https://toolbox.sandiahomeowners.org/)
 
 The Toolbox brings SHHA’s online tools together. Anyone can explore the neighborhood map, check membership totals or submit a story to the GRIT.

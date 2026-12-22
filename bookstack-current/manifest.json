@@ -4,7 +4,7 @@
   "book_name": "SHHA IT Help Guide",
   "book_path": "/books/shha-it-help-guide",
   "visibility": "anonymous-public",
-  "content_sha256": "c18a21feab255d88e3d28c5181caae927a7d4598145e78d08c565121e905e345",
+  "content_sha256": "50a667680f86583a50e155ca9d64b9eedcb34f228ad75f9fb1525ec54f76d2b9",
   "chapters": 10,
   "pages": [
     {
@@ -588,5 +588,5 @@
       "html": "bookstack-current/pages-html/58-parcel-reconciliation-archive.html"
     }
   ],
-  "exported_at": "2026-12-22T16:24:39+00:00"
+  "exported_at": "2026-12-22T16:30:07+00:00"
 }
