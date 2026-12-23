@@ -2312,12 +2312,26 @@ For sign-in help, use [Quick Links &amp; Directory](https://wiki.sandiahomeowner
 
 ## 2. Plan the issue
 
-1. In the app's **Issue Planning** area, check the selected month, especially when finishing an earlier or combined issue.
-2. Review new submissions and the backlog. Use **Plan** to select items, then **Content Flow** to arrange the reading order.
+1. In the submissions app, open **Issue** and check the publication month, especially for an earlier or combined issue.
+2. Review new submissions in **Inbox**. In **1. Content Flow**, select items from the submissions and backlog, then arrange the reading order.
 3. Check dates, titles, bylines, relevance, and space. Follow up on expected material and resolve placeholders before layout. A contributor's private contact details are not automatically a published byline.
 4. Agree the word/page budget and turnaround with the layout assistant. The final printed booklet must have a page count divisible by four. Follow the [approved content and editing rules](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/grit-content-rules-and-submission-guide) when shortening or revising contributions.
 
 The GRIT submission deadline is the **1st of the month preceding publication**. For example, submissions for the December issue are due November 1. Confirm layout and proofing dates with the Office and layout assistant; see the [production schedule and responsibilities](https://wiki.sandiahomeowners.org/books/shha-it-help-guide/page/grit-internal-production-reference).
+
+### Add or update ACC and CSC tables
+
+In **1. Content Flow**, choose **Committee Tables** in the left menu. Editors import each log separately. Check the reporting dates first. For example, the January issue normally reports November activity.
+
+1. **Choose a log.** Select **Fetch ACC draft** or **Fetch CSC draft**. If the tab says **In issue**, choose **Refresh ACC draft** or **Refresh CSC draft** for a fresh copy. To correct the saved rows without importing again, choose **Edit saved table**.
+2. **Review the draft** using the checks below. A fresh import can differ from earlier edits, so reapply any corrections you still need.
+3. Click **Add to issue** the first time. For an existing log, click **Update** to replace its rows in place. Refreshing alone leaves the issue unchanged. Repeat for the other log.
+
+**ACC Activity Log.** Addresses are shortened and sorted by street, then house number. Correct any errors. For each red **⚠** warning, open **View application details** and compare the proposed work with the decision. Keep descriptions to **3–5 words**. For a partial approval, describe only the approved work. Check the disposition and click **Mark reviewed** where shown. Supply missing addresses or uncheck rows you cannot verify.
+
+**CSC Complaint Log.** Monthly counts are the default. You can add year-to-date totals or a rolling 3, 6, 12 or 24 months. Check and correct the counts for complaints accepted and closed during the period. Count a case as open at period end only if the investigator had accepted the assignment and the case was still open. Use that final count even for a longer period.
+
+Continue to **2. Writing Workspace** to edit articles and **3. Illustrations Workspace** to review images and captions.
 
 ## 3. Collect ads and images
 
@@ -2331,7 +2345,7 @@ The GRIT submission deadline is the **1st of the month preceding publication**. 
 
 **Markdown** is plain text with formatting markers, such as `#` before a heading. A `.md` file gives the layout assistant the issue text and image-filename notes.
 
-1. In the submissions app, open **Newsletter Preview** and confirm the issue month and reading order.
+1. Open **4. Content Preview** and confirm the issue month and reading order. Check both logs in the proof. The ACC table should show **Address, Description and Disposition**. The Markdown omits the leading month column and keeps the reporting period above the CSC counts.
 2. Choose **Download Markdown** to download all the planned issue's Markdown in one file. It normally appears in your computer's **Downloads** folder.
 
 <p class="callout info">**The Google Docs/Markdown-sidebar workflow is optional.** You can use the app's direct download without going through Google Docs.</p>
