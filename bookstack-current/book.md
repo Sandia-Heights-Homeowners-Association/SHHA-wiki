@@ -2329,7 +2329,7 @@ In **1. Content Flow**, choose **Committee Tables** in the left menu. Editors im
 
 **ACC Activity Log.** Addresses are shortened and sorted by street, then house number. Correct any errors. For each red **⚠** warning, open **View application details** and compare the proposed work with the decision. Keep descriptions to **3–5 words**. For a partial approval, describe only the approved work. Check the disposition and click **Mark reviewed** where shown. Supply missing addresses or uncheck rows you cannot verify.
 
-**CSC Complaint Log.** Monthly counts are the default. You can add year-to-date totals or a rolling 3, 6, 12 or 24 months. Check and correct the counts for complaints accepted and closed during the period. Count a case as open at period end only if the investigator had accepted the assignment and the case was still open. Use that final count even for a longer period.
+**CSC Complaint Log.** Monthly counts are the default. You can add year-to-date totals or a rolling 3, 6, 12 or 24 months. Check **Accepted** against the office’s **Acceptance Date** and **Closed** against the closure date. **Open** includes every complaint the office had accepted by period end that was still unresolved, even if the investigator had yet to accept the assignment. For longer periods, use the final month’s open count.
 
 Continue to **2. Writing Workspace** to edit articles and **3. Illustrations Workspace** to review images and captions.
 
